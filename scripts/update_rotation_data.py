@@ -5,6 +5,7 @@ import json
 import logging
 from pathlib import Path
 import sys
+from time import monotonic
 
 from rotation_signals import active_events, aggregate, analyze, completed_bars
 from rotation_research import evaluate_cases
@@ -82,6 +83,70 @@ def build_snapshot(config, downloads, previous=None, now=None, events=None, rese
             "synchrony": build_synchrony(config, completed_prices, benchmarks, rows)}
 
 
+
+def retry_incomplete_stocks(config, downloads, official, price_check, now, download,
+                            *, max_attempts=16, time_budget=120, clock=monotonic):
+    """One bounded, single-symbol retry; accept only the normal signal validation.
+
+    Batch downloads can omit a ticker even when its individual history exists.
+    Preserve good frames and never replace a failed retry with an inferred close.
+    Calls are sequential because yfinance.download may share internal state.
+    """
+    benchmarks = {}
+    for market, symbol in config["benchmarks"].items():
+        try:
+            bars = completed_bars(downloads[symbol], market, now)
+            if len(bars) < 65 or (now.date() - bars.index[-1].date()).days > 5:
+                continue
+            expected = price_check.get("expected_tw_date") if market == "TW" else None
+            if expected and bars.index[-1].date().isoformat() < expected:
+                continue
+            benchmarks[market] = bars
+        except (KeyError, TypeError, ValueError, AttributeError):
+            continue
+
+    candidates = {}
+    for group in config["groups"]:
+        for symbol, _, market in group["stocks"]:
+            if market not in benchmarks:
+                continue
+            try:
+                analyze(completed_bars(downloads[symbol], market, now), benchmarks[market])
+            except (KeyError, TypeError, ValueError, AttributeError):
+                candidates[symbol] = market
+
+    report = {"attempted": [], "recovered": [], "unresolved": [], "skipped": []}
+    deadline = clock() + time_budget
+    for symbol, market in candidates.items():
+        if len(report["attempted"]) >= max_attempts or clock() >= deadline:
+            report["skipped"].append(symbol)
+            continue
+        report["attempted"].append(symbol)
+        try:
+            raw = download(symbol, period="1y", interval="1d", auto_adjust=False,
+                           actions=True, keepna=True, group_by="ticker",
+                           threads=False, progress=False, timeout=20)
+            # A single yfinance ticker can still have a two-level column index.
+            if getattr(raw.columns, "nlevels", 1) > 1:
+                raw = raw[symbol]
+            adjusted, repaired = adjust_with_verified_close(raw.dropna(how="all"), official.get(symbol))
+            analyze(completed_bars(adjusted, market, now), benchmarks[market])
+        except Exception as error:
+            report["unresolved"].append(symbol)
+            print(f"Single-symbol retry unresolved: {symbol} ({type(error).__name__})")
+            continue
+        downloads[symbol] = adjusted
+        repairs = price_check.setdefault("repairs", {})
+        repairs.pop(symbol, None)
+        if repaired:
+            repairs[symbol] = {
+                "date": official[symbol]["date"], "source": official[symbol]["source"],
+                "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"}
+        report["recovered"].append(symbol)
+    price_check["single_symbol_retry"] = report
+    return report
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--output", type=Path, default=ROOT / "rotation" / "data.json")
@@ -125,6 +190,8 @@ def main():
         except (ValueError, KeyError, TypeError):
             del downloads[symbol]
             price_check["errors"].append(f"{symbol} 還原價格無法核對")
+    retries = retry_incomplete_stocks(config, downloads, official, price_check, now, yf.download)
+    print(f"Single-symbol retries: {retries}")
     archive_path = ROOT / "rotation" / "institutional.json"
     archive = json.loads(archive_path.read_text(encoding="utf-8")) if archive_path.exists() else {"schema_version": 1, "days": {}}
     try:
