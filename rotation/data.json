@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T01:04:02.223727+00:00",
-  "last_success_at": "2026-12-05T01:04:02.223727+00:00",
+  "generated_at": "2026-12-05T01:08:13.544642+00:00",
+  "last_success_at": "2026-12-05T01:08:13.544642+00:00",
   "status": "partial",
   "source": "Yahoo Finance 還原日線；台股最新缺失收盤價以官方同日資料核對補齊，成交量沿用 Yahoo",
   "methodology_version": "event-rotation-v7-identity",
@@ -20,7 +20,7 @@
     }
   },
   "price_check": {
-    "checked_at": "2026-12-05T01:04:02.223727+00:00",
+    "checked_at": "2026-12-05T01:08:13.544642+00:00",
     "expected_tw_date": "2026-12-04",
     "errors": [],
     "cached_symbols": [],
@@ -15729,16 +15729,16 @@
       "group_name": "機器人／自動化",
       "currency": "TWD",
       "laggard": false,
-      "laggard_watch": false,
+      "laggard_watch": true,
       "as_of": "2026-12-04",
       "close": 59.7,
       "change_1d": -3.2415,
       "return_5d": 3.1088,
-      "return_20d": -0.0,
+      "return_20d": 0.0,
       "rs_5d": -1.0579,
       "rs_20d": -3.0804,
       "rs_acceleration": -3.3244,
-      "volume_ratio": 0.4175,
+      "volume_ratio": 0.4141,
       "ma20_distance": -0.1756,
       "ma20": 59.805,
       "ma60": 66.0983,
@@ -15748,9 +15748,9 @@
       "breakout_20d": false,
       "previous_high20": 66.4,
       "volume_mean20": 6001987.8,
-      "volume": 2506082.0,
+      "volume": 2485201.0,
       "next_session_high20": 66.4,
-      "next_session_volume_mean20": 5670709.55,
+      "next_session_volume_mean20": 5669665.5,
       "prior_session": {
         "as_of": "2026-12-03",
         "close": 61.70000076293945,
@@ -15762,7 +15762,7 @@
       "stage": "weakening",
       "reasons": [
         "5 日相對大盤 -1.06%",
-        "成交量為前 20 日均量 0.42 倍",
+        "成交量為前 20 日均量 0.41 倍",
         "收盤低於 20 日均線"
       ],
       "components": {
@@ -15858,7 +15858,7 @@
           "value": -3.08
         }
       ],
-      "status": "stale",
+      "status": "ok",
       "history": [
         {
           "date": "2026-10-22",
@@ -16011,27 +16011,69 @@
           "stage": "weakening"
         }
       ],
-      "price_repair": {
-        "date": "2026-12-04",
-        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
-        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
-      },
       "smart_money": {
         "method": "institutional",
-        "status": "unavailable",
-        "bias": "unknown",
-        "as_of": null,
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-04",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
-        "history": [],
-        "price_confirmed": null
+        "history": [
+          {
+            "date": "2026-11-30",
+            "foreign": 997571,
+            "trust": -5065,
+            "dealer": 101353,
+            "total": 1093859
+          },
+          {
+            "date": "2026-12-01",
+            "foreign": 948722,
+            "trust": -1587,
+            "dealer": -49354,
+            "total": 897781
+          },
+          {
+            "date": "2026-12-02",
+            "foreign": -3027911,
+            "trust": -18587,
+            "dealer": -281749,
+            "total": -3328247
+          },
+          {
+            "date": "2026-12-03",
+            "foreign": 2265973,
+            "trust": -7000,
+            "dealer": 64534,
+            "total": 2323507
+          },
+          {
+            "date": "2026-12-04",
+            "foreign": -292826,
+            "trust": -18587,
+            "dealer": -100605,
+            "total": -412018
+          }
+        ],
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 891529,
+          "trust": -50826,
+          "dealer": -265821,
+          "total": 574882
+        },
+        "core_net_5d": 840703,
+        "buy_days": 3,
+        "sell_days": 2,
+        "buy_streak": 0,
+        "joint_buying": false,
+        "price_confirmed": false
       },
       "market_cap_rank": 98,
       "market_cap": 141873508835,
       "market_cap_as_of": "2026-12-04",
-      "shares_as_of": "2026-12-04",
-      "error": "至少需要 65 個完整交易日"
+      "shares_as_of": "2026-12-04"
     },
     {
       "symbol": "2464.TW",
@@ -19071,7 +19113,7 @@
       "group_name": "塑膠工業",
       "currency": "TWD",
       "laggard": false,
-      "laggard_watch": true,
+      "laggard_watch": false,
       "as_of": "2026-12-04",
       "close": 61.4,
       "change_1d": -2.5397,
@@ -19200,7 +19242,7 @@
           "value": -5.09
         }
       ],
-      "status": "ok",
+      "status": "stale",
       "history": [
         {
           "date": "2026-10-22",
@@ -19355,67 +19397,20 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "ok",
-        "bias": "buying",
-        "as_of": "2026-12-04",
+        "status": "unavailable",
+        "bias": "unknown",
+        "as_of": null,
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
-        "history": [
-          {
-            "date": "2026-11-30",
-            "foreign": 6532808,
-            "trust": -1850000,
-            "dealer": 287147,
-            "total": 4969955
-          },
-          {
-            "date": "2026-12-01",
-            "foreign": 4767778,
-            "trust": -1206000,
-            "dealer": 120806,
-            "total": 3682584
-          },
-          {
-            "date": "2026-12-02",
-            "foreign": -3311489,
-            "trust": -605000,
-            "dealer": -462453,
-            "total": -4378942
-          },
-          {
-            "date": "2026-12-03",
-            "foreign": 3586699,
-            "trust": 185000,
-            "dealer": 231044,
-            "total": 4002743
-          },
-          {
-            "date": "2026-12-04",
-            "foreign": 222140,
-            "trust": -64000,
-            "dealer": -405040,
-            "total": -246900
-          }
-        ],
-        "coverage": 5,
-        "net_5d": {
-          "foreign": 11797936,
-          "trust": -3540000,
-          "dealer": -228496,
-          "total": 8029440
-        },
-        "core_net_5d": 8257936,
-        "buy_days": 4,
-        "sell_days": 1,
-        "buy_streak": 2,
-        "joint_buying": false,
-        "price_confirmed": false
+        "history": [],
+        "price_confirmed": null
       },
       "market_cap_rank": 50,
       "market_cap": 390856483953,
       "market_cap_as_of": "2026-12-04",
-      "shares_as_of": "2026-12-04"
+      "shares_as_of": "2026-12-04",
+      "error": "至少需要 65 個完整交易日"
     },
     {
       "symbol": "1326.TW",
@@ -45714,13 +45709,13 @@
       "name": "機器人／自動化",
       "market": "TW",
       "count": 5,
-      "usable": 4,
-      "coverage": 80,
+      "usable": 5,
+      "coverage": 100,
       "status": "ok",
-      "score": 70.3,
-      "breadth": 100,
-      "rs_5d": 14.36,
-      "return_20d": 10.81
+      "score": 59.4,
+      "breadth": 80,
+      "rs_5d": 11.28,
+      "return_20d": 8.64
     },
     {
       "id": "robotics",
@@ -45753,13 +45748,13 @@
       "name": "塑膠工業",
       "market": "TW",
       "count": 3,
-      "usable": 3,
-      "coverage": 100,
+      "usable": 2,
+      "coverage": 67,
       "status": "ok",
-      "score": 30.1,
-      "breadth": 33,
-      "rs_5d": 0.6,
-      "return_20d": 3.43
+      "score": 36.0,
+      "breadth": 50,
+      "rs_5d": 1.88,
+      "return_20d": 6.18
     },
     {
       "id": "industry-金融保險業",
@@ -46539,7 +46534,7 @@
       "as_of": "2026-12-04",
       "status": "quiet",
       "total": 5,
-      "available": 4,
+      "available": 5,
       "up_count": 1,
       "down_count": 0,
       "up_symbols": [
@@ -46589,16 +46584,16 @@
       "name": "塑膠工業",
       "market": "TW",
       "as_of": "2026-12-04",
-      "status": "quiet",
+      "status": "insufficient",
       "total": 3,
-      "available": 3,
+      "available": 2,
       "up_count": 0,
       "down_count": 0,
       "up_symbols": [],
       "down_symbols": [],
       "money_confirmed": [],
       "money_divergence": [],
-      "baseline_pct": 1.7
+      "baseline_pct": null
     },
     {
       "id": "industry-金融保險業",
@@ -46919,7 +46914,7 @@
     "schema_version": 1,
     "status": "ok",
     "as_of": "2026-12-04",
-    "generated_at": "2026-12-05T01:03:24.271506+00:00",
+    "generated_at": "2026-12-05T01:07:33.874827+00:00",
     "market_size": 1978,
     "method": "上市＋上櫃普通股；最近公告普通股股數 × 同日官方收盤價估算市值，依市值排序取前100，不含ETF與TDR。",
     "sources": [
