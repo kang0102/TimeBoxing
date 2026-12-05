@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T01:18:13.273578+00:00",
-  "last_success_at": "2026-12-05T01:18:13.273578+00:00",
-  "status": "partial",
+  "generated_at": "2026-12-05T03:51:02.881344+00:00",
+  "last_success_at": "2026-12-05T03:51:02.881344+00:00",
+  "status": "ok",
   "source": "Yahoo Finance 還原日線；台股最新缺失收盤價以官方同日資料核對補齊，成交量沿用 Yahoo",
   "methodology_version": "event-rotation-v7-identity",
   "markets": {
@@ -20,49 +20,15 @@
     }
   },
   "price_check": {
-    "checked_at": "2026-12-05T01:18:13.273578+00:00",
+    "checked_at": "2026-12-05T03:51:02.881344+00:00",
     "expected_tw_date": "2026-12-04",
     "errors": [],
     "cached_symbols": [],
-    "repairs": {
-      "^TWII": {
-        "date": "2026-12-04",
-        "source": "https://www.twse.com.tw/indicesReport/MI_5MINS_HIST?response=html",
-        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
-      }
-    },
+    "repairs": {},
     "single_symbol_retry": {
-      "attempted": [
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "MRVL",
-        "GFS",
-        "MU",
-        "VRT",
-        "ETN",
-        "ANET",
-        "CSCO",
-        "TTMI",
-        "APH",
-        "ROK"
-      ],
+      "attempted": [],
       "recovered": [],
-      "unresolved": [
-        "NVDA",
-        "AMD",
-        "AVGO",
-        "MRVL",
-        "GFS",
-        "MU",
-        "VRT",
-        "ETN",
-        "ANET",
-        "CSCO",
-        "TTMI",
-        "APH",
-        "ROK"
-      ],
+      "unresolved": [],
       "skipped": []
     }
   },
@@ -77,7 +43,7 @@
     }
   ],
   "coverage": {
-    "available": 119,
+    "available": 132,
     "total": 132
   },
   "stocks": [
@@ -795,142 +761,137 @@
       "group_name": "AI 晶片／晶圓",
       "currency": "USD",
       "laggard": false,
-      "laggard_watch": false,
-      "as_of": "2026-12-03",
-      "close": 150.57,
-      "change_1d": -0.758,
-      "return_5d": 1.0118,
-      "return_20d": -24.6437,
-      "rs_5d": -2.0324,
-      "rs_20d": -21.7678,
-      "rs_acceleration": -2.8722,
-      "volume_ratio": 0.7108,
-      "ma20_distance": -5.2951,
-      "ma20": 158.9886,
-      "ma60": 199.9951,
-      "ma200": 201.4582,
-      "ma60_slope20": -9.2578,
+      "laggard_watch": true,
+      "as_of": "2026-12-04",
+      "close": 138.81,
+      "change_1d": -7.8103,
+      "return_5d": -7.6139,
+      "return_20d": -23.4406,
+      "rs_5d": -7.6086,
+      "rs_20d": -22.8461,
+      "rs_acceleration": -8.9794,
+      "volume_ratio": 0.9012,
+      "ma20_distance": -11.5091,
+      "ma20": 156.8635,
+      "ma60": 198.675,
+      "ma200": 201.2164,
+      "ma60_slope20": -9.5683,
       "above_ma20": false,
       "breakout_20d": false,
-      "previous_high20": 206.46,
-      "volume_mean20": 373525205.0,
-      "volume": 265504100.0,
-      "next_session_high20": 195.9368,
-      "next_session_volume_mean20": 379348745.0,
+      "previous_high20": 195.9368,
+      "volume_mean20": 379348745.0,
+      "volume": 341870600.0,
+      "next_session_high20": 194.589,
+      "next_session_volume_mean20": 381135885.0,
       "prior_session": {
-        "as_of": "2026-12-02",
-        "close": 151.72000122070312,
-        "ma20": 161.45058326721193,
-        "high20": 206.4600146216382,
-        "volume_mean20": 373525205.0
+        "as_of": "2026-12-03",
+        "close": 150.57000732421875,
+        "ma20": 158.9885509490967,
+        "high20": 195.93684329862745,
+        "volume_mean20": 379348745.0
       },
-      "score": 6.4,
+      "score": 4.0,
       "stage": "weakening",
       "reasons": [
-        "5 日相對大盤 -2.03%",
-        "成交量為前 20 日均量 0.71 倍",
+        "5 日相對大盤 -7.61%",
+        "成交量為前 20 日均量 0.90 倍",
         "收盤低於 20 日均線"
       ],
       "components": {
         "relative_strength": 0,
-        "acceleration": 4.26,
+        "acceleration": 0,
         "trend": 0,
-        "volume": 2.11,
+        "volume": 4.01,
         "breakout": 0
       },
       "series": [
         {
-          "date": "2026-11-04",
+          "date": "2026-11-05",
           "value": 0.0
         },
         {
-          "date": "2026-11-05",
-          "value": -5.127
-        },
-        {
           "date": "2026-11-06",
-          "value": -2.799
+          "value": 2.453
         },
         {
           "date": "2026-11-09",
-          "value": -9.083
+          "value": -4.17
         },
         {
           "date": "2026-11-10",
-          "value": -13.728
+          "value": -9.066
         },
         {
           "date": "2026-11-11",
-          "value": -12.403
+          "value": -7.669
         },
         {
           "date": "2026-11-12",
-          "value": -15.907
+          "value": -11.362
         },
         {
           "date": "2026-11-13",
-          "value": -17.262
+          "value": -12.791
         },
         {
           "date": "2026-11-16",
-          "value": -19.119
+          "value": -14.749
         },
         {
           "date": "2026-11-17",
-          "value": -18.637
+          "value": -14.24
         },
         {
           "date": "2026-11-18",
-          "value": -20.81
+          "value": -16.531
         },
         {
           "date": "2026-11-19",
-          "value": -21.845
+          "value": -17.622
         },
         {
           "date": "2026-11-20",
-          "value": -30.212
+          "value": -26.441
         },
         {
           "date": "2026-11-23",
-          "value": -12.384
+          "value": -7.65
         },
         {
           "date": "2026-11-24",
-          "value": -17.104
+          "value": -12.625
         },
         {
           "date": "2026-11-25",
-          "value": -20.145
+          "value": -15.83
         },
         {
           "date": "2026-11-27",
-          "value": -20.774
+          "value": -16.492
         },
         {
           "date": "2026-11-30",
-          "value": -20.206
+          "value": -15.894
         },
         {
           "date": "2026-12-01",
-          "value": -18.709
+          "value": -14.316
         },
         {
           "date": "2026-12-02",
-          "value": -21.12
+          "value": -16.858
         },
         {
           "date": "2026-12-03",
-          "value": -21.768
+          "value": -17.54
+        },
+        {
+          "date": "2026-12-04",
+          "value": -22.846
         }
       ],
-      "status": "stale",
+      "status": "ok",
       "history": [
-        {
-          "date": "2026-10-22",
-          "score": 44.2,
-          "stage": "weakening"
-        },
         {
           "date": "2026-10-23",
           "score": 39.1,
@@ -1075,23 +1036,28 @@
           "date": "2026-12-03",
           "score": 6.4,
           "stage": "weakening"
+        },
+        {
+          "date": "2026-12-04",
+          "score": 4.0,
+          "stage": "weakening"
         }
       ],
       "smart_money": {
         "method": "cmf_proxy",
-        "status": "unavailable",
-        "bias": "unknown",
-        "as_of": "2026-12-03",
+        "status": "ok",
+        "bias": "mixed",
+        "as_of": "2026-12-04",
         "source": "https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/cmf",
         "source_name": "CMF 指標說明",
         "note": "CMF20 是量價推估，不能辨識交易者身分，不是已確認的機構資金流。",
-        "price_confirmed": null
+        "cmf_20d": 0.006,
+        "price_confirmed": false
       },
       "market_cap_rank": null,
       "market_cap": null,
       "market_cap_as_of": null,
-      "shares_as_of": null,
-      "error": "個股與指數資料日期不一致"
+      "shares_as_of": null
     },
     {
       "symbol": "AMD",
@@ -1102,140 +1068,136 @@
       "currency": "USD",
       "laggard": false,
       "laggard_watch": false,
-      "as_of": "2026-12-03",
-      "close": 490.43,
-      "change_1d": 7.1393,
-      "return_5d": 20.7866,
-      "return_20d": 0.3376,
-      "rs_5d": 17.1464,
-      "rs_20d": 4.1668,
-      "rs_acceleration": 39.0553,
-      "volume_ratio": 0.612,
-      "ma20_distance": 2.8386,
-      "ma20": 476.893,
-      "ma60": 536.8595,
-      "ma200": 439.1307,
-      "ma60_slope20": -0.1521,
-      "above_ma20": true,
+      "as_of": "2026-12-04",
+      "close": 451.14,
+      "change_1d": -8.0113,
+      "return_5d": 6.2656,
+      "return_20d": 11.5579,
+      "rs_5d": 6.2717,
+      "rs_20d": 12.4241,
+      "rs_acceleration": 20.9343,
+      "volume_ratio": 0.7687,
+      "ma20_distance": -5.8615,
+      "ma20": 479.23,
+      "ma60": 535.9852,
+      "ma200": 440.3695,
+      "ma60_slope20": -0.0714,
+      "above_ma20": false,
       "breakout_20d": false,
       "previous_high20": 594.0,
-      "volume_mean20": 46114520.0,
-      "volume": 28221400.0,
+      "volume_mean20": 44976350.0,
+      "volume": 34571500.0,
       "next_session_high20": 594.0,
-      "next_session_volume_mean20": 44976350.0,
+      "next_session_volume_mean20": 43143055.0,
       "prior_session": {
-        "as_of": "2026-12-02",
-        "close": 457.75,
-        "ma20": 476.81050262451174,
+        "as_of": "2026-12-03",
+        "close": 490.42999267578125,
+        "ma20": 476.89300231933595,
         "high20": 594.0,
-        "volume_mean20": 46114520.0
+        "volume_mean20": 44976350.0
       },
-      "score": 55.9,
-      "stage": "improving",
+      "score": 57.7,
+      "stage": "watch",
       "reasons": [
-        "5 日相對大盤 +17.15%",
-        "成交量為前 20 日均量 0.61 倍"
+        "5 日相對大盤 +6.27%",
+        "成交量為前 20 日均量 0.77 倍",
+        "收盤低於 20 日均線"
       ],
       "components": {
-        "relative_strength": 24.79,
+        "relative_strength": 35,
         "acceleration": 20,
-        "trend": 10,
-        "volume": 1.12,
+        "trend": 0,
+        "volume": 2.69,
         "breakout": 0
       },
       "series": [
         {
-          "date": "2026-11-04",
+          "date": "2026-11-05",
           "value": 0.0
         },
         {
-          "date": "2026-11-05",
-          "value": -13.496
-        },
-        {
           "date": "2026-11-06",
-          "value": -4.248
+          "value": 10.69
         },
         {
           "date": "2026-11-09",
-          "value": 5.962
+          "value": 22.493
         },
         {
           "date": "2026-11-10",
-          "value": 7.758
+          "value": 24.569
         },
         {
           "date": "2026-11-11",
-          "value": 14.146
+          "value": 31.954
         },
         {
           "date": "2026-11-12",
-          "value": 21.265
+          "value": 40.183
         },
         {
           "date": "2026-11-13",
-          "value": 11.098
+          "value": 28.431
         },
         {
           "date": "2026-11-16",
-          "value": 6.955
+          "value": 23.641
         },
         {
           "date": "2026-11-17",
-          "value": 7.877
+          "value": 24.707
         },
         {
           "date": "2026-11-18",
-          "value": 13.867
+          "value": 31.632
         },
         {
           "date": "2026-11-19",
-          "value": 7.236
+          "value": 23.966
         },
         {
           "date": "2026-11-20",
-          "value": -3.395
+          "value": 11.676
         },
         {
           "date": "2026-11-23",
-          "value": -1.439
+          "value": 13.938
         },
         {
           "date": "2026-11-24",
-          "value": -9.724
+          "value": 4.36
         },
         {
           "date": "2026-11-25",
-          "value": -11.08
+          "value": 2.793
         },
         {
           "date": "2026-11-27",
-          "value": -8.488
+          "value": 5.789
         },
         {
           "date": "2026-11-30",
-          "value": -8.382
+          "value": 5.911
         },
         {
           "date": "2026-12-01",
-          "value": -1.487
+          "value": 13.882
         },
         {
           "date": "2026-12-02",
-          "value": -2.712
+          "value": 12.465
         },
         {
           "date": "2026-12-03",
-          "value": 4.167
+          "value": 20.418
+        },
+        {
+          "date": "2026-12-04",
+          "value": 12.424
         }
       ],
-      "status": "stale",
+      "status": "ok",
       "history": [
-        {
-          "date": "2026-10-22",
-          "score": 30.3,
-          "stage": "weakening"
-        },
         {
           "date": "2026-10-23",
           "score": 32.7,
@@ -1380,23 +1342,28 @@
           "date": "2026-12-03",
           "score": 55.9,
           "stage": "improving"
+        },
+        {
+          "date": "2026-12-04",
+          "score": 57.7,
+          "stage": "watch"
         }
       ],
       "smart_money": {
         "method": "cmf_proxy",
-        "status": "unavailable",
-        "bias": "unknown",
-        "as_of": "2026-12-03",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-04",
         "source": "https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/cmf",
         "source_name": "CMF 指標說明",
         "note": "CMF20 是量價推估，不能辨識交易者身分，不是已確認的機構資金流。",
-        "price_confirmed": null
+        "cmf_20d": 0.0712,
+        "price_confirmed": false
       },
       "market_cap_rank": null,
       "market_cap": null,
       "market_cap_as_of": null,
-      "shares_as_of": null,
-      "error": "個股與指數資料日期不一致"
+      "shares_as_of": null
     },
     {
       "symbol": "AVGO",
@@ -1407,140 +1374,136 @@
       "currency": "USD",
       "laggard": false,
       "laggard_watch": false,
-      "as_of": "2026-12-03",
-      "close": 344.08,
-      "change_1d": 1.093,
-      "return_5d": 14.3655,
-      "return_20d": 5.7146,
-      "rs_5d": 10.9188,
-      "rs_20d": 9.7491,
-      "rs_acceleration": 24.2757,
-      "volume_ratio": 0.507,
-      "ma20_distance": 5.0336,
-      "ma20": 327.5905,
-      "ma60": 340.5396,
-      "ma200": 366.4694,
-      "ma60_slope20": -4.199,
-      "above_ma20": true,
+      "as_of": "2026-12-04",
+      "close": 317.18,
+      "change_1d": -7.8179,
+      "return_5d": 1.5496,
+      "return_20d": 8.7984,
+      "rs_5d": 1.5554,
+      "rs_20d": 9.6432,
+      "rs_acceleration": 12.9552,
+      "volume_ratio": 0.8729,
+      "ma20_distance": -3.5555,
+      "ma20": 328.873,
+      "ma60": 339.823,
+      "ma200": 366.3945,
+      "ma60_slope20": -3.8426,
+      "above_ma20": false,
       "breakout_20d": false,
       "previous_high20": 369.82,
-      "volume_mean20": 32671700.0,
-      "volume": 16564700.0,
+      "volume_mean20": 32305845.0,
+      "volume": 28200900.0,
       "next_session_high20": 369.82,
-      "next_session_volume_mean20": 32305845.0,
+      "next_session_volume_mean20": 31024115.0,
       "prior_session": {
-        "as_of": "2026-12-02",
-        "close": 340.3599853515625,
-        "ma20": 326.6604965209961,
+        "as_of": "2026-12-03",
+        "close": 344.0799865722656,
+        "ma20": 327.59049530029296,
         "high20": 369.82000732421875,
-        "volume_mean20": 32671700.0
+        "volume_mean20": 32305845.0
       },
-      "score": 67.7,
-      "stage": "improving",
+      "score": 58.1,
+      "stage": "watch",
       "reasons": [
-        "5 日相對大盤 +10.92%",
-        "成交量為前 20 日均量 0.51 倍"
+        "5 日相對大盤 +1.56%",
+        "成交量為前 20 日均量 0.87 倍",
+        "收盤低於 20 日均線"
       ],
       "components": {
-        "relative_strength": 34.56,
+        "relative_strength": 34.38,
         "acceleration": 20,
-        "trend": 10,
-        "volume": 0.07,
-        "breakout": 3.04
+        "trend": 0,
+        "volume": 3.73,
+        "breakout": 0
       },
       "series": [
         {
-          "date": "2026-11-04",
+          "date": "2026-11-05",
           "value": 0.0
         },
         {
-          "date": "2026-11-05",
-          "value": -6.352
-        },
-        {
           "date": "2026-11-06",
-          "value": -5.954
+          "value": 0.425
         },
         {
           "date": "2026-11-09",
-          "value": -0.04
+          "value": 6.739
         },
         {
           "date": "2026-11-10",
-          "value": 4.271
+          "value": 11.343
         },
         {
           "date": "2026-11-11",
-          "value": 7.029
+          "value": 14.288
         },
         {
           "date": "2026-11-12",
-          "value": 13.364
+          "value": 21.053
         },
         {
           "date": "2026-11-13",
-          "value": 8.405
+          "value": 15.757
         },
         {
           "date": "2026-11-16",
-          "value": 6.19
+          "value": 13.393
         },
         {
           "date": "2026-11-17",
-          "value": 9.93
+          "value": 17.386
         },
         {
           "date": "2026-11-18",
-          "value": 14.199
+          "value": 21.945
         },
         {
           "date": "2026-11-19",
-          "value": 14.115
+          "value": 21.855
         },
         {
           "date": "2026-11-20",
-          "value": 4.059
+          "value": 11.117
         },
         {
           "date": "2026-11-23",
-          "value": 2.344
+          "value": 9.285
         },
         {
           "date": "2026-11-24",
-          "value": -1.234
+          "value": 5.465
         },
         {
           "date": "2026-11-25",
-          "value": -1.055
+          "value": 5.657
         },
         {
           "date": "2026-11-27",
-          "value": 1.106
+          "value": 7.964
         },
         {
           "date": "2026-11-30",
-          "value": 4.303
+          "value": 11.377
         },
         {
           "date": "2026-12-01",
-          "value": 9.067
+          "value": 16.465
         },
         {
           "date": "2026-12-02",
-          "value": 8.632
+          "value": 16.0
         },
         {
           "date": "2026-12-03",
-          "value": 9.749
+          "value": 17.193
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9.643
         }
       ],
-      "status": "stale",
+      "status": "ok",
       "history": [
-        {
-          "date": "2026-10-22",
-          "score": 20.8,
-          "stage": "weakening"
-        },
         {
           "date": "2026-10-23",
           "score": 26.9,
@@ -1685,23 +1648,28 @@
           "date": "2026-12-03",
           "score": 67.7,
           "stage": "improving"
+        },
+        {
+          "date": "2026-12-04",
+          "score": 58.1,
+          "stage": "watch"
         }
       ],
       "smart_money": {
         "method": "cmf_proxy",
-        "status": "unavailable",
-        "bias": "unknown",
-        "as_of": "2026-12-03",
+        "status": "ok",
+        "bias": "mixed",
+        "as_of": "2026-12-04",
         "source": "https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/cmf",
         "source_name": "CMF 指標說明",
         "note": "CMF20 是量價推估，不能辨識交易者身分，不是已確認的機構資金流。",
-        "price_confirmed": null
+        "cmf_20d": 0.0137,
+        "price_confirmed": false
       },
       "market_cap_rank": null,
       "market_cap": null,
       "market_cap_as_of": null,
-      "shares_as_of": null,
-      "error": "個股與指數資料日期不一致"
+      "shares_as_of": null
     },
     {
       "symbol": "3264.TWO",
@@ -4185,140 +4153,135 @@
       "currency": "USD",
       "laggard": false,
       "laggard_watch": false,
-      "as_of": "2026-12-03",
-      "close": 161.45,
-      "change_1d": 4.8922,
-      "return_5d": 23.3102,
-      "return_20d": 1.0325,
-      "rs_5d": 19.5939,
-      "rs_20d": 4.8883,
-      "rs_acceleration": 27.8683,
-      "volume_ratio": 1.0692,
-      "ma20_distance": 9.9837,
-      "ma20": 146.7945,
-      "ma60": 210.6215,
-      "ma200": 191.1374,
-      "ma60_slope20": -11.2021,
+      "as_of": "2026-12-04",
+      "close": 151.91,
+      "change_1d": -5.9089,
+      "return_5d": 8.0902,
+      "return_20d": 13.7477,
+      "rs_5d": 8.0965,
+      "rs_20d": 14.6309,
+      "rs_acceleration": 8.2936,
+      "volume_ratio": 0.8727,
+      "ma20_distance": 2.8417,
+      "ma20": 147.7125,
+      "ma60": 209.3715,
+      "ma200": 191.4993,
+      "ma60_slope20": -11.2083,
       "above_ma20": true,
       "breakout_20d": false,
       "previous_high20": 174.53,
-      "volume_mean20": 33724010.0,
-      "volume": 36056900.0,
+      "volume_mean20": 33198450.0,
+      "volume": 28971100.0,
       "next_session_high20": 174.53,
-      "next_session_volume_mean20": 33198450.0,
+      "next_session_volume_mean20": 31314740.0,
       "prior_session": {
-        "as_of": "2026-12-02",
-        "close": 153.9199981689453,
-        "ma20": 146.71199951171874,
+        "as_of": "2026-12-03",
+        "close": 161.4499969482422,
+        "ma20": 146.79449920654298,
         "high20": 174.52999877929688,
-        "volume_mean20": 33724010.0
+        "volume_mean20": 33198450.0
       },
-      "score": 64.3,
+      "score": 68.7,
       "stage": "improving",
       "reasons": [
-        "5 日相對大盤 +19.59%",
-        "成交量為前 20 日均量 1.07 倍"
+        "5 日相對大盤 +8.10%",
+        "成交量為前 20 日均量 0.87 倍"
       ],
       "components": {
-        "relative_strength": 26.05,
+        "relative_strength": 35,
         "acceleration": 20,
         "trend": 10,
-        "volume": 5.69,
-        "breakout": 2.51
+        "volume": 3.73,
+        "breakout": 0
       },
       "series": [
         {
-          "date": "2026-11-04",
+          "date": "2026-11-05",
           "value": 0.0
         },
         {
-          "date": "2026-11-05",
-          "value": -12.621
-        },
-        {
           "date": "2026-11-06",
-          "value": -7.905
+          "value": 5.397
         },
         {
           "date": "2026-11-09",
-          "value": -1.477
+          "value": 12.753
         },
         {
           "date": "2026-11-10",
-          "value": -1.231
+          "value": 13.035
         },
         {
           "date": "2026-11-11",
-          "value": 6.592
+          "value": 21.988
         },
         {
           "date": "2026-11-12",
-          "value": 4.214
+          "value": 19.267
         },
         {
           "date": "2026-11-13",
-          "value": -0.255
+          "value": 14.151
         },
         {
           "date": "2026-11-16",
-          "value": -5.7
+          "value": 7.921
         },
         {
           "date": "2026-11-17",
-          "value": -2.507
+          "value": 11.574
         },
         {
           "date": "2026-11-18",
-          "value": -4.385
+          "value": 9.426
         },
         {
           "date": "2026-11-19",
-          "value": -7.156
+          "value": 6.254
         },
         {
           "date": "2026-11-20",
-          "value": -14.862
+          "value": -2.565
         },
         {
           "date": "2026-11-23",
-          "value": -3.774
+          "value": 10.124
         },
         {
           "date": "2026-11-24",
-          "value": -12.092
+          "value": 0.606
         },
         {
           "date": "2026-11-25",
-          "value": -12.296
+          "value": 0.371
         },
         {
           "date": "2026-11-27",
-          "value": -7.339
+          "value": 6.045
         },
         {
           "date": "2026-11-30",
-          "value": -5.059
+          "value": 8.654
         },
         {
           "date": "2026-12-01",
-          "value": -0.142
+          "value": 14.281
         },
         {
           "date": "2026-12-02",
-          "value": 0.06
+          "value": 14.513
         },
         {
           "date": "2026-12-03",
-          "value": 4.888
+          "value": 20.038
+        },
+        {
+          "date": "2026-12-04",
+          "value": 14.631
         }
       ],
-      "status": "stale",
+      "status": "ok",
       "history": [
-        {
-          "date": "2026-10-22",
-          "score": 37.5,
-          "stage": "weakening"
-        },
         {
           "date": "2026-10-23",
           "score": 31.4,
@@ -4463,23 +4426,28 @@
           "date": "2026-12-03",
           "score": 64.3,
           "stage": "improving"
+        },
+        {
+          "date": "2026-12-04",
+          "score": 68.7,
+          "stage": "improving"
         }
       ],
       "smart_money": {
         "method": "cmf_proxy",
-        "status": "unavailable",
-        "bias": "unknown",
-        "as_of": "2026-12-03",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-04",
         "source": "https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/cmf",
         "source_name": "CMF 指標說明",
         "note": "CMF20 是量價推估，不能辨識交易者身分，不是已確認的機構資金流。",
-        "price_confirmed": null
+        "cmf_20d": 0.1251,
+        "price_confirmed": true
       },
       "market_cap_rank": null,
       "market_cap": null,
       "market_cap_as_of": null,
-      "shares_as_of": null,
-      "error": "個股與指數資料日期不一致"
+      "shares_as_of": null
     },
     {
       "symbol": "GFS",
@@ -4490,140 +4458,136 @@
       "currency": "USD",
       "laggard": false,
       "laggard_watch": false,
-      "as_of": "2026-12-03",
-      "close": 41.12,
-      "change_1d": 3.2388,
-      "return_5d": 13.5912,
-      "return_20d": 1.9336,
-      "rs_5d": 10.1678,
-      "rs_20d": 5.8237,
-      "rs_acceleration": 17.4993,
-      "volume_ratio": 1.0221,
-      "ma20_distance": 4.7296,
-      "ma20": 39.263,
-      "ma60": 44.0498,
-      "ma200": 54.4854,
-      "ma60_slope20": -5.7796,
-      "above_ma20": true,
+      "as_of": "2026-12-04",
+      "close": 38.59,
+      "change_1d": -6.1527,
+      "return_5d": 2.3336,
+      "return_20d": 6.1331,
+      "rs_5d": 2.3395,
+      "rs_20d": 6.9572,
+      "rs_acceleration": 7.1127,
+      "volume_ratio": 1.1106,
+      "ma20_distance": -1.9924,
+      "ma20": 39.3745,
+      "ma60": 43.9289,
+      "ma200": 54.452,
+      "ma60_slope20": -5.4759,
+      "above_ma20": false,
       "breakout_20d": false,
       "previous_high20": 44.065,
-      "volume_mean20": 4566670.0,
-      "volume": 4667500.0,
+      "volume_mean20": 4306225.0,
+      "volume": 4782500.0,
       "next_session_high20": 44.065,
-      "next_session_volume_mean20": 4306225.0,
+      "next_session_volume_mean20": 3860835.0,
       "prior_session": {
-        "as_of": "2026-12-02",
-        "close": 39.83000183105469,
-        "ma20": 39.22399978637695,
+        "as_of": "2026-12-03",
+        "close": 41.119998931884766,
+        "ma20": 39.2629997253418,
         "high20": 44.064998626708984,
-        "volume_mean20": 4566670.0
+        "volume_mean20": 4306225.0
       },
-      "score": 66.2,
-      "stage": "improving",
+      "score": 55.8,
+      "stage": "watch",
       "reasons": [
-        "5 日相對大盤 +10.17%",
-        "成交量為前 20 日均量 1.02 倍"
+        "5 日相對大盤 +2.34%",
+        "成交量為前 20 日均量 1.11 倍",
+        "收盤低於 20 日均線"
       ],
       "components": {
-        "relative_strength": 27.69,
+        "relative_strength": 29.68,
         "acceleration": 20,
-        "trend": 10,
-        "volume": 5.22,
-        "breakout": 3.32
+        "trend": 0,
+        "volume": 6.11,
+        "breakout": 0
       },
       "series": [
         {
-          "date": "2026-11-04",
+          "date": "2026-11-05",
           "value": 0.0
         },
         {
-          "date": "2026-11-05",
-          "value": -5.761
-        },
-        {
           "date": "2026-11-06",
-          "value": -0.218
+          "value": 5.883
         },
         {
           "date": "2026-11-09",
-          "value": 2.266
+          "value": 8.518
         },
         {
           "date": "2026-11-10",
-          "value": 2.939
+          "value": 9.233
         },
         {
           "date": "2026-11-11",
-          "value": 7.187
+          "value": 13.74
         },
         {
           "date": "2026-11-12",
-          "value": 6.991
+          "value": 13.532
         },
         {
           "date": "2026-11-13",
-          "value": 4.527
+          "value": 10.918
         },
         {
           "date": "2026-11-16",
-          "value": 1.304
+          "value": 7.497
         },
         {
           "date": "2026-11-17",
-          "value": 2.821
+          "value": 9.107
         },
         {
           "date": "2026-11-18",
-          "value": 3.656
+          "value": 9.994
         },
         {
           "date": "2026-11-19",
-          "value": 3.428
+          "value": 9.751
         },
         {
           "date": "2026-11-20",
-          "value": -1.922
+          "value": 4.074
         },
         {
           "date": "2026-11-23",
-          "value": 2.577
+          "value": 8.849
         },
         {
           "date": "2026-11-24",
-          "value": -3.605
+          "value": 2.288
         },
         {
           "date": "2026-11-25",
-          "value": -3.943
+          "value": 1.929
         },
         {
           "date": "2026-11-27",
-          "value": -1.509
+          "value": 4.512
         },
         {
           "date": "2026-11-30",
-          "value": -1.027
+          "value": 5.024
         },
         {
           "date": "2026-12-01",
-          "value": 4.227
+          "value": 10.6
         },
         {
           "date": "2026-12-02",
-          "value": 2.569
+          "value": 8.84
         },
         {
           "date": "2026-12-03",
-          "value": 5.824
+          "value": 12.293
+        },
+        {
+          "date": "2026-12-04",
+          "value": 6.957
         }
       ],
-      "status": "stale",
+      "status": "ok",
       "history": [
-        {
-          "date": "2026-10-22",
-          "score": 22.3,
-          "stage": "weakening"
-        },
         {
           "date": "2026-10-23",
           "score": 8.2,
@@ -4768,23 +4732,28 @@
           "date": "2026-12-03",
           "score": 66.2,
           "stage": "improving"
+        },
+        {
+          "date": "2026-12-04",
+          "score": 55.8,
+          "stage": "watch"
         }
       ],
       "smart_money": {
         "method": "cmf_proxy",
-        "status": "unavailable",
-        "bias": "unknown",
-        "as_of": "2026-12-03",
+        "status": "ok",
+        "bias": "mixed",
+        "as_of": "2026-12-04",
         "source": "https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/cmf",
         "source_name": "CMF 指標說明",
         "note": "CMF20 是量價推估，不能辨識交易者身分，不是已確認的機構資金流。",
-        "price_confirmed": null
+        "cmf_20d": -0.0414,
+        "price_confirmed": false
       },
       "market_cap_rank": null,
       "market_cap": null,
       "market_cap_as_of": null,
-      "shares_as_of": null,
-      "error": "個股與指數資料日期不一致"
+      "shares_as_of": null
     },
     {
       "symbol": "2408.TW",
@@ -5507,7 +5476,7 @@
       "return_5d": 11.3924,
       "return_20d": 17.3333,
       "rs_5d": 6.8909,
-      "rs_20d": 13.7191,
+      "rs_20d": 13.719,
       "rs_acceleration": -2.834,
       "volume_ratio": 0.4526,
       "ma20_distance": 8.8267,
@@ -5854,140 +5823,135 @@
       "currency": "USD",
       "laggard": false,
       "laggard_watch": false,
-      "as_of": "2026-12-03",
-      "close": 761.1,
-      "change_1d": 5.7803,
-      "return_5d": 26.5863,
-      "return_20d": -4.2918,
-      "rs_5d": 22.7712,
-      "rs_20d": -0.6393,
-      "rs_acceleration": 35.8485,
-      "volume_ratio": 0.9017,
-      "ma20_distance": 7.9368,
-      "ma20": 705.135,
-      "ma60": 884.1722,
-      "ma200": 783.7731,
-      "ma60_slope20": -8.7058,
+      "as_of": "2026-12-04",
+      "close": 727.08,
+      "change_1d": -4.4698,
+      "return_5d": 12.3858,
+      "return_20d": 10.7695,
+      "rs_5d": 12.3923,
+      "rs_20d": 11.6296,
+      "rs_acceleration": 20.2533,
+      "volume_ratio": 0.9343,
+      "ma20_distance": 2.5979,
+      "ma20": 708.6695,
+      "ma60": 880.0026,
+      "ma200": 785.3233,
+      "ma60_slope20": -8.7362,
       "above_ma20": true,
       "breakout_20d": false,
-      "previous_high20": 853.34,
-      "volume_mean20": 38760920.0,
-      "volume": 34951600.0,
+      "previous_high20": 827.58,
+      "volume_mean20": 38713195.0,
+      "volume": 36169900.0,
       "next_session_high20": 827.58,
-      "next_session_volume_mean20": 38713195.0,
+      "next_session_volume_mean20": 36628055.0,
       "prior_session": {
-        "as_of": "2026-12-02",
-        "close": 719.510009765625,
-        "ma20": 706.84150390625,
-        "high20": 853.3400268554688,
-        "volume_mean20": 38760920.0
+        "as_of": "2026-12-03",
+        "close": 761.0999755859375,
+        "ma20": 705.1350036621094,
+        "high20": 827.5800170898438,
+        "volume_mean20": 38713195.0
       },
-      "score": 50.4,
+      "score": 69.3,
       "stage": "improving",
       "reasons": [
-        "5 日相對大盤 +22.77%",
-        "成交量為前 20 日均量 0.90 倍"
+        "5 日相對大盤 +12.39%",
+        "成交量為前 20 日均量 0.93 倍"
       ],
       "components": {
-        "relative_strength": 16.38,
+        "relative_strength": 35,
         "acceleration": 20,
         "trend": 10,
-        "volume": 4.02,
+        "volume": 4.34,
         "breakout": 0
       },
       "series": [
         {
-          "date": "2026-11-04",
+          "date": "2026-11-05",
           "value": 0.0
         },
         {
-          "date": "2026-11-05",
-          "value": -13.7
-        },
-        {
           "date": "2026-11-06",
-          "value": -9.566
+          "value": 4.791
         },
         {
           "date": "2026-11-09",
-          "value": -6.113
+          "value": 8.792
         },
         {
           "date": "2026-11-10",
-          "value": -6.785
+          "value": 8.014
         },
         {
           "date": "2026-11-11",
-          "value": 2.948
+          "value": 19.291
         },
         {
           "date": "2026-11-12",
-          "value": 1.676
+          "value": 17.817
         },
         {
           "date": "2026-11-13",
-          "value": -0.485
+          "value": 15.314
         },
         {
           "date": "2026-11-16",
-          "value": -6.267
+          "value": 8.613
         },
         {
           "date": "2026-11-17",
-          "value": -6.165
+          "value": 8.731
         },
         {
           "date": "2026-11-18",
-          "value": -6.892
+          "value": 7.888
         },
         {
           "date": "2026-11-19",
-          "value": -6.973
+          "value": 7.795
         },
         {
           "date": "2026-11-20",
-          "value": -16.821
+          "value": -3.617
         },
         {
           "date": "2026-11-23",
-          "value": -5.456
+          "value": 9.553
         },
         {
           "date": "2026-11-24",
-          "value": -15.442
+          "value": -2.019
         },
         {
           "date": "2026-11-25",
-          "value": -19.068
+          "value": -6.22
         },
         {
           "date": "2026-11-27",
-          "value": -14.286
+          "value": -0.679
         },
         {
           "date": "2026-11-30",
-          "value": -9.11
+          "value": 5.319
         },
         {
           "date": "2026-12-01",
-          "value": -4.47
+          "value": 10.695
         },
         {
           "date": "2026-12-02",
-          "value": -6.009
+          "value": 8.912
         },
         {
           "date": "2026-12-03",
-          "value": -0.639
+          "value": 15.134
+        },
+        {
+          "date": "2026-12-04",
+          "value": 11.63
         }
       ],
-      "status": "stale",
+      "status": "ok",
       "history": [
-        {
-          "date": "2026-10-22",
-          "score": 32.6,
-          "stage": "weakening"
-        },
         {
           "date": "2026-10-23",
           "score": 32.9,
@@ -6132,23 +6096,28 @@
           "date": "2026-12-03",
           "score": 50.4,
           "stage": "improving"
+        },
+        {
+          "date": "2026-12-04",
+          "score": 69.3,
+          "stage": "improving"
         }
       ],
       "smart_money": {
         "method": "cmf_proxy",
-        "status": "unavailable",
-        "bias": "unknown",
-        "as_of": "2026-12-03",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-04",
         "source": "https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/cmf",
         "source_name": "CMF 指標說明",
         "note": "CMF20 是量價推估，不能辨識交易者身分，不是已確認的機構資金流。",
-        "price_confirmed": null
+        "cmf_20d": 0.0821,
+        "price_confirmed": true
       },
       "market_cap_rank": null,
       "market_cap": null,
       "market_cap_as_of": null,
-      "shares_as_of": null,
-      "error": "個股與指數資料日期不一致"
+      "shares_as_of": null
     },
     {
       "symbol": "3017.TW",
@@ -6871,7 +6840,7 @@
       "change_1d": -5.8172,
       "return_5d": 4.4012,
       "return_20d": -2.3923,
-      "rs_5d": 0.1823,
+      "rs_5d": 0.1822,
       "rs_20d": -5.399,
       "rs_acceleration": -20.6822,
       "volume_ratio": 0.2381,
@@ -7219,140 +7188,135 @@
       "currency": "USD",
       "laggard": false,
       "laggard_watch": false,
-      "as_of": "2026-12-03",
-      "close": 205.54,
-      "change_1d": 1.2662,
-      "return_5d": 18.5557,
-      "return_20d": 0.0488,
-      "rs_5d": 14.9827,
-      "rs_20d": 3.8671,
-      "rs_acceleration": 24.0404,
-      "volume_ratio": 0.5658,
-      "ma20_distance": 7.9781,
-      "ma20": 190.3534,
-      "ma60": 219.344,
-      "ma200": 269.8848,
-      "ma60_slope20": -10.7544,
+      "as_of": "2026-12-04",
+      "close": 191.54,
+      "change_1d": -6.8113,
+      "return_5d": 7.1792,
+      "return_20d": 8.4382,
+      "rs_5d": 7.1854,
+      "rs_20d": 9.2802,
+      "rs_acceleration": 12.1397,
+      "volume_ratio": 0.8175,
+      "ma20_distance": 0.231,
+      "ma20": 191.0986,
+      "ma60": 218.4041,
+      "ma200": 269.6287,
+      "ma60_slope20": -10.4598,
       "above_ma20": true,
       "breakout_20d": false,
-      "previous_high20": 220.1618,
-      "volume_mean20": 7761885.0,
-      "volume": 4391600.0,
+      "previous_high20": 214.3749,
+      "volume_mean20": 7338635.0,
+      "volume": 5999700.0,
       "next_session_high20": 214.3749,
-      "next_session_volume_mean20": 7338635.0,
+      "next_session_volume_mean20": 6673140.0,
       "prior_session": {
-        "as_of": "2026-12-02",
-        "close": 202.97000122070312,
-        "ma20": 190.34834823608398,
-        "high20": 220.161788328925,
-        "volume_mean20": 7761885.0
+        "as_of": "2026-12-03",
+        "close": 205.5399932861328,
+        "ma20": 190.35336303710938,
+        "high20": 214.3749120783704,
+        "volume_mean20": 7338635.0
       },
-      "score": 58.3,
+      "score": 66.9,
       "stage": "improving",
       "reasons": [
-        "5 日相對大盤 +14.98%",
-        "成交量為前 20 日均量 0.57 倍"
+        "5 日相對大盤 +7.19%",
+        "成交量為前 20 日均量 0.82 倍"
       ],
       "components": {
-        "relative_strength": 24.27,
+        "relative_strength": 33.74,
         "acceleration": 20,
         "trend": 10,
-        "volume": 0.66,
-        "breakout": 3.36
+        "volume": 3.18,
+        "breakout": 0
       },
       "series": [
         {
-          "date": "2026-11-04",
+          "date": "2026-11-05",
           "value": 0.0
         },
         {
-          "date": "2026-11-05",
-          "value": -10.105
-        },
-        {
           "date": "2026-11-06",
-          "value": -7.279
+          "value": 3.144
         },
         {
           "date": "2026-11-09",
-          "value": -0.68
+          "value": 10.485
         },
         {
           "date": "2026-11-10",
-          "value": -3.405
+          "value": 7.453
         },
         {
           "date": "2026-11-11",
-          "value": 1.38
+          "value": 12.777
         },
         {
           "date": "2026-11-12",
-          "value": 3.282
+          "value": 14.893
         },
         {
           "date": "2026-11-13",
-          "value": -0.043
+          "value": 11.194
         },
         {
           "date": "2026-11-16",
-          "value": -4.845
+          "value": 5.851
         },
         {
           "date": "2026-11-17",
-          "value": -2.993
+          "value": 7.912
         },
         {
           "date": "2026-11-18",
-          "value": -0.67
+          "value": 10.496
         },
         {
           "date": "2026-11-19",
-          "value": -3.571
+          "value": 7.269
         },
         {
           "date": "2026-11-20",
-          "value": -10.016
+          "value": 0.099
         },
         {
           "date": "2026-11-23",
-          "value": -3.686
+          "value": 7.142
         },
         {
           "date": "2026-11-24",
-          "value": -9.663
+          "value": 0.492
         },
         {
           "date": "2026-11-25",
-          "value": -9.667
+          "value": 0.487
         },
         {
           "date": "2026-11-27",
-          "value": -8.349
+          "value": 1.954
         },
         {
           "date": "2026-11-30",
-          "value": -4.337
+          "value": 6.417
         },
         {
           "date": "2026-12-01",
-          "value": 2.431
+          "value": 13.946
         },
         {
           "date": "2026-12-02",
-          "value": 2.634
+          "value": 14.171
         },
         {
           "date": "2026-12-03",
-          "value": 3.867
+          "value": 15.543
+        },
+        {
+          "date": "2026-12-04",
+          "value": 9.28
         }
       ],
-      "status": "stale",
+      "status": "ok",
       "history": [
-        {
-          "date": "2026-10-22",
-          "score": 28.6,
-          "stage": "weakening"
-        },
         {
           "date": "2026-10-23",
           "score": 28.7,
@@ -7497,23 +7461,28 @@
           "date": "2026-12-03",
           "score": 58.3,
           "stage": "improving"
+        },
+        {
+          "date": "2026-12-04",
+          "score": 66.9,
+          "stage": "improving"
         }
       ],
       "smart_money": {
         "method": "cmf_proxy",
-        "status": "unavailable",
-        "bias": "unknown",
-        "as_of": "2026-12-03",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-04",
         "source": "https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/cmf",
         "source_name": "CMF 指標說明",
         "note": "CMF20 是量價推估，不能辨識交易者身分，不是已確認的機構資金流。",
-        "price_confirmed": null
+        "cmf_20d": -0.0764,
+        "price_confirmed": true
       },
       "market_cap_rank": null,
       "market_cap": null,
       "market_cap_as_of": null,
-      "shares_as_of": null,
-      "error": "個股與指數資料日期不一致"
+      "shares_as_of": null
     },
     {
       "symbol": "2308.TW",
@@ -9290,140 +9259,135 @@
       "currency": "USD",
       "laggard": false,
       "laggard_watch": false,
-      "as_of": "2026-12-03",
-      "close": 356.01,
-      "change_1d": 1.1076,
-      "return_5d": 12.0198,
-      "return_20d": 1.1395,
-      "rs_5d": 8.6437,
-      "rs_20d": 4.9994,
-      "rs_acceleration": 12.8696,
-      "volume_ratio": 0.592,
-      "ma20_distance": 4.782,
-      "ma20": 339.7626,
-      "ma60": 385.1421,
-      "ma200": 393.1233,
-      "ma60_slope20": -6.3793,
+      "as_of": "2026-12-04",
+      "close": 342.78,
+      "change_1d": -3.7162,
+      "return_5d": 5.173,
+      "return_20d": 5.1412,
+      "rs_5d": 5.1791,
+      "rs_20d": 5.9576,
+      "rs_acceleration": 8.2295,
+      "volume_ratio": 0.7346,
+      "ma20_distance": 0.6398,
+      "ma20": 340.6007,
+      "ma60": 384.0568,
+      "ma200": 392.972,
+      "ma60_slope20": -6.1392,
       "above_ma20": true,
       "breakout_20d": false,
-      "previous_high20": 377.0721,
-      "volume_mean20": 3358800.0,
-      "volume": 1988500.0,
+      "previous_high20": 368.63,
+      "volume_mean20": 3156735.0,
+      "volume": 2318800.0,
       "next_session_high20": 368.63,
-      "next_session_volume_mean20": 3156735.0,
+      "next_session_volume_mean20": 2943000.0,
       "prior_session": {
-        "as_of": "2026-12-02",
-        "close": 352.1099853515625,
-        "ma20": 339.56207885742185,
-        "high20": 377.0720504281345,
-        "volume_mean20": 3358800.0
+        "as_of": "2026-12-03",
+        "close": 356.010009765625,
+        "ma20": 339.76262817382815,
+        "high20": 368.6300048828125,
+        "volume_mean20": 3156735.0
       },
-      "score": 61.6,
+      "score": 63.3,
       "stage": "improving",
       "reasons": [
-        "5 日相對大盤 +8.64%",
-        "成交量為前 20 日均量 0.59 倍"
+        "5 日相對大盤 +5.18%",
+        "成交量為前 20 日均量 0.73 倍"
       ],
       "components": {
-        "relative_strength": 26.25,
+        "relative_strength": 27.93,
         "acceleration": 20,
         "trend": 10,
-        "volume": 0.92,
-        "breakout": 4.41
+        "volume": 2.35,
+        "breakout": 2.99
       },
       "series": [
         {
-          "date": "2026-11-04",
+          "date": "2026-11-05",
           "value": 0.0
         },
         {
-          "date": "2026-11-05",
-          "value": -3.163
-        },
-        {
           "date": "2026-11-06",
-          "value": 0.873
+          "value": 4.168
         },
         {
           "date": "2026-11-09",
-          "value": 3.631
+          "value": 7.016
         },
         {
           "date": "2026-11-10",
-          "value": 2.875
+          "value": 6.235
         },
         {
           "date": "2026-11-11",
-          "value": 3.38
+          "value": 6.757
         },
         {
           "date": "2026-11-12",
-          "value": 3.293
+          "value": 6.667
         },
         {
           "date": "2026-11-13",
-          "value": 1.959
+          "value": 5.29
         },
         {
           "date": "2026-11-16",
-          "value": -0.785
+          "value": 2.456
         },
         {
           "date": "2026-11-17",
-          "value": 0.312
+          "value": 3.588
         },
         {
           "date": "2026-11-18",
-          "value": 0.91
+          "value": 4.206
         },
         {
           "date": "2026-11-19",
-          "value": 0.623
+          "value": 3.91
         },
         {
           "date": "2026-11-20",
-          "value": -1.593
+          "value": 1.621
         },
         {
           "date": "2026-11-23",
-          "value": 1.512
+          "value": 4.827
         },
         {
           "date": "2026-11-24",
-          "value": -3.157
+          "value": 0.006
         },
         {
           "date": "2026-11-25",
-          "value": -3.354
+          "value": -0.198
         },
         {
           "date": "2026-11-27",
-          "value": -2.446
+          "value": 0.74
         },
         {
           "date": "2026-11-30",
-          "value": -1.723
+          "value": 1.486
         },
         {
           "date": "2026-12-01",
-          "value": 3.653
+          "value": 7.038
         },
         {
           "date": "2026-12-02",
-          "value": 3.915
+          "value": 7.309
         },
         {
           "date": "2026-12-03",
-          "value": 4.999
+          "value": 8.429
+        },
+        {
+          "date": "2026-12-04",
+          "value": 5.958
         }
       ],
-      "status": "stale",
+      "status": "ok",
       "history": [
-        {
-          "date": "2026-10-22",
-          "score": 17.7,
-          "stage": "weakening"
-        },
         {
           "date": "2026-10-23",
           "score": 17.0,
@@ -9568,23 +9532,28 @@
           "date": "2026-12-03",
           "score": 61.6,
           "stage": "improving"
+        },
+        {
+          "date": "2026-12-04",
+          "score": 63.3,
+          "stage": "improving"
         }
       ],
       "smart_money": {
         "method": "cmf_proxy",
-        "status": "unavailable",
-        "bias": "unknown",
-        "as_of": "2026-12-03",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-04",
         "source": "https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/cmf",
         "source_name": "CMF 指標說明",
         "note": "CMF20 是量價推估，不能辨識交易者身分，不是已確認的機構資金流。",
-        "price_confirmed": null
+        "cmf_20d": -0.0907,
+        "price_confirmed": true
       },
       "market_cap_rank": null,
       "market_cap": null,
       "market_cap_as_of": null,
-      "shares_as_of": null,
-      "error": "個股與指數資料日期不一致"
+      "shares_as_of": null
     },
     {
       "symbol": "2345.TW",
@@ -10655,140 +10624,135 @@
       "currency": "USD",
       "laggard": false,
       "laggard_watch": false,
-      "as_of": "2026-12-03",
-      "close": 201.15,
-      "change_1d": 1.1414,
-      "return_5d": 22.6599,
-      "return_20d": 12.7017,
-      "rs_5d": 18.9632,
-      "rs_20d": 17.0028,
-      "rs_acceleration": 32.748,
-      "volume_ratio": 1.0685,
-      "ma20_distance": 9.0303,
-      "ma20": 184.49,
-      "ma60": 190.8782,
-      "ma200": 170.2837,
-      "ma60_slope20": -1.7074,
+      "as_of": "2026-12-04",
+      "close": 196.05,
+      "change_1d": -2.5354,
+      "return_5d": 12.2017,
+      "return_20d": 23.1779,
+      "rs_5d": 12.2082,
+      "rs_20d": 24.1344,
+      "rs_acceleration": 21.5826,
+      "volume_ratio": 0.6758,
+      "ma20_distance": 5.214,
+      "ma20": 186.3345,
+      "ma60": 190.9958,
+      "ma200": 170.5778,
+      "ma60_slope20": -1.2115,
       "above_ma20": true,
       "breakout_20d": false,
       "previous_high20": 212.155,
-      "volume_mean20": 9562255.0,
-      "volume": 10217000.0,
+      "volume_mean20": 9142420.0,
+      "volume": 6178200.0,
       "next_session_high20": 212.155,
-      "next_session_volume_mean20": 9142420.0,
+      "next_session_volume_mean20": 8708485.0,
       "prior_session": {
-        "as_of": "2026-12-02",
-        "close": 198.8800048828125,
-        "ma20": 183.35650024414062,
+        "as_of": "2026-12-03",
+        "close": 201.14999389648438,
+        "ma20": 184.4900001525879,
         "high20": 212.15499877929688,
-        "volume_mean20": 9562255.0
+        "volume_mean20": 9142420.0
       },
-      "score": 75.5,
+      "score": 69.2,
       "stage": "improving",
       "reasons": [
-        "5 日相對大盤 +18.96%",
-        "成交量為前 20 日均量 1.07 倍"
+        "5 日相對大盤 +12.21%",
+        "成交量為前 20 日均量 0.68 倍"
       ],
       "components": {
         "relative_strength": 35,
         "acceleration": 20,
         "trend": 10,
-        "volume": 5.68,
-        "breakout": 4.81
+        "volume": 1.76,
+        "breakout": 2.41
       },
       "series": [
         {
-          "date": "2026-11-04",
+          "date": "2026-11-05",
           "value": 0.0
         },
         {
-          "date": "2026-11-05",
-          "value": -6.764
-        },
-        {
           "date": "2026-11-06",
-          "value": -0.259
+          "value": 6.977
         },
         {
           "date": "2026-11-09",
-          "value": 6.225
+          "value": 13.93
         },
         {
           "date": "2026-11-10",
-          "value": 5.976
+          "value": 13.663
         },
         {
           "date": "2026-11-11",
-          "value": 11.199
+          "value": 19.265
         },
         {
           "date": "2026-11-12",
-          "value": 17.239
+          "value": 25.744
         },
         {
           "date": "2026-11-13",
-          "value": 12.395
+          "value": 20.548
         },
         {
           "date": "2026-11-16",
-          "value": 8.628
+          "value": 16.508
         },
         {
           "date": "2026-11-17",
-          "value": 9.402
+          "value": 17.338
         },
         {
           "date": "2026-11-18",
-          "value": 14.077
+          "value": 22.353
         },
         {
           "date": "2026-11-19",
-          "value": 13.816
+          "value": 22.072
         },
         {
           "date": "2026-11-20",
-          "value": 4.492
+          "value": 12.072
         },
         {
           "date": "2026-11-23",
-          "value": 6.137
+          "value": 13.836
         },
         {
           "date": "2026-11-24",
-          "value": 0.836
+          "value": 8.151
         },
         {
           "date": "2026-11-25",
-          "value": -1.648
+          "value": 5.487
         },
         {
           "date": "2026-11-27",
-          "value": 3.146
+          "value": 10.629
         },
         {
           "date": "2026-11-30",
-          "value": 6.823
+          "value": 14.572
         },
         {
           "date": "2026-12-01",
-          "value": 13.866
+          "value": 22.126
         },
         {
           "date": "2026-12-02",
-          "value": 15.756
+          "value": 24.154
         },
         {
           "date": "2026-12-03",
-          "value": 17.003
+          "value": 25.491
+        },
+        {
+          "date": "2026-12-04",
+          "value": 24.134
         }
       ],
-      "status": "stale",
+      "status": "ok",
       "history": [
-        {
-          "date": "2026-10-22",
-          "score": 40.3,
-          "stage": "weakening"
-        },
         {
           "date": "2026-10-23",
           "score": 33.9,
@@ -10933,23 +10897,28 @@
           "date": "2026-12-03",
           "score": 75.5,
           "stage": "improving"
+        },
+        {
+          "date": "2026-12-04",
+          "score": 69.2,
+          "stage": "improving"
         }
       ],
       "smart_money": {
         "method": "cmf_proxy",
-        "status": "unavailable",
-        "bias": "unknown",
-        "as_of": "2026-12-03",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-04",
         "source": "https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/cmf",
         "source_name": "CMF 指標說明",
         "note": "CMF20 是量價推估，不能辨識交易者身分，不是已確認的機構資金流。",
-        "price_confirmed": null
+        "cmf_20d": 0.102,
+        "price_confirmed": true
       },
       "market_cap_rank": null,
       "market_cap": null,
       "market_cap_as_of": null,
-      "shares_as_of": null,
-      "error": "個股與指數資料日期不一致"
+      "shares_as_of": null
     },
     {
       "symbol": "CSCO",
@@ -10960,141 +10929,135 @@
       "currency": "USD",
       "laggard": false,
       "laggard_watch": false,
-      "as_of": "2026-12-03",
-      "close": 109.06,
-      "change_1d": 7.5118,
-      "return_5d": 15.7749,
-      "return_20d": 5.2601,
-      "rs_5d": 12.2857,
-      "rs_20d": 9.2772,
-      "rs_acceleration": 13.4514,
-      "volume_ratio": 1.4455,
-      "ma20_distance": 11.8983,
-      "ma20": 97.4635,
-      "ma60": 105.2968,
-      "ma200": 102.8525,
-      "ma60_slope20": -4.08,
+      "as_of": "2026-12-04",
+      "close": 109.46,
+      "change_1d": 0.3668,
+      "return_5d": 12.7988,
+      "return_20d": 14.3544,
+      "rs_5d": 12.8053,
+      "rs_20d": 15.2423,
+      "rs_acceleration": 12.0427,
+      "volume_ratio": 0.9643,
+      "ma20_distance": 11.5226,
+      "ma20": 98.1505,
+      "ma60": 105.3374,
+      "ma200": 103.0121,
+      "ma60_slope20": -3.6381,
       "above_ma20": true,
-      "breakout_20d": true,
-      "previous_high20": 105.08,
-      "volume_mean20": 23685130.0,
-      "volume": 34236700.0,
+      "breakout_20d": false,
+      "previous_high20": 111.72,
+      "volume_mean20": 23921065.0,
+      "volume": 23067200.0,
       "next_session_high20": 111.72,
-      "next_session_volume_mean20": 23921065.0,
+      "next_session_volume_mean20": 23201465.0,
       "prior_session": {
-        "as_of": "2026-12-02",
-        "close": 101.44000244140625,
-        "ma20": 97.19099998474121,
-        "high20": 105.08000183105469,
-        "volume_mean20": 23685130.0
+        "as_of": "2026-12-03",
+        "close": 109.05999755859375,
+        "ma20": 97.46349983215332,
+        "high20": 111.72000122070312,
+        "volume_mean20": 23921065.0
       },
-      "score": 83.2,
+      "score": 77.6,
       "stage": "improving",
       "reasons": [
-        "收盤突破前 20 日最高價",
-        "5 日相對大盤 +12.29%",
-        "成交量為前 20 日均量 1.45 倍"
+        "5 日相對大盤 +12.81%",
+        "成交量為前 20 日均量 0.96 倍"
       ],
       "components": {
-        "relative_strength": 33.74,
+        "relative_strength": 35,
         "acceleration": 20,
         "trend": 10,
-        "volume": 9.45,
-        "breakout": 10
+        "volume": 4.64,
+        "breakout": 7.98
       },
       "series": [
         {
-          "date": "2026-11-04",
+          "date": "2026-11-05",
           "value": 0.0
         },
         {
-          "date": "2026-11-05",
-          "value": -3.408
-        },
-        {
           "date": "2026-11-06",
-          "value": -5.592
+          "value": -2.261
         },
         {
           "date": "2026-11-09",
-          "value": -3.038
+          "value": 0.383
         },
         {
           "date": "2026-11-10",
-          "value": -3.158
+          "value": 0.259
         },
         {
           "date": "2026-11-11",
-          "value": -1.867
+          "value": 1.595
         },
         {
           "date": "2026-11-12",
-          "value": -0.296
+          "value": 3.221
         },
         {
           "date": "2026-11-13",
-          "value": -6.143
+          "value": -2.831
         },
         {
           "date": "2026-11-16",
-          "value": -5.427
+          "value": -2.091
         },
         {
           "date": "2026-11-17",
-          "value": -3.851
+          "value": -0.459
         },
         {
           "date": "2026-11-18",
-          "value": -1.532
+          "value": 1.943
         },
         {
           "date": "2026-11-19",
-          "value": -2.068
+          "value": 1.387
         },
         {
           "date": "2026-11-20",
-          "value": -2.666
+          "value": 0.768
         },
         {
           "date": "2026-11-23",
-          "value": -0.745
+          "value": 2.757
         },
         {
           "date": "2026-11-24",
-          "value": -3.143
+          "value": 0.274
         },
         {
           "date": "2026-11-25",
-          "value": -2.679
+          "value": 0.754
         },
         {
           "date": "2026-11-27",
-          "value": -1.321
+          "value": 2.16
         },
         {
           "date": "2026-11-30",
-          "value": -0.855
+          "value": 2.643
         },
         {
           "date": "2026-12-01",
-          "value": 1.907
+          "value": 5.502
         },
         {
           "date": "2026-12-02",
-          "value": 1.707
+          "value": 5.295
         },
         {
           "date": "2026-12-03",
-          "value": 9.277
+          "value": 13.133
+        },
+        {
+          "date": "2026-12-04",
+          "value": 15.242
         }
       ],
-      "status": "stale",
+      "status": "ok",
       "history": [
-        {
-          "date": "2026-10-22",
-          "score": 33.2,
-          "stage": "weakening"
-        },
         {
           "date": "2026-10-23",
           "score": 44.2,
@@ -11239,23 +11202,28 @@
           "date": "2026-12-03",
           "score": 83.2,
           "stage": "improving"
+        },
+        {
+          "date": "2026-12-04",
+          "score": 77.6,
+          "stage": "improving"
         }
       ],
       "smart_money": {
         "method": "cmf_proxy",
-        "status": "unavailable",
-        "bias": "unknown",
-        "as_of": "2026-12-03",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-04",
         "source": "https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/cmf",
         "source_name": "CMF 指標說明",
         "note": "CMF20 是量價推估，不能辨識交易者身分，不是已確認的機構資金流。",
-        "price_confirmed": null
+        "cmf_20d": 0.1185,
+        "price_confirmed": true
       },
       "market_cap_rank": null,
       "market_cap": null,
       "market_cap_as_of": null,
-      "shares_as_of": null,
-      "error": "個股與指數資料日期不一致"
+      "shares_as_of": null
     },
     {
       "symbol": "3037.TW",
@@ -12681,140 +12649,136 @@
       "currency": "USD",
       "laggard": false,
       "laggard_watch": false,
-      "as_of": "2026-12-03",
-      "close": 73.48,
-      "change_1d": 1.914,
-      "return_5d": 26.3194,
-      "return_20d": 0.1363,
-      "rs_5d": 22.5124,
-      "rs_20d": 3.9579,
-      "rs_acceleration": 37.0627,
-      "volume_ratio": 0.5135,
-      "ma20_distance": 7.1449,
-      "ma20": 68.58,
-      "ma60": 95.4665,
-      "ma200": 125.0796,
-      "ma60_slope20": -15.8923,
-      "above_ma20": true,
+      "as_of": "2026-12-04",
+      "close": 65.43,
+      "change_1d": -10.9554,
+      "return_5d": 3.594,
+      "return_20d": 5.1591,
+      "rs_5d": 3.6,
+      "rs_20d": 5.9756,
+      "rs_acceleration": 12.2662,
+      "volume_ratio": 0.7415,
+      "ma20_distance": -4.8159,
+      "ma20": 68.7405,
+      "ma60": 94.518,
+      "ma200": 124.9048,
+      "ma60_slope20": -15.7896,
+      "above_ma20": false,
       "breakout_20d": false,
       "previous_high20": 81.47,
-      "volume_mean20": 4301765.0,
-      "volume": 2208800.0,
+      "volume_mean20": 4184520.0,
+      "volume": 3102800.0,
       "next_session_high20": 81.47,
-      "next_session_volume_mean20": 4184520.0,
+      "next_session_volume_mean20": 3852360.0,
       "prior_session": {
-        "as_of": "2026-12-02",
-        "close": 72.0999984741211,
-        "ma20": 68.57499980926514,
+        "as_of": "2026-12-03",
+        "close": 73.4800033569336,
+        "ma20": 68.58000011444092,
         "high20": 81.47000122070312,
-        "volume_mean20": 4301765.0
+        "volume_mean20": 4184520.0
       },
-      "score": 54.8,
-      "stage": "improving",
+      "score": 50.4,
+      "stage": "watch",
       "reasons": [
-        "5 日相對大盤 +22.51%",
-        "成交量為前 20 日均量 0.51 倍"
+        "5 日相對大盤 +3.60%",
+        "成交量為前 20 日均量 0.74 倍",
+        "收盤低於 20 日均線"
       ],
       "components": {
-        "relative_strength": 24.43,
+        "relative_strength": 27.96,
         "acceleration": 20,
-        "trend": 10,
-        "volume": 0.13,
-        "breakout": 0.19
+        "trend": 0,
+        "volume": 2.41,
+        "breakout": 0
       },
       "series": [
         {
-          "date": "2026-11-04",
+          "date": "2026-11-05",
           "value": 0.0
         },
         {
-          "date": "2026-11-05",
-          "value": -11.347
-        },
-        {
           "date": "2026-11-06",
-          "value": -5.532
+          "value": 6.56
         },
         {
           "date": "2026-11-09",
-          "value": 4.543
+          "value": 17.924
         },
         {
           "date": "2026-11-10",
-          "value": 0.628
+          "value": 13.507
         },
         {
           "date": "2026-11-11",
-          "value": 8.225
+          "value": 22.077
         },
         {
           "date": "2026-11-12",
-          "value": 5.269
+          "value": 18.743
         },
         {
           "date": "2026-11-13",
-          "value": 2.649
+          "value": 15.787
         },
         {
           "date": "2026-11-16",
-          "value": -3.58
+          "value": 8.762
         },
         {
           "date": "2026-11-17",
-          "value": -4.736
+          "value": 7.457
         },
         {
           "date": "2026-11-18",
-          "value": -0.696
+          "value": 12.014
         },
         {
           "date": "2026-11-19",
-          "value": -0.71
+          "value": 11.999
         },
         {
           "date": "2026-11-20",
-          "value": -10.769
+          "value": 0.652
         },
         {
           "date": "2026-11-23",
-          "value": -0.726
+          "value": 11.981
         },
         {
           "date": "2026-11-24",
-          "value": -13.542
+          "value": -2.476
         },
         {
           "date": "2026-11-25",
-          "value": -15.145
+          "value": -4.284
         },
         {
           "date": "2026-11-27",
-          "value": -9.314
+          "value": 2.293
         },
         {
           "date": "2026-11-30",
-          "value": -4.377
+          "value": 7.863
         },
         {
           "date": "2026-12-01",
-          "value": 3.403
+          "value": 16.638
         },
         {
           "date": "2026-12-02",
-          "value": 2.071
+          "value": 15.135
         },
         {
           "date": "2026-12-03",
-          "value": 3.958
+          "value": 17.264
+        },
+        {
+          "date": "2026-12-04",
+          "value": 5.976
         }
       ],
-      "status": "stale",
+      "status": "ok",
       "history": [
-        {
-          "date": "2026-10-22",
-          "score": 15,
-          "stage": "weakening"
-        },
         {
           "date": "2026-10-23",
           "score": 35,
@@ -12959,23 +12923,28 @@
           "date": "2026-12-03",
           "score": 54.8,
           "stage": "improving"
+        },
+        {
+          "date": "2026-12-04",
+          "score": 50.4,
+          "stage": "watch"
         }
       ],
       "smart_money": {
         "method": "cmf_proxy",
-        "status": "unavailable",
-        "bias": "unknown",
-        "as_of": "2026-12-03",
+        "status": "ok",
+        "bias": "mixed",
+        "as_of": "2026-12-04",
         "source": "https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/cmf",
         "source_name": "CMF 指標說明",
         "note": "CMF20 是量價推估，不能辨識交易者身分，不是已確認的機構資金流。",
-        "price_confirmed": null
+        "cmf_20d": -0.0215,
+        "price_confirmed": false
       },
       "market_cap_rank": null,
       "market_cap": null,
       "market_cap_as_of": null,
-      "shares_as_of": null,
-      "error": "個股與指數資料日期不一致"
+      "shares_as_of": null
     },
     {
       "symbol": "8210.TW",
@@ -12993,7 +12962,7 @@
       "return_20d": -9.5238,
       "rs_5d": 0.0078,
       "rs_20d": -12.3108,
-      "rs_acceleration": -2.4711,
+      "rs_acceleration": -2.4712,
       "volume_ratio": 0.4359,
       "ma20_distance": -3.3363,
       "ma20": 511.05,
@@ -15106,140 +15075,135 @@
       "currency": "USD",
       "laggard": false,
       "laggard_watch": false,
-      "as_of": "2026-12-03",
-      "close": 82.08,
-      "change_1d": 0.2688,
-      "return_5d": 12.3153,
-      "return_20d": 3.8856,
-      "rs_5d": 8.9303,
-      "rs_20d": 7.8502,
-      "rs_acceleration": 11.3107,
-      "volume_ratio": 0.7149,
-      "ma20_distance": 6.3467,
-      "ma20": 77.1815,
-      "ma60": 80.1906,
-      "ma200": 75.7495,
-      "ma60_slope20": -1.4305,
+      "as_of": "2026-12-04",
+      "close": 79.33,
+      "change_1d": -3.3504,
+      "return_5d": 5.5763,
+      "return_20d": 10.7342,
+      "rs_5d": 5.5823,
+      "rs_20d": 11.5941,
+      "rs_acceleration": 7.8607,
+      "volume_ratio": 0.6256,
+      "ma20_distance": 2.2742,
+      "ma20": 77.566,
+      "ma60": 80.1774,
+      "ma200": 75.77,
+      "ma60_slope20": -1.1794,
       "above_ma20": true,
       "breakout_20d": false,
       "previous_high20": 84.91,
-      "volume_mean20": 16222580.0,
-      "volume": 11596800.0,
+      "volume_mean20": 15794370.0,
+      "volume": 9880300.0,
       "next_session_high20": 84.91,
-      "next_session_volume_mean20": 15794370.0,
+      "next_session_volume_mean20": 14983080.0,
       "prior_session": {
-        "as_of": "2026-12-02",
-        "close": 81.86000061035156,
-        "ma20": 77.02800025939942,
+        "as_of": "2026-12-03",
+        "close": 82.08000183105469,
+        "ma20": 77.18150024414062,
         "high20": 84.91000366210938,
-        "volume_mean20": 16222580.0
+        "volume_mean20": 15794370.0
       },
-      "score": 70.1,
+      "score": 69.7,
       "stage": "improving",
       "reasons": [
-        "5 日相對大盤 +8.93%",
-        "成交量為前 20 日均量 0.71 倍"
+        "5 日相對大盤 +5.58%",
+        "成交量為前 20 日均量 0.63 倍"
       ],
       "components": {
-        "relative_strength": 31.24,
+        "relative_strength": 35,
         "acceleration": 20,
         "trend": 10,
-        "volume": 2.15,
-        "breakout": 6.67
+        "volume": 1.26,
+        "breakout": 3.43
       },
       "series": [
         {
-          "date": "2026-11-04",
+          "date": "2026-11-05",
           "value": 0.0
         },
         {
-          "date": "2026-11-05",
-          "value": -5.199
-        },
-        {
           "date": "2026-11-06",
-          "value": -1.604
+          "value": 3.791
         },
         {
           "date": "2026-11-09",
-          "value": 4.028
+          "value": 9.733
         },
         {
           "date": "2026-11-10",
-          "value": 3.446
+          "value": 9.119
         },
         {
           "date": "2026-11-11",
-          "value": 1.292
+          "value": 6.847
         },
         {
           "date": "2026-11-12",
-          "value": 2.049
+          "value": 7.645
         },
         {
           "date": "2026-11-13",
-          "value": 0.675
+          "value": 6.196
         },
         {
           "date": "2026-11-16",
-          "value": -1.029
+          "value": 4.398
         },
         {
           "date": "2026-11-17",
-          "value": 1.229
+          "value": 6.78
         },
         {
           "date": "2026-11-18",
-          "value": 1.423
+          "value": 6.985
         },
         {
           "date": "2026-11-19",
-          "value": 2.535
+          "value": 8.158
         },
         {
           "date": "2026-11-20",
-          "value": -1.82
+          "value": 3.564
         },
         {
           "date": "2026-11-23",
-          "value": 4.087
+          "value": 9.794
         },
         {
           "date": "2026-11-24",
-          "value": -0.716
+          "value": 4.728
         },
         {
           "date": "2026-11-25",
-          "value": -0.992
+          "value": 4.438
         },
         {
           "date": "2026-11-27",
-          "value": 0.199
+          "value": 5.694
         },
         {
           "date": "2026-11-30",
-          "value": 5.04
+          "value": 10.8
         },
         {
           "date": "2026-12-01",
-          "value": 10.15
+          "value": 16.19
         },
         {
           "date": "2026-12-02",
-          "value": 7.63
+          "value": 13.532
         },
         {
           "date": "2026-12-03",
-          "value": 7.85
+          "value": 13.765
+        },
+        {
+          "date": "2026-12-04",
+          "value": 11.594
         }
       ],
-      "status": "stale",
+      "status": "ok",
       "history": [
-        {
-          "date": "2026-10-22",
-          "score": 21.9,
-          "stage": "weakening"
-        },
         {
           "date": "2026-10-23",
           "score": 28.6,
@@ -15384,23 +15348,28 @@
           "date": "2026-12-03",
           "score": 70.1,
           "stage": "improving"
+        },
+        {
+          "date": "2026-12-04",
+          "score": 69.7,
+          "stage": "improving"
         }
       ],
       "smart_money": {
         "method": "cmf_proxy",
-        "status": "unavailable",
-        "bias": "unknown",
-        "as_of": "2026-12-03",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-04",
         "source": "https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/cmf",
         "source_name": "CMF 指標說明",
         "note": "CMF20 是量價推估，不能辨識交易者身分，不是已確認的機構資金流。",
-        "price_confirmed": null
+        "cmf_20d": 0.0834,
+        "price_confirmed": true
       },
       "market_cap_rank": null,
       "market_cap": null,
       "market_cap_as_of": null,
-      "shares_as_of": null,
-      "error": "個股與指數資料日期不一致"
+      "shares_as_of": null
     },
     {
       "symbol": "2233.TW",
@@ -17177,140 +17146,135 @@
       "currency": "USD",
       "laggard": false,
       "laggard_watch": false,
-      "as_of": "2026-12-03",
-      "close": 406.93,
-      "change_1d": 1.5852,
-      "return_5d": 5.7208,
-      "return_20d": -7.9928,
-      "rs_5d": 2.5346,
-      "rs_20d": -4.4815,
-      "rs_acceleration": 3.394,
-      "volume_ratio": 0.4948,
-      "ma20_distance": 4.1036,
-      "ma20": 390.8895,
-      "ma60": 417.5457,
-      "ma200": 422.6827,
-      "ma60_slope20": -3.1414,
+      "as_of": "2026-12-04",
+      "close": 402.62,
+      "change_1d": -1.0591,
+      "return_5d": 2.123,
+      "return_20d": 6.0427,
+      "rs_5d": 2.1289,
+      "rs_20d": 6.8661,
+      "rs_acceleration": 0.9341,
+      "volume_ratio": 0.5057,
+      "ma20_distance": 2.6996,
+      "ma20": 392.0366,
+      "ma60": 417.2585,
+      "ma200": 422.7449,
+      "ma60_slope20": -2.9502,
       "above_ma20": true,
       "breakout_20d": false,
-      "previous_high20": 447.0535,
-      "volume_mean20": 1214950.0,
-      "volume": 601200.0,
+      "previous_high20": 413.5048,
+      "volume_mean20": 1182430.0,
+      "volume": 598000.0,
       "next_session_high20": 413.5048,
-      "next_session_volume_mean20": 1182430.0,
+      "next_session_volume_mean20": 1071920.0,
       "prior_session": {
-        "as_of": "2026-12-02",
-        "close": 400.5799865722656,
-        "ma20": 392.6570098876953,
-        "high20": 447.0535124725189,
-        "volume_mean20": 1214950.0
+        "as_of": "2026-12-03",
+        "close": 406.92999267578125,
+        "ma20": 390.88947143554685,
+        "high20": 413.5048189959545,
+        "volume_mean20": 1182430.0
       },
-      "score": 37.5,
+      "score": 58.8,
       "stage": "improving",
       "reasons": [
-        "5 日相對大盤 +2.53%",
-        "成交量為前 20 日均量 0.49 倍"
+        "5 日相對大盤 +2.13%",
+        "成交量為前 20 日均量 0.51 倍"
       ],
       "components": {
-        "relative_strength": 9.66,
-        "acceleration": 16.79,
+        "relative_strength": 29.52,
+        "acceleration": 11.87,
         "trend": 10,
-        "volume": 0,
-        "breakout": 1.02
+        "volume": 0.06,
+        "breakout": 7.37
       },
       "series": [
         {
-          "date": "2026-11-04",
+          "date": "2026-11-05",
           "value": 0.0
         },
         {
-          "date": "2026-11-05",
-          "value": -10.245
-        },
-        {
           "date": "2026-11-06",
-          "value": -11.745
+          "value": -1.671
         },
         {
           "date": "2026-11-09",
-          "value": -10.671
+          "value": -0.475
         },
         {
           "date": "2026-11-10",
-          "value": -8.53
+          "value": 1.911
         },
         {
           "date": "2026-11-11",
-          "value": -7.659
+          "value": 2.881
         },
         {
           "date": "2026-11-12",
-          "value": -7.785
+          "value": 2.741
         },
         {
           "date": "2026-11-13",
-          "value": -7.809
+          "value": 2.714
         },
         {
           "date": "2026-11-16",
-          "value": -9.782
+          "value": 0.516
         },
         {
           "date": "2026-11-17",
-          "value": -7.341
+          "value": 3.236
         },
         {
           "date": "2026-11-18",
-          "value": -6.035
+          "value": 4.691
         },
         {
           "date": "2026-11-19",
-          "value": -7.191
+          "value": 3.403
         },
         {
           "date": "2026-11-20",
-          "value": -8.952
+          "value": 1.441
         },
         {
           "date": "2026-11-23",
-          "value": -8.129
+          "value": 2.358
         },
         {
           "date": "2026-11-24",
-          "value": -7.823
+          "value": 2.699
         },
         {
           "date": "2026-11-25",
-          "value": -6.843
+          "value": 3.791
         },
         {
           "date": "2026-11-27",
-          "value": -6.082
+          "value": 4.638
         },
         {
           "date": "2026-11-30",
-          "value": -6.348
+          "value": 4.343
         },
         {
           "date": "2026-12-01",
-          "value": -4.268
+          "value": 6.659
         },
         {
           "date": "2026-12-02",
-          "value": -5.912
+          "value": 4.828
         },
         {
           "date": "2026-12-03",
-          "value": -4.481
+          "value": 6.422
+        },
+        {
+          "date": "2026-12-04",
+          "value": 6.866
         }
       ],
-      "status": "stale",
+      "status": "ok",
       "history": [
-        {
-          "date": "2026-10-22",
-          "score": 59.0,
-          "stage": "watch"
-        },
         {
           "date": "2026-10-23",
           "score": 48.5,
@@ -17455,23 +17419,28 @@
           "date": "2026-12-03",
           "score": 37.5,
           "stage": "improving"
+        },
+        {
+          "date": "2026-12-04",
+          "score": 58.8,
+          "stage": "improving"
         }
       ],
       "smart_money": {
         "method": "cmf_proxy",
-        "status": "unavailable",
-        "bias": "unknown",
-        "as_of": "2026-12-03",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-04",
         "source": "https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/cmf",
         "source_name": "CMF 指標說明",
         "note": "CMF20 是量價推估，不能辨識交易者身分，不是已確認的機構資金流。",
-        "price_confirmed": null
+        "cmf_20d": -0.1851,
+        "price_confirmed": true
       },
       "market_cap_rank": null,
       "market_cap": null,
       "market_cap_as_of": null,
-      "shares_as_of": null,
-      "error": "個股與指數資料日期不一致"
+      "shares_as_of": null
     },
     {
       "symbol": "2317.TW",
@@ -18549,7 +18518,7 @@
       "return_20d": 13.6449,
       "rs_5d": -2.273,
       "rs_20d": 10.1442,
-      "rs_acceleration": -11.5072,
+      "rs_acceleration": -11.5073,
       "volume_ratio": 0.4639,
       "ma20_distance": 2.9026,
       "ma20": 590.85,
@@ -20923,7 +20892,7 @@
       "change_1d": -3.4848,
       "return_5d": 0.7911,
       "return_20d": -4.7833,
-      "rs_5d": -3.2819,
+      "rs_5d": -3.282,
       "rs_20d": -7.7163,
       "rs_acceleration": -0.9797,
       "volume_ratio": 0.6715,
@@ -22339,7 +22308,7 @@
       "change_1d": 2.5641,
       "return_5d": 14.1227,
       "return_20d": -4.0767,
-      "rs_5d": 9.5109,
+      "rs_5d": 9.5108,
       "rs_20d": -7.0315,
       "rs_acceleration": 20.261,
       "volume_ratio": 1.3298,
@@ -27641,7 +27610,7 @@
       "change_1d": -5.7471,
       "return_5d": 5.1282,
       "return_20d": 3.47,
-      "rs_5d": 0.8799,
+      "rs_5d": 0.8798,
       "rs_20d": 0.2828,
       "rs_acceleration": 1.5719,
       "volume_ratio": 0.4697,
@@ -31884,7 +31853,7 @@
       "change_1d": -1.5351,
       "return_5d": 1.3544,
       "return_20d": -9.3845,
-      "rs_5d": -2.7414,
+      "rs_5d": -2.7415,
       "rs_20d": -12.1757,
       "rs_acceleration": -0.2428,
       "volume_ratio": 0.453,
@@ -32945,7 +32914,7 @@
       "change_1d": -2.7559,
       "return_5d": 1.6461,
       "return_20d": 2.9167,
-      "rs_5d": -2.4615,
+      "rs_5d": -2.4616,
       "rs_20d": -0.2535,
       "rs_acceleration": -7.0416,
       "volume_ratio": 0.7468,
@@ -39043,7 +39012,7 @@
       "return_20d": -10.8772,
       "rs_5d": -2.1142,
       "rs_20d": -13.6225,
-      "rs_acceleration": 6.2169,
+      "rs_acceleration": 6.2168,
       "volume_ratio": 0.5234,
       "ma20_distance": -3.8971,
       "ma20": 132.15,
@@ -42858,7 +42827,7 @@
       "return_20d": -10.643,
       "rs_5d": -1.7244,
       "rs_20d": -13.3955,
-      "rs_acceleration": 5.1873,
+      "rs_acceleration": 5.1872,
       "volume_ratio": 0.7079,
       "ma20_distance": -1.6893,
       "ma20": 81.985,
@@ -44515,7 +44484,7 @@
       "return_5d": 17.3759,
       "return_20d": 14.5329,
       "rs_5d": 12.6326,
-      "rs_20d": 11.0049,
+      "rs_20d": 11.0048,
       "rs_acceleration": 14.8986,
       "volume_ratio": 0.7651,
       "ma20_distance": -0.3312,
@@ -45582,13 +45551,13 @@
       "name": "AI 晶片／晶圓",
       "market": "US",
       "count": 3,
-      "usable": 0,
-      "coverage": 0,
-      "status": "insufficient",
-      "score": null,
-      "breadth": null,
-      "rs_5d": null,
-      "return_20d": null
+      "usable": 3,
+      "coverage": 100,
+      "status": "ok",
+      "score": 39.9,
+      "breadth": 0,
+      "rs_5d": 0.07,
+      "return_20d": -1.03
     },
     {
       "id": "testing",
@@ -45621,13 +45590,13 @@
       "name": "光通訊／CPO",
       "market": "US",
       "count": 2,
-      "usable": 0,
-      "coverage": 0,
-      "status": "insufficient",
-      "score": null,
-      "breadth": null,
-      "rs_5d": null,
-      "return_20d": null
+      "usable": 2,
+      "coverage": 100,
+      "status": "ok",
+      "score": 62.2,
+      "breadth": 50,
+      "rs_5d": 5.22,
+      "return_20d": 9.94
     },
     {
       "id": "memory",
@@ -45647,13 +45616,13 @@
       "name": "記憶體",
       "market": "US",
       "count": 1,
-      "usable": 0,
-      "coverage": 0,
-      "status": "insufficient",
-      "score": null,
-      "breadth": null,
-      "rs_5d": null,
-      "return_20d": null
+      "usable": 1,
+      "coverage": 100,
+      "status": "ok",
+      "score": 69.3,
+      "breadth": 100,
+      "rs_5d": 12.39,
+      "return_20d": 10.77
     },
     {
       "id": "cooling",
@@ -45673,13 +45642,13 @@
       "name": "散熱",
       "market": "US",
       "count": 1,
-      "usable": 0,
-      "coverage": 0,
-      "status": "insufficient",
-      "score": null,
-      "breadth": null,
-      "rs_5d": null,
-      "return_20d": null
+      "usable": 1,
+      "coverage": 100,
+      "status": "ok",
+      "score": 66.9,
+      "breadth": 100,
+      "rs_5d": 7.19,
+      "return_20d": 8.44
     },
     {
       "id": "power",
@@ -45699,13 +45668,13 @@
       "name": "電源／BBU",
       "market": "US",
       "count": 1,
-      "usable": 0,
-      "coverage": 0,
-      "status": "insufficient",
-      "score": null,
-      "breadth": null,
-      "rs_5d": null,
-      "return_20d": null
+      "usable": 1,
+      "coverage": 100,
+      "status": "ok",
+      "score": 63.3,
+      "breadth": 100,
+      "rs_5d": 5.18,
+      "return_20d": 5.14
     },
     {
       "id": "network",
@@ -45725,13 +45694,13 @@
       "name": "網通／交換器",
       "market": "US",
       "count": 2,
-      "usable": 0,
-      "coverage": 0,
-      "status": "insufficient",
-      "score": null,
-      "breadth": null,
-      "rs_5d": null,
-      "return_20d": null
+      "usable": 2,
+      "coverage": 100,
+      "status": "ok",
+      "score": 73.4,
+      "breadth": 100,
+      "rs_5d": 12.51,
+      "return_20d": 18.77
     },
     {
       "id": "pcb",
@@ -45751,13 +45720,13 @@
       "name": "PCB／載板",
       "market": "US",
       "count": 1,
-      "usable": 0,
-      "coverage": 0,
-      "status": "insufficient",
-      "score": null,
-      "breadth": null,
-      "rs_5d": null,
-      "return_20d": null
+      "usable": 1,
+      "coverage": 100,
+      "status": "ok",
+      "score": 50.4,
+      "breadth": 0,
+      "rs_5d": 3.6,
+      "return_20d": 5.16
     },
     {
       "id": "components",
@@ -45777,13 +45746,13 @@
       "name": "機殼／滑軌／連接",
       "market": "US",
       "count": 1,
-      "usable": 0,
-      "coverage": 0,
-      "status": "insufficient",
-      "score": null,
-      "breadth": null,
-      "rs_5d": null,
-      "return_20d": null
+      "usable": 1,
+      "coverage": 100,
+      "status": "ok",
+      "score": 69.7,
+      "breadth": 100,
+      "rs_5d": 5.58,
+      "return_20d": 10.73
     },
     {
       "id": "robotics",
@@ -45803,13 +45772,13 @@
       "name": "機器人／自動化",
       "market": "US",
       "count": 1,
-      "usable": 0,
-      "coverage": 0,
-      "status": "insufficient",
-      "score": null,
-      "breadth": null,
-      "rs_5d": null,
-      "return_20d": null
+      "usable": 1,
+      "coverage": 100,
+      "status": "ok",
+      "score": 58.8,
+      "breadth": 100,
+      "rs_5d": 2.13,
+      "return_20d": 6.04
     },
     {
       "id": "industry-其他電子業",
@@ -46353,16 +46322,16 @@
       "name": "AI 晶片／晶圓",
       "market": "US",
       "as_of": "2026-12-04",
-      "status": "insufficient",
+      "status": "quiet",
       "total": 3,
-      "available": 0,
+      "available": 3,
       "up_count": 0,
       "down_count": 0,
       "up_symbols": [],
       "down_symbols": [],
       "money_confirmed": [],
       "money_divergence": [],
-      "baseline_pct": null
+      "baseline_pct": 3.3
     },
     {
       "id": "testing",
@@ -46403,7 +46372,7 @@
       "as_of": "2026-12-04",
       "status": "insufficient",
       "total": 2,
-      "available": 0,
+      "available": 2,
       "up_count": 0,
       "down_count": 0,
       "up_symbols": [],
@@ -46435,7 +46404,7 @@
       "as_of": "2026-12-04",
       "status": "insufficient",
       "total": 1,
-      "available": 0,
+      "available": 1,
       "up_count": 0,
       "down_count": 0,
       "up_symbols": [],
@@ -46467,7 +46436,7 @@
       "as_of": "2026-12-04",
       "status": "insufficient",
       "total": 1,
-      "available": 0,
+      "available": 1,
       "up_count": 0,
       "down_count": 0,
       "up_symbols": [],
@@ -46499,7 +46468,7 @@
       "as_of": "2026-12-04",
       "status": "insufficient",
       "total": 1,
-      "available": 0,
+      "available": 1,
       "up_count": 0,
       "down_count": 0,
       "up_symbols": [],
@@ -46531,7 +46500,7 @@
       "as_of": "2026-12-04",
       "status": "insufficient",
       "total": 2,
-      "available": 0,
+      "available": 2,
       "up_count": 0,
       "down_count": 0,
       "up_symbols": [],
@@ -46563,7 +46532,7 @@
       "as_of": "2026-12-04",
       "status": "insufficient",
       "total": 1,
-      "available": 0,
+      "available": 1,
       "up_count": 0,
       "down_count": 0,
       "up_symbols": [],
@@ -46599,7 +46568,7 @@
       "as_of": "2026-12-04",
       "status": "insufficient",
       "total": 1,
-      "available": 0,
+      "available": 1,
       "up_count": 0,
       "down_count": 0,
       "up_symbols": [],
@@ -46635,7 +46604,7 @@
       "as_of": "2026-12-04",
       "status": "insufficient",
       "total": 1,
-      "available": 0,
+      "available": 1,
       "up_count": 0,
       "down_count": 0,
       "up_symbols": [],
@@ -46995,7 +46964,7 @@
     "schema_version": 1,
     "status": "ok",
     "as_of": "2026-12-04",
-    "generated_at": "2026-12-05T01:17:44.470978+00:00",
+    "generated_at": "2026-12-05T03:47:38.334817+00:00",
     "market_size": 1978,
     "method": "上市＋上櫃普通股；最近公告普通股股數 × 同日官方收盤價估算市值，依市值排序取前100，不含ETF與TDR。",
     "sources": [
