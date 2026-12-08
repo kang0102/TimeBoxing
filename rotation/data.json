@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T18:17:04.966334+00:00",
-  "last_success_at": "2026-12-08T18:17:04.966334+00:00",
-  "status": "partial",
+  "generated_at": "2026-12-08T19:53:20.801292+00:00",
+  "last_success_at": "2026-12-08T19:53:20.801292+00:00",
+  "status": "ok",
   "source": "Yahoo Finance 還原日線；台股最新缺失收盤價以官方同日資料核對補齊，成交量沿用 Yahoo",
   "methodology_version": "event-rotation-v7-identity",
   "markets": {
@@ -20,7 +20,7 @@
     }
   },
   "price_check": {
-    "checked_at": "2026-12-08T18:17:04.966334+00:00",
+    "checked_at": "2026-12-08T19:53:20.801292+00:00",
     "expected_tw_date": "2026-12-08",
     "errors": [],
     "cached_symbols": [],
@@ -410,6 +410,11 @@
         "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/info/pricing.html",
         "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
       },
+      "3324.TWO": {
+        "date": "2026-12-08",
+        "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/info/pricing.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
       "3363.TWO": {
         "date": "2026-12-08",
         "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/info/pricing.html",
@@ -622,13 +627,9 @@
       }
     },
     "single_symbol_retry": {
-      "attempted": [
-        "3324.TWO"
-      ],
+      "attempted": [],
       "recovered": [],
-      "unresolved": [
-        "3324.TWO"
-      ],
+      "unresolved": [],
       "skipped": []
     }
   },
@@ -643,7 +644,7 @@
     }
   ],
   "coverage": {
-    "available": 131,
+    "available": 132,
     "total": 132
   },
   "stocks": [
@@ -1382,7 +1383,7 @@
       "rs_5d": -12.621,
       "rs_20d": -28.2684,
       "rs_acceleration": -26.9592,
-      "volume_ratio": 0.8626,
+      "volume_ratio": 0.8665,
       "ma20_distance": -15.0691,
       "ma20": 154.0899,
       "ma60": 197.2239,
@@ -1392,9 +1393,9 @@
       "breakout_20d": false,
       "previous_high20": 194.589,
       "volume_mean20": 381333900.0,
-      "volume": 328936700.0,
+      "volume": 330417400.0,
       "next_session_high20": 179.6329,
-      "next_session_volume_mean20": 388770120.0,
+      "next_session_volume_mean20": 388844155.0,
       "prior_session": {
         "as_of": "2026-12-04",
         "close": 138.80999755859375,
@@ -1402,18 +1403,18 @@
         "high20": 194.5889923961236,
         "volume_mean20": 381333900.0
       },
-      "score": 3.6,
+      "score": 3.7,
       "stage": "weakening",
       "reasons": [
         "5 日相對大盤 -12.62%",
-        "成交量為前 20 日均量 0.86 倍",
+        "成交量為前 20 日均量 0.87 倍",
         "收盤低於 20 日均線"
       ],
       "components": {
         "relative_strength": 0,
         "acceleration": 0,
         "trend": 0,
-        "volume": 3.63,
+        "volume": 3.66,
         "breakout": 0
       },
       "series": [
@@ -1651,7 +1652,7 @@
         },
         {
           "date": "2026-12-07",
-          "score": 3.6,
+          "score": 3.7,
           "stage": "weakening"
         }
       ],
@@ -1663,7 +1664,7 @@
         "source": "https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/cmf",
         "source_name": "CMF 指標說明",
         "note": "CMF20 是量價推估，不能辨識交易者身分，不是已確認的機構資金流。",
-        "cmf_20d": 0.0418,
+        "cmf_20d": 0.0419,
         "price_confirmed": false
       },
       "market_cap_rank": null,
@@ -1688,7 +1689,7 @@
       "rs_5d": 1.9081,
       "rs_20d": -2.4921,
       "rs_acceleration": 7.0702,
-      "volume_ratio": 0.5097,
+      "volume_ratio": 0.512,
       "ma20_distance": -10.3558,
       "ma20": 478.2125,
       "ma60": 534.5278,
@@ -1698,9 +1699,9 @@
       "breakout_20d": false,
       "previous_high20": 594.0,
       "volume_mean20": 43148925.0,
-      "volume": 21992700.0,
+      "volume": 22091100.0,
       "next_session_high20": 594.0,
-      "next_session_volume_mean20": 41960570.0,
+      "next_session_volume_mean20": 41965490.0,
       "prior_session": {
         "as_of": "2026-12-04",
         "close": 451.1400146484375,
@@ -1708,7 +1709,7 @@
         "high20": 594.0,
         "volume_mean20": 43148925.0
       },
-      "score": 33.2,
+      "score": 33.3,
       "stage": "watch",
       "reasons": [
         "5 日相對大盤 +1.91%",
@@ -1719,7 +1720,7 @@
         "relative_strength": 13.14,
         "acceleration": 20,
         "trend": 0,
-        "volume": 0.1,
+        "volume": 0.12,
         "breakout": 0
       },
       "series": [
@@ -1957,7 +1958,7 @@
         },
         {
           "date": "2026-12-07",
-          "score": 33.2,
+          "score": 33.3,
           "stage": "watch"
         }
       ],
@@ -1994,7 +1995,7 @@
       "rs_5d": -2.7233,
       "rs_20d": 7.8853,
       "rs_acceleration": -2.9572,
-      "volume_ratio": 0.7239,
+      "volume_ratio": 0.7259,
       "ma20_distance": -5.9083,
       "ma20": 329.6995,
       "ma60": 338.9711,
@@ -2004,9 +2005,9 @@
       "breakout_20d": false,
       "previous_high20": 369.82,
       "volume_mean20": 31028500.0,
-      "volume": 22462200.0,
+      "volume": 22523600.0,
       "next_session_high20": 369.82,
-      "next_session_volume_mean20": 30529485.0,
+      "next_session_volume_mean20": 30532555.0,
       "prior_session": {
         "as_of": "2026-12-04",
         "close": 317.17999267578125,
@@ -2018,14 +2019,14 @@
       "stage": "weakening",
       "reasons": [
         "5 日相對大盤 -2.72%",
-        "成交量為前 20 日均量 0.72 倍",
+        "成交量為前 20 日均量 0.73 倍",
         "收盤低於 20 日均線"
       ],
       "components": {
         "relative_strength": 31.3,
         "acceleration": 4.09,
         "trend": 0,
-        "volume": 2.24,
+        "volume": 2.26,
         "breakout": 0
       },
       "series": [
@@ -4813,7 +4814,7 @@
       "rs_5d": 2.9408,
       "rs_20d": 6.1223,
       "rs_acceleration": -8.5733,
-      "volume_ratio": 0.7732,
+      "volume_ratio": 0.7751,
       "ma20_distance": -0.8636,
       "ma20": 147.988,
       "ma60": 207.8825,
@@ -4823,9 +4824,9 @@
       "breakout_20d": false,
       "previous_high20": 174.53,
       "volume_mean20": 31320630.0,
-      "volume": 24216000.0,
+      "volume": 24276900.0,
       "next_session_high20": 174.53,
-      "next_session_volume_mean20": 30853325.0,
+      "next_session_volume_mean20": 30856370.0,
       "prior_session": {
         "as_of": "2026-12-04",
         "close": 151.91000366210938,
@@ -4833,18 +4834,18 @@
         "high20": 174.52999877929688,
         "volume_mean20": 31320630.0
       },
-      "score": 30.9,
+      "score": 31.0,
       "stage": "watch",
       "reasons": [
         "5 日相對大盤 +2.94%",
-        "成交量為前 20 日均量 0.77 倍",
+        "成交量為前 20 日均量 0.78 倍",
         "收盤低於 20 日均線"
       ],
       "components": {
         "relative_strength": 28.21,
         "acceleration": 0,
         "trend": 0,
-        "volume": 2.73,
+        "volume": 2.75,
         "breakout": 0
       },
       "series": [
@@ -5082,7 +5083,7 @@
         },
         {
           "date": "2026-12-07",
-          "score": 30.9,
+          "score": 31.0,
           "stage": "watch"
         }
       ],
@@ -6500,7 +6501,7 @@
       "rs_5d": -0.1257,
       "rs_20d": 0.3781,
       "rs_acceleration": -9.397,
-      "volume_ratio": 0.8366,
+      "volume_ratio": 0.8463,
       "ma20_distance": -4.2306,
       "ma20": 708.0755,
       "ma60": 875.0528,
@@ -6510,9 +6511,9 @@
       "breakout_20d": false,
       "previous_high20": 827.58,
       "volume_mean20": 36641360.0,
-      "volume": 30653400.0,
+      "volume": 31010300.0,
       "next_session_high20": 827.58,
-      "next_session_volume_mean20": 35929635.0,
+      "next_session_volume_mean20": 35947480.0,
       "prior_session": {
         "as_of": "2026-12-04",
         "close": 727.0800170898438,
@@ -6520,18 +6521,18 @@
         "high20": 827.5800170898438,
         "volume_mean20": 36641360.0
       },
-      "score": 21.5,
+      "score": 21.6,
       "stage": "weakening",
       "reasons": [
         "5 日相對大盤 -0.13%",
-        "成交量為前 20 日均量 0.84 倍",
+        "成交量為前 20 日均量 0.85 倍",
         "收盤低於 20 日均線"
       ],
       "components": {
         "relative_strength": 18.16,
         "acceleration": 0,
         "trend": 0,
-        "volume": 3.37,
+        "volume": 3.46,
         "breakout": 0
       },
       "series": [
@@ -6769,7 +6770,7 @@
         },
         {
           "date": "2026-12-07",
-          "score": 21.5,
+          "score": 21.6,
           "stage": "weakening"
         }
       ],
@@ -6781,7 +6782,7 @@
         "source": "https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/cmf",
         "source_name": "CMF 指標說明",
         "note": "CMF20 是量價推估，不能辨識交易者身分，不是已確認的機構資金流。",
-        "cmf_20d": 0.1409,
+        "cmf_20d": 0.1412,
         "price_confirmed": false
       },
       "market_cap_rank": null,
@@ -7156,7 +7157,7 @@
       "group_name": "散熱",
       "currency": "TWD",
       "laggard": false,
-      "laggard_watch": false,
+      "laggard_watch": true,
       "as_of": "2026-12-08",
       "close": 859.0,
       "change_1d": -0.5787,
@@ -7285,7 +7286,7 @@
           "value": -23.78
         }
       ],
-      "status": "stale",
+      "status": "ok",
       "history": [
         {
           "date": "2026-10-28",
@@ -7438,22 +7439,74 @@
           "stage": "weakening"
         }
       ],
+      "price_repair": {
+        "date": "2026-12-08",
+        "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/info/pricing.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
       "smart_money": {
         "method": "institutional",
-        "status": "unavailable",
-        "bias": "unknown",
-        "as_of": null,
+        "status": "ok",
+        "bias": "mixed",
+        "as_of": "2026-12-08",
         "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/major-institutional/detail/day.html",
         "source_name": "櫃買中心",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
-        "history": [],
-        "price_confirmed": null
+        "history": [
+          {
+            "date": "2026-12-02",
+            "foreign": 399600,
+            "trust": 2000,
+            "dealer": 17469,
+            "total": 419069
+          },
+          {
+            "date": "2026-12-03",
+            "foreign": 305760,
+            "trust": -100379,
+            "dealer": 130476,
+            "total": 335857
+          },
+          {
+            "date": "2026-12-04",
+            "foreign": -589542,
+            "trust": 0,
+            "dealer": -56571,
+            "total": -646113
+          },
+          {
+            "date": "2026-12-07",
+            "foreign": 119741,
+            "trust": 0,
+            "dealer": 35643,
+            "total": 155384
+          },
+          {
+            "date": "2026-12-08",
+            "foreign": 382339,
+            "trust": -527000,
+            "dealer": 6194,
+            "total": -138467
+          }
+        ],
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 617898,
+          "trust": -625379,
+          "dealer": 133211,
+          "total": 125730
+        },
+        "core_net_5d": -7481,
+        "buy_days": 3,
+        "sell_days": 2,
+        "buy_streak": 0,
+        "joint_buying": false,
+        "price_confirmed": false
       },
       "market_cap_rank": null,
       "market_cap": null,
       "market_cap_as_of": null,
-      "shares_as_of": null,
-      "error": "個股與指數資料日期不一致"
+      "shares_as_of": null
     },
     {
       "symbol": "3653.TW",
@@ -7830,7 +7883,7 @@
       "rs_5d": -5.3336,
       "rs_20d": -2.3296,
       "rs_acceleration": -11.6453,
-      "volume_ratio": 1.1782,
+      "volume_ratio": 1.1811,
       "ma20_distance": -8.353,
       "ma20": 190.699,
       "ma60": 217.0359,
@@ -7840,9 +7893,9 @@
       "breakout_20d": false,
       "previous_high20": 214.3749,
       "volume_mean20": 6674385.0,
-      "volume": 7863500.0,
+      "volume": 7883200.0,
       "next_session_high20": 214.3749,
-      "next_session_volume_mean20": 6585475.0,
+      "next_session_volume_mean20": 6586460.0,
       "prior_session": {
         "as_of": "2026-12-04",
         "close": 191.5399932861328,
@@ -7861,7 +7914,7 @@
         "relative_strength": 13.42,
         "acceleration": 0,
         "trend": 0,
-        "volume": 6.78,
+        "volume": 6.81,
         "breakout": 0
       },
       "series": [
@@ -8111,7 +8164,7 @@
         "source": "https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/cmf",
         "source_name": "CMF 指標說明",
         "note": "CMF20 是量價推估，不能辨識交易者身分，不是已確認的機構資金流。",
-        "cmf_20d": -0.0886,
+        "cmf_20d": -0.0887,
         "price_confirmed": false
       },
       "market_cap_rank": null,
@@ -46773,7 +46826,7 @@
       "usable": 3,
       "coverage": 100,
       "status": "ok",
-      "score": 24.8,
+      "score": 24.9,
       "breadth": 0,
       "rs_5d": -4.48,
       "return_20d": -9.56
@@ -46812,7 +46865,7 @@
       "usable": 2,
       "coverage": 100,
       "status": "ok",
-      "score": 23.4,
+      "score": 23.5,
       "breadth": 0,
       "rs_5d": -0.02,
       "return_20d": -0.94
@@ -46838,7 +46891,7 @@
       "usable": 1,
       "coverage": 100,
       "status": "ok",
-      "score": 21.5,
+      "score": 21.6,
       "breadth": 0,
       "rs_5d": -0.13,
       "return_20d": -1.72
@@ -46848,13 +46901,13 @@
       "name": "散熱",
       "market": "TW",
       "count": 3,
-      "usable": 2,
-      "coverage": 67,
+      "usable": 3,
+      "coverage": 100,
       "status": "ok",
-      "score": 19.9,
-      "breadth": 50,
-      "rs_5d": -2.93,
-      "return_20d": -10.99
+      "score": 15.3,
+      "breadth": 33,
+      "rs_5d": -2.04,
+      "return_20d": -17.48
     },
     {
       "id": "cooling",
@@ -47650,16 +47703,16 @@
       "name": "散熱",
       "market": "TW",
       "as_of": "2026-12-08",
-      "status": "insufficient",
+      "status": "quiet",
       "total": 3,
-      "available": 2,
+      "available": 3,
       "up_count": 0,
       "down_count": 0,
       "up_symbols": [],
       "down_symbols": [],
       "money_confirmed": [],
       "money_divergence": [],
-      "baseline_pct": null
+      "baseline_pct": 1.7
     },
     {
       "id": "cooling",
@@ -48205,7 +48258,7 @@
     "schema_version": 1,
     "status": "ok",
     "as_of": "2026-12-08",
-    "generated_at": "2026-12-08T18:11:39.729028+00:00",
+    "generated_at": "2026-12-08T19:47:08.707506+00:00",
     "market_size": 1977,
     "method": "上市＋上櫃普通股；最近公告普通股股數 × 同日官方收盤價估算市值，依市值排序取前100，不含ETF與TDR。",
     "sources": [
