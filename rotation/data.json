@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T17:07:12.174779+00:00",
-  "last_success_at": "2026-12-16T17:07:12.174779+00:00",
-  "status": "ok",
+  "generated_at": "2026-12-16T18:23:28.798809+00:00",
+  "last_success_at": "2026-12-16T18:23:28.798809+00:00",
+  "status": "partial",
   "source": "Yahoo Finance 還原日線；台股最新缺失收盤價以官方同日資料核對補齊，成交量沿用 Yahoo",
   "methodology_version": "event-rotation-v7-identity",
   "data_quality_version": "session-gap-guard-v1",
@@ -21,7 +21,7 @@
     }
   },
   "price_check": {
-    "checked_at": "2026-12-16T17:07:12.174779+00:00",
+    "checked_at": "2026-12-16T18:23:28.798809+00:00",
     "expected_tw_date": "2026-12-16",
     "errors": [],
     "cached_symbols": [],
@@ -351,11 +351,6 @@
         "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
         "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
       },
-      "3036.TW": {
-        "date": "2026-12-16",
-        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
-        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
-      },
       "3037.TW": {
         "date": "2026-12-16",
         "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
@@ -379,11 +374,6 @@
       "3105.TWO": {
         "date": "2026-12-16",
         "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/info/pricing.html",
-        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
-      },
-      "3189.TW": {
-        "date": "2026-12-16",
-        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
         "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
       },
       "3211.TWO": {
@@ -628,9 +618,15 @@
       }
     },
     "single_symbol_retry": {
-      "attempted": [],
+      "attempted": [
+        "3189.TW",
+        "3036.TW"
+      ],
       "recovered": [],
-      "unresolved": [],
+      "unresolved": [
+        "3189.TW",
+        "3036.TW"
+      ],
       "skipped": []
     }
   },
@@ -645,7 +641,7 @@
     }
   ],
   "coverage": {
-    "available": 132,
+    "available": 130,
     "total": 132
   },
   "stocks": [
@@ -670,7 +666,7 @@
       "ma20_distance": -5.5018,
       "ma20": 2137.6064,
       "ma60": 2308.9967,
-      "ma200": 2243.7703,
+      "ma200": 2243.7704,
       "ma60_slope20": -3.6106,
       "above_ma20": false,
       "breakout_20d": false,
@@ -2000,7 +1996,7 @@
       "ma20_distance": 6.8145,
       "ma20": 327.624,
       "ma60": 337.5047,
-      "ma200": 366.6035,
+      "ma200": 366.6036,
       "ma60_slope20": -2.9507,
       "above_ma20": true,
       "breakout_20d": false,
@@ -12813,7 +12809,7 @@
           "value": -23.548
         }
       ],
-      "status": "ok",
+      "status": "stale",
       "history": [
         {
           "date": "2026-11-05",
@@ -12973,67 +12969,20 @@
       },
       "smart_money": {
         "method": "institutional",
-        "status": "ok",
-        "bias": "mixed",
-        "as_of": "2026-12-16",
+        "status": "unavailable",
+        "bias": "unknown",
+        "as_of": null,
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
-        "history": [
-          {
-            "date": "2026-12-10",
-            "foreign": -533214,
-            "trust": -195000,
-            "dealer": 10383,
-            "total": -717831
-          },
-          {
-            "date": "2026-12-11",
-            "foreign": -174601,
-            "trust": 77000,
-            "dealer": -64638,
-            "total": -162239
-          },
-          {
-            "date": "2026-12-14",
-            "foreign": 4046786,
-            "trust": -47000,
-            "dealer": -239299,
-            "total": 3760487
-          },
-          {
-            "date": "2026-12-15",
-            "foreign": 8507334,
-            "trust": -4174500,
-            "dealer": 46848,
-            "total": 4379682
-          },
-          {
-            "date": "2026-12-16",
-            "foreign": 4209904,
-            "trust": -5796000,
-            "dealer": 124,
-            "total": -1585972
-          }
-        ],
-        "coverage": 5,
-        "net_5d": {
-          "foreign": 16056209,
-          "trust": -10135500,
-          "dealer": -246582,
-          "total": 5674127
-        },
-        "core_net_5d": 5920709,
-        "buy_days": 2,
-        "sell_days": 3,
-        "buy_streak": 0,
-        "joint_buying": false,
-        "price_confirmed": false
+        "history": [],
+        "price_confirmed": null
       },
       "market_cap_rank": 73,
       "market_cap": 213921464960,
       "market_cap_as_of": "2026-12-16",
-      "shares_as_of": "2026-12-15"
+      "shares_as_of": "2026-12-15",
+      "error": "個股與指數資料日期不一致"
     },
     {
       "symbol": "2368.TW",
@@ -43563,7 +43512,7 @@
           "value": 9.028
         }
       ],
-      "status": "ok",
+      "status": "stale",
       "history": [
         {
           "date": "2026-11-05",
@@ -43723,67 +43672,20 @@
       },
       "smart_money": {
         "method": "institutional",
-        "status": "ok",
-        "bias": "mixed",
-        "as_of": "2026-12-16",
+        "status": "unavailable",
+        "bias": "unknown",
+        "as_of": null,
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
-        "history": [
-          {
-            "date": "2026-12-10",
-            "foreign": -1215346,
-            "trust": 1620000,
-            "dealer": 81876,
-            "total": 486530
-          },
-          {
-            "date": "2026-12-11",
-            "foreign": 461059,
-            "trust": 240000,
-            "dealer": -21122,
-            "total": 679937
-          },
-          {
-            "date": "2026-12-14",
-            "foreign": -446255,
-            "trust": 513000,
-            "dealer": 170449,
-            "total": 237194
-          },
-          {
-            "date": "2026-12-15",
-            "foreign": -668854,
-            "trust": 28000,
-            "dealer": 192141,
-            "total": -448713
-          },
-          {
-            "date": "2026-12-16",
-            "foreign": -7826278,
-            "trust": 7221202,
-            "dealer": 154063,
-            "total": -451013
-          }
-        ],
-        "coverage": 5,
-        "net_5d": {
-          "foreign": -9695674,
-          "trust": 9622202,
-          "dealer": 577407,
-          "total": 503935
-        },
-        "core_net_5d": -73472,
-        "buy_days": 3,
-        "sell_days": 2,
-        "buy_streak": 0,
-        "joint_buying": false,
-        "price_confirmed": true
+        "history": [],
+        "price_confirmed": null
       },
       "market_cap_rank": 68,
       "market_cap": 239012066052,
       "market_cap_as_of": "2026-12-16",
-      "shares_as_of": "2026-12-15"
+      "shares_as_of": "2026-12-15",
+      "error": "個股與指數資料日期不一致"
     },
     {
       "symbol": "3702.TW",
@@ -47009,13 +46911,13 @@
       "name": "PCB／載板",
       "market": "TW",
       "count": 4,
-      "usable": 4,
-      "coverage": 100,
+      "usable": 3,
+      "coverage": 75,
       "status": "ok",
-      "score": 21.4,
+      "score": 20.8,
       "breadth": 0,
-      "rs_5d": -11.34,
-      "return_20d": -25.08
+      "rs_5d": -11.14,
+      "return_20d": -23.49
     },
     {
       "id": "pcb",
@@ -47269,13 +47171,13 @@
       "name": "電子通路業",
       "market": "TW",
       "count": 2,
-      "usable": 2,
-      "coverage": 100,
-      "status": "ok",
-      "score": 87.8,
-      "breadth": 100,
-      "rs_5d": 13.87,
-      "return_20d": 1.04
+      "usable": 1,
+      "coverage": 50,
+      "status": "insufficient",
+      "score": null,
+      "breadth": null,
+      "rs_5d": null,
+      "return_20d": null
     },
     {
       "id": "industry-文化創意業",
@@ -47839,16 +47741,16 @@
       "name": "PCB／載板",
       "market": "TW",
       "as_of": "2026-12-16",
-      "status": "quiet",
+      "status": "insufficient",
       "total": 4,
-      "available": 4,
+      "available": 3,
       "up_count": 0,
       "down_count": 0,
       "up_symbols": [],
       "down_symbols": [],
       "money_confirmed": [],
       "money_divergence": [],
-      "baseline_pct": 0.0
+      "baseline_pct": null
     },
     {
       "id": "pcb",
@@ -48185,11 +48087,10 @@
       "as_of": "2026-12-16",
       "status": "insufficient",
       "total": 2,
-      "available": 2,
-      "up_count": 2,
+      "available": 1,
+      "up_count": 1,
       "down_count": 0,
       "up_symbols": [
-        "3036.TW",
         "3702.TW"
       ],
       "down_symbols": [],
@@ -48319,7 +48220,7 @@
     "schema_version": 1,
     "status": "ok",
     "as_of": "2026-12-16",
-    "generated_at": "2026-12-16T17:06:25.445825+00:00",
+    "generated_at": "2026-12-16T18:22:48.594209+00:00",
     "market_size": 1983,
     "method": "上市＋上櫃普通股；最近公告普通股股數 × 同日官方收盤價估算市值，依市值排序取前100，不含ETF與TDR。",
     "sources": [
