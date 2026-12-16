@@ -67,6 +67,7 @@
     return date.toISOString().slice(0,10);
   }
   function dailyFresh(data,market,now=Date.now()){
+    if(['stale','failed'].includes(data?.status))return false;
     const age=now-Date.parse(data?.generated_at);
     const day=data?.markets?.[market]?.as_of;
     return age>=-300000&&age<=96*3600000&&day>=expectedDaily(market,now)&&day<=expectedDaily(market,now,true)&&data?.markets?.[market]?.status!=='delayed';

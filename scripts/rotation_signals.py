@@ -42,6 +42,10 @@ def analyze(stock, benchmark):
     # Do not silently align an old stock quote to a newer market observation.
     if stock.index[-1] != benchmark.index[-1]:
         raise ValueError("個股與指數資料日期不一致")
+    # A missing benchmark session must not delete a real stock session.
+    # Otherwise MA/volume windows and prior_session silently skip trading days.
+    if not stock.index[-65:].isin(benchmark.index).all():
+        raise ValueError("最近 65 個個股交易日缺少對應指數行情，暫停計算")
     common = stock.index.intersection(benchmark.index)
     if len(common) < 65:
         raise ValueError("指數與個股共同交易日不足")

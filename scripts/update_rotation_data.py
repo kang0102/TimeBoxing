@@ -74,7 +74,7 @@ def build_snapshot(config, downloads, previous=None, now=None, events=None, rese
             "last_success_at": now.isoformat() if count else previous.get("last_success_at"),
             "status": "ok" if count == len(rows) else "partial" if count else "failed",
             "source": "Yahoo Finance 還原日線；台股最新缺失收盤價以官方同日資料核對補齊，成交量沿用 Yahoo",
-            "methodology_version": "event-rotation-v7-identity", "markets": market_info, "price_check": price_check,
+            "methodology_version": "event-rotation-v7-identity", "data_quality_version": "session-gap-guard-v1", "markets": market_info, "price_check": price_check,
             "identity_corrections": config.get('identity_corrections', []),
             "coverage": {"available": count, "total": len(rows)},
             "stocks": rows, "groups": sectors,
@@ -229,6 +229,7 @@ def main():
             continue
         observations.append({'market':market,'as_of':info['as_of'],'recorded_at':now.isoformat(),
                              'methodology_version':snapshot['methodology_version'],
+                             'data_quality_version':snapshot.get('data_quality_version'),
                              'identity_corrections':snapshot.get('identity_corrections', []),
                              'stocks':[{k:r.get(k) for k in ['symbol','close','stage','status','previous_high20','ma20','volume_ratio','rs_5d','smart_money']} for r in snapshot['stocks'] if r['market']==market],
                              'briefings':[b for b in snapshot['briefings'] if b['market']==market],

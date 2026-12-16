@@ -80,3 +80,12 @@ test('a verified Friday closure crosses the weekend without closing Taiwan',()=>
   assert.equal(expectedDaily('US',Date.parse('2026-12-27T19:00:00-05:00')),'2026-12-24');
   assert.equal(expectedDaily('TW',Date.parse('2026-11-26T19:00:00+08:00')),'2026-11-26');
 });
+
+test('failed refresh cannot revive a same-date retained snapshot',()=>{
+  const {dailyFresh}=require('../scripts/rotation_decisions.js');
+  const now=Date.parse('2026-12-16T12:00:00Z');
+  const data={status:'ok',generated_at:'2026-12-16T11:00:00Z',markets:{TW:{as_of:'2026-12-16',status:'ok'}}};
+  assert.equal(dailyFresh(data,'TW',now),true);
+  for(const status of ['stale','failed'])assert.equal(dailyFresh({...data,status},'TW',now),false);
+  assert.equal(dailyFresh({...data,status:'partial'},'TW',now),true);
+});

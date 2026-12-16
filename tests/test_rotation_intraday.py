@@ -57,6 +57,15 @@ class IntradayTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             baseline({**row,'as_of':'2026-10-15'}, {**quote,'quote_date':'2026-10-20'})
 
+    def test_missing_weekday_blocks_even_when_reference_price_is_unchanged(self):
+        quote={**self.quote,'quote_date':'2026-12-16'}
+        row={**self.row,'as_of':'2026-12-14'}
+        with self.assertRaises(ValueError): baseline(row,quote)
+        same_day={**row,'as_of':'2026-12-16','prior_session':
+            {'as_of':'2026-12-14','close':100,'ma20':98,'high20':104,'volume_mean20':2000000}}
+        with self.assertRaises(ValueError): baseline(same_day,quote)
+        self.assertEqual(baseline({**row,'as_of':'2026-12-15'},quote)['as_of'],'2026-12-15')
+
     def test_same_day_baseline_after_closure_still_uses_prior_session(self):
         row={**self.row,'as_of':'2026-10-27',
              'prior_session':{'as_of':'2026-10-22','close':100,'ma20':98,'high20':104,'volume_mean20':2000000}}

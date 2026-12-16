@@ -1,5 +1,5 @@
 """TW exchange quote observations, separate from completed-session strategy results."""
-from datetime import datetime, time, timezone
+from datetime import datetime, time, timedelta, timezone
 from zoneinfo import ZoneInfo
 from pathlib import Path
 from urllib.request import Request, urlopen
@@ -7,7 +7,7 @@ from urllib.parse import urlencode
 import json
 import math
 from rotation_money import save_archive
-from rotation_calendar import TW_VERIFIED_CLOSURES, verified_tw_closure_gap
+from rotation_calendar import TW_VERIFIED_CLOSURES
 
 ROOT = Path(__file__).resolve().parents[1]
 ZONE = ZoneInfo('Asia/Taipei')
@@ -49,8 +49,11 @@ def baseline(row, quote):
     old = datetime.fromisoformat(base['as_of']).date(); day=datetime.fromisoformat(quote['quote_date']).date()
     if old in TW_VERIFIED_CLOSURES or day in TW_VERIFIED_CLOSURES:
         raise ValueError('daily baseline or quote is on a verified closure')
-    if not (0 < (day-old).days <= 4 or verified_tw_closure_gap(old, day)):
-        raise ValueError('daily baseline too old')
+    expected = day - timedelta(days=1)
+    while expected.weekday() >= 5 or expected in TW_VERIFIED_CLOSURES:
+        expected -= timedelta(days=1)
+    if old.weekday() >= 5 or day.weekday() >= 5 or old != expected:
+        raise ValueError('daily baseline is not the previous verified session')
     for key in ['close','ma20','high20','volume_mean20']: positive(base.get(key))
     # Do not mix an ex-dividend / split reference price with old adjusted levels.
     if abs(base['close']/quote['reference_close']-1) > .001: raise ValueError('reference price changed; require fresh adjusted baseline')

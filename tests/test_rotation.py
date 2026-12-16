@@ -59,6 +59,25 @@ class RotationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "缺漏"):
             analyze(stock, bars())
 
+    def test_missing_benchmark_session_does_not_delete_real_stock_session(self):
+        stock = bars(end="2026-12-16")
+        benchmark = stock.drop(pd.Timestamp("2026-12-15"))
+        with self.assertRaisesRegex(ValueError, "缺少對應指數"):
+            analyze(stock, benchmark)
+
+    def test_snapshot_holds_rows_when_benchmark_has_a_hole(self):
+        config = {"benchmarks": {"TW": "INDEX"}, "groups": [{"id":"g", "name":"G", "stocks":[["A","Name","TW"]]}]}
+        now = datetime(2026,12,16,12,tzinfo=timezone.utc)
+        complete = bars(end="2026-12-16")
+        first = build_snapshot(config, {"INDEX":complete, "A":complete}, now=now)
+        broken = complete.drop(pd.Timestamp("2026-12-15"))
+        result = build_snapshot(config, {"INDEX":broken, "A":complete}, first, now=now)
+        self.assertEqual(result["coverage"]["available"], 0)
+        self.assertEqual(result["stocks"][0]["status"], "stale")
+        self.assertIn("缺少對應指數", result["stocks"][0]["error"])
+        self.assertEqual(result["groups"][0]["status"], "insufficient")
+        self.assertEqual(result["data_quality_version"], "session-gap-guard-v1")
+
     def test_failed_refresh_preserves_old_values_without_signals(self):
         config = {"benchmarks": {"TW": "INDEX"}, "groups": [{"id":"g", "name":"G", "stocks":[["A","Name","TW"]]}]}
         now = datetime(2026,9,18,8,tzinfo=timezone.utc)
