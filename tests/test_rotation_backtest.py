@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]/'scripts'))
-from backtest_rotation import features, simulate, training_choice, mark_refresh_failure
+from backtest_rotation import features, simulate, training_choice, mark_refresh_failure, evaluate_market
 from rotation_sync import synchrony_series
 from rotation_prices import merge_verified_cache, TPEX_SOURCE
 
@@ -46,6 +46,20 @@ class BacktestTests(unittest.TestCase):
         f.loc[dates[71]:,['Close','High','Volume']]=[999,1000,10000]
         pd.testing.assert_series_equal(original.signal.iloc[:71],features(f,b,1.5).signal.iloc[:71])
         self.assertEqual(original.loc[dates[70],'volume_ratio'],2)
+
+    def test_missing_benchmark_session_cannot_drop_a_real_stock_bar(self):
+        dates=pd.bdate_range('2024-01-01',periods=90)
+        f=pd.DataFrame({'Open':100.,'Close':100.,'High':101.,'Volume':100.},index=dates)
+        with self.assertRaisesRegex(ValueError, '指數缺少個股實際交易日'):
+            features(f,f.drop(dates[-2]),1.5)
+        self.assertEqual(len(features(f,f.copy(),1.5)),90)
+
+    def test_market_rejects_gap_before_intersection_hides_it(self):
+        dates=pd.bdate_range('2022-01-03',periods=800)
+        f=pd.DataFrame({'Open':100.,'Close':100.,'High':101.,'Volume':100.},index=dates)
+        settings={'validation_months':18}
+        with self.assertRaisesRegex(ValueError, str(dates[-2].date())):
+            evaluate_market('TW',{'A':f},f.drop(dates[-2]),['A'],settings)
 
     def test_training_candidate_needs_sample_and_tie_keeps_baseline(self):
         self.assertEqual(training_choice({1.2:{'trades':2,'sharpe':99},1.5:{'trades':20,'sharpe':1},2:{'trades':20,'sharpe':1}},1.5),1.5)

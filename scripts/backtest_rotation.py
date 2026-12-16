@@ -17,7 +17,18 @@ from rotation_universe import LEGACY_IDENTITY_NOTE
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def require_benchmark_sessions(prices, benchmark):
+    """Never erase a real stock session while aligning to a sparse index."""
+    dates = prices.index[(prices.index >= benchmark.index[0]) &
+                         (prices.index <= benchmark.index[-1])]
+    missing = dates[~dates.isin(benchmark.index)]
+    if len(missing):
+        days = ", ".join(d.date().isoformat() for d in missing[:5])
+        raise ValueError(f"指數缺少個股實際交易日: {days}；停止回測與權重評估")
+
+
 def features(prices, benchmark, volume_threshold):
+    require_benchmark_sessions(prices, benchmark)
     frame = prices.reindex(benchmark.index).copy()
     relative = frame.Close / benchmark.Close.reindex(frame.index)
     frame["ma20"] = frame.Close.rolling(20).mean()
@@ -125,6 +136,7 @@ def evaluate_market(market, prices, benchmark, symbols, settings, groups=None):
         expected = expected[expected >= frame.index[0]]
         if not expected.isin(frame.index).all() or "Open" not in frame or frame.Open.isna().any() or (frame.Open<=0).any():
             excluded.append({"symbol":symbol,"reason":"行情缺日或缺開盤價"});continue
+        require_benchmark_sessions(frame, benchmark)
         valid[symbol] = frame.loc[frame.index.intersection(benchmark.index)]
     if len(valid) != len(symbols) or len(test_dates)<120 or len(train_dates)<252:
         raise ValueError(f"{market} 回測資料覆蓋或期間不足: {len(valid)}/{len(symbols)}, train={len(train_dates)}, validation={len(test_dates)}, excluded={excluded}")

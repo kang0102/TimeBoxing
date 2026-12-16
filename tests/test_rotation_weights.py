@@ -15,6 +15,12 @@ class WeightTests(unittest.TestCase):
         train,validation,_,_=dates_and_prices({'A':stale},b,['A'],str(dates[600].date()),str(dates[-4].date()))
         self.assertEqual(validation[-1],dates[-4])
         with self.assertRaises(ValueError): dates_and_prices({'A':stale},b,['A'],str(dates[600].date()))
+    def test_weight_components_reject_missing_benchmark_session(self):
+        dates=pd.bdate_range('2024-01-01',periods=100)
+        f=pd.DataFrame({'Open':100.,'Close':100.,'High':101.,'Volume':1000.},index=dates)
+        with self.assertRaisesRegex(ValueError, '指數缺少個股實際交易日'):
+            components(f,f.drop(dates[-2]))
+
     def test_components_do_not_see_future(self):
         dates=pd.bdate_range('2024-01-01',periods=100)
         f=pd.DataFrame({'Open':100.,'Close':np.arange(100)+100.,'High':np.arange(100)+101.,'Volume':1000.},index=dates)
