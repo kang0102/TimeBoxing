@@ -1276,5 +1276,80 @@
     "data_quality_status": "invalid",
     "excluded_from_evaluation": true,
     "data_quality_note": "本次重跑在指數缺少 2026-12-15 個股實際交易日時進行；僅保留追溯，不作策略有效性或參數選擇依據。有效報告回復 2026-12-12 計算版本。"
+  },
+  {
+    "date": "2026-12-19",
+    "strategy_version": "price-rotation-v1",
+    "config_hash": "6bc89167d97f",
+    "markets": [
+      {
+        "market": "TW",
+        "as_of": "2026-12-18",
+        "results": [
+          {
+            "holding_days": 5,
+            "return_pct": 14.39,
+            "drawdown_pct": -12.91,
+            "trades": 81,
+            "assessment": "forward_test"
+          },
+          {
+            "holding_days": 10,
+            "return_pct": 22.82,
+            "drawdown_pct": -16.68,
+            "trades": 68,
+            "assessment": "forward_test"
+          },
+          {
+            "holding_days": 20,
+            "return_pct": 30.86,
+            "drawdown_pct": -16.62,
+            "trades": 56,
+            "assessment": "forward_test"
+          },
+          {
+            "holding_days": 60,
+            "return_pct": 23.95,
+            "drawdown_pct": -29.81,
+            "trades": 49,
+            "assessment": "forward_test"
+          }
+        ]
+      },
+      {
+        "market": "US",
+        "as_of": "2026-12-18",
+        "results": [
+          {
+            "holding_days": 5,
+            "return_pct": 7.92,
+            "drawdown_pct": -7.47,
+            "trades": 43,
+            "assessment": "forward_test"
+          },
+          {
+            "holding_days": 10,
+            "return_pct": -6.37,
+            "drawdown_pct": -10.34,
+            "trades": 42,
+            "assessment": "needs_revision"
+          },
+          {
+            "holding_days": 20,
+            "return_pct": -10.56,
+            "drawdown_pct": -18.24,
+            "trades": 41,
+            "assessment": "needs_revision"
+          },
+          {
+            "holding_days": 60,
+            "return_pct": -8.29,
+            "drawdown_pct": -21.37,
+            "trades": 40,
+            "assessment": "needs_revision"
+          }
+        ]
+      }
+    ]
   }
 ]
