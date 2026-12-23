@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T15:13:00.113170+00:00",
-  "last_success_at": "2026-12-23T15:13:00.113170+00:00",
+  "generated_at": "2026-12-23T19:18:20.554783+00:00",
+  "last_success_at": "2026-12-23T19:18:20.554783+00:00",
   "status": "partial",
   "source": "Yahoo Finance 還原日線；台股最新缺失收盤價以官方同日資料核對補齊，成交量沿用 Yahoo",
   "methodology_version": "event-rotation-v7-identity",
@@ -9,8 +9,8 @@
   "markets": {
     "TW": {
       "symbol": "^TWII",
-      "as_of": "2026-12-23",
-      "status": "ok",
+      "as_of": "2026-12-21",
+      "status": "delayed",
       "expected_as_of": "2026-12-23"
     },
     "US": {
@@ -21,153 +21,592 @@
     }
   },
   "price_check": {
-    "checked_at": "2026-12-23T15:13:00.113170+00:00",
+    "checked_at": "2026-12-23T19:18:20.554783+00:00",
     "expected_tw_date": "2026-12-23",
     "errors": [],
     "cached_symbols": [],
-    "repairs": {},
+    "repairs": {
+      "1101.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "1216.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "1301.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "1303.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "1326.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "1402.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "1504.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "1519.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "1590.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "1597.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "1802.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2002.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2049.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2059.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2207.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2233.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2301.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2303.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2308.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2313.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2317.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2327.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2330.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2344.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2345.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2356.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2357.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2368.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2376.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2379.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2382.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2383.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2395.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2404.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2408.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2409.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2412.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2449.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2454.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2464.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2603.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2609.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2615.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2618.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2633.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2801.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2834.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2880.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2881.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2882.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2883.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2884.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2885.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2886.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2887.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2890.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2891.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2892.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "2912.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "3008.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "3013.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "3017.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "3034.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "3036.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "3037.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "3044.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "3045.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "3081.TWO": {
+        "date": "2026-12-23",
+        "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/info/pricing.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "3105.TWO": {
+        "date": "2026-12-23",
+        "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/info/pricing.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "3189.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "3211.TWO": {
+        "date": "2026-12-23",
+        "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/info/pricing.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "3231.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "3264.TWO": {
+        "date": "2026-12-23",
+        "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/info/pricing.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "3265.TWO": {
+        "date": "2026-12-23",
+        "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/info/pricing.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "3293.TWO": {
+        "date": "2026-12-23",
+        "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/info/pricing.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "3324.TWO": {
+        "date": "2026-12-23",
+        "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/info/pricing.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "3363.TWO": {
+        "date": "2026-12-23",
+        "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/info/pricing.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "3481.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "3529.TWO": {
+        "date": "2026-12-23",
+        "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/info/pricing.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "3533.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "3653.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "3661.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "3665.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "3702.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "3711.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "4904.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "4931.TWO": {
+        "date": "2026-12-23",
+        "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/info/pricing.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "4938.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "4958.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "5274.TWO": {
+        "date": "2026-12-23",
+        "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/info/pricing.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "5347.TWO": {
+        "date": "2026-12-23",
+        "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/info/pricing.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "5388.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "5871.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "5876.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "5880.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "6117.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "6213.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "6223.TWO": {
+        "date": "2026-12-23",
+        "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/info/pricing.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "6239.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "6257.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "6274.TWO": {
+        "date": "2026-12-23",
+        "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/info/pricing.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "6285.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "6446.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "6488.TWO": {
+        "date": "2026-12-23",
+        "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/info/pricing.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "6505.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "6526.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "6531.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "6669.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "6770.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "6781.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "7769.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "8046.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "8069.TWO": {
+        "date": "2026-12-23",
+        "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/info/pricing.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "8210.TW": {
+        "date": "2026-12-23",
+        "source": "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      },
+      "8299.TWO": {
+        "date": "2026-12-23",
+        "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/info/pricing.html",
+        "note": "Yahoo 收盤欄位缺值；以官方同日收盤補齊，歷史還原及成交量沿用 Yahoo。"
+      }
+    },
     "single_symbol_retry": {
-      "attempted": [
-        "2330.TW",
-        "2454.TW",
-        "3264.TWO",
-        "6257.TW",
-        "2449.TW",
-        "3711.TW",
-        "3265.TWO",
-        "3081.TWO",
-        "3363.TWO",
-        "2408.TW",
-        "2344.TW",
-        "8299.TWO",
-        "3017.TW",
-        "3324.TWO",
-        "3653.TW",
-        "2308.TW"
-      ],
+      "attempted": [],
       "recovered": [],
-      "unresolved": [
-        "2330.TW",
-        "2454.TW",
-        "3264.TWO",
-        "6257.TW",
-        "2449.TW",
-        "3711.TW",
-        "3265.TWO",
-        "3081.TWO",
-        "3363.TWO",
-        "2408.TW",
-        "2344.TW",
-        "8299.TWO",
-        "3017.TW",
-        "3324.TWO",
-        "3653.TW",
-        "2308.TW"
-      ],
-      "skipped": [
-        "2301.TW",
-        "6781.TW",
-        "3211.TWO",
-        "4931.TWO",
-        "2345.TW",
-        "6285.TW",
-        "5388.TW",
-        "3037.TW",
-        "8046.TW",
-        "3189.TW",
-        "2368.TW",
-        "8210.TW",
-        "3013.TW",
-        "6117.TW",
-        "2059.TW",
-        "6584.TWO",
-        "3665.TW",
-        "2233.TW",
-        "1504.TW",
-        "2464.TW",
-        "1597.TW",
-        "2049.TW",
-        "2317.TW",
-        "2360.TW",
-        "2404.TW",
-        "2881.TW",
-        "2882.TW",
-        "2891.TW",
-        "2885.TW",
-        "2887.TW",
-        "2884.TW",
-        "2886.TW",
-        "2880.TW",
-        "2890.TW",
-        "2883.TW",
-        "2892.TW",
-        "5880.TW",
-        "2801.TW",
-        "5876.TW",
-        "2834.TW",
-        "1303.TW",
-        "1301.TW",
-        "1326.TW",
-        "2412.TW",
-        "3045.TW",
-        "4904.TW",
-        "2382.TW",
-        "6669.TW",
-        "2395.TW",
-        "2357.TW",
-        "3231.TW",
-        "4938.TW",
-        "2376.TW",
-        "2356.TW",
-        "2383.TW",
-        "2327.TW",
-        "4958.TW",
-        "3044.TW",
-        "2313.TW",
-        "3533.TW",
-        "6274.TWO",
-        "6213.TW",
-        "2303.TW",
-        "3443.TW",
-        "5274.TWO",
-        "2379.TW",
-        "7769.TW",
-        "3661.TW",
-        "6223.TWO",
-        "3529.TWO",
-        "6488.TWO",
-        "3034.TW",
-        "6770.TW",
-        "3105.TWO",
-        "5347.TWO",
-        "6526.TW",
-        "6239.TW",
-        "6531.TW",
-        "6505.TW",
-        "6446.TW",
-        "2603.TW",
-        "2615.TW",
-        "2618.TW",
-        "2609.TW",
-        "2633.TW",
-        "3008.TW",
-        "3481.TW",
-        "8069.TWO",
-        "2409.TW",
-        "1216.TW",
-        "2207.TW",
-        "2002.TW",
-        "3036.TW",
-        "3702.TW",
-        "3293.TWO",
-        "2912.TW",
-        "1519.TW",
-        "1590.TW",
-        "1101.TW",
-        "5871.TW",
-        "1802.TW",
-        "1402.TW"
-      ]
+      "unresolved": [],
+      "skipped": []
     }
   },
   "identity_corrections": [
@@ -495,7 +934,7 @@
       "market_cap": 53550333663050,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2454.TW",
@@ -806,7 +1245,7 @@
       "market_cap": 5633282913570,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "NVDA",
@@ -2034,7 +2473,7 @@
       "market_cap": null,
       "market_cap_as_of": null,
       "shares_as_of": null,
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "6257.TW",
@@ -2346,7 +2785,7 @@
       "market_cap": null,
       "market_cap_as_of": null,
       "shares_as_of": null,
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2449.TW",
@@ -2658,7 +3097,7 @@
       "market_cap": 208630876675,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "3711.TW",
@@ -2970,7 +3409,7 @@
       "market_cap": 2228336309150,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "3265.TWO",
@@ -3282,7 +3721,7 @@
       "market_cap": null,
       "market_cap_as_of": null,
       "shares_as_of": null,
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "3081.TWO",
@@ -3594,7 +4033,7 @@
       "market_cap": 137013810380,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-23",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "3363.TWO",
@@ -3906,7 +4345,7 @@
       "market_cap": null,
       "market_cap_as_of": null,
       "shares_as_of": null,
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "MRVL",
@@ -4828,7 +5267,7 @@
       "market_cap": 953981929691,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2344.TW",
@@ -5140,7 +5579,7 @@
       "market_cap": 472049080200,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "8299.TWO",
@@ -5451,7 +5890,7 @@
       "market_cap": 345445225320,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-23",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "MU",
@@ -6068,7 +6507,7 @@
       "market_cap": 834322253805,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "3324.TWO",
@@ -6380,7 +6819,7 @@
       "market_cap": null,
       "market_cap_as_of": null,
       "shares_as_of": null,
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "3653.TW",
@@ -6692,7 +7131,7 @@
       "market_cap": 659471939840,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "VRT",
@@ -7309,7 +7748,7 @@
       "market_cap": 2571567895710,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2301.TW",
@@ -7620,7 +8059,7 @@
       "market_cap": 457497660363,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "6781.TW",
@@ -7931,7 +8370,7 @@
       "market_cap": null,
       "market_cap_as_of": null,
       "shares_as_of": null,
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "3211.TWO",
@@ -8243,7 +8682,7 @@
       "market_cap": null,
       "market_cap_as_of": null,
       "shares_as_of": null,
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "4931.TWO",
@@ -8555,7 +8994,7 @@
       "market_cap": null,
       "market_cap_as_of": null,
       "shares_as_of": null,
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "ETN",
@@ -9171,7 +9610,7 @@
       "market_cap": 838871256015,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "6285.TW",
@@ -9483,7 +9922,7 @@
       "market_cap": 139113148998,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "5388.TW",
@@ -9795,7 +10234,7 @@
       "market_cap": null,
       "market_cap_as_of": null,
       "shares_as_of": null,
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "ANET",
@@ -10718,7 +11157,7 @@
       "market_cap": 874540550912,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "8046.TW",
@@ -11030,7 +11469,7 @@
       "market_cap": 287543641715,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "3189.TW",
@@ -11342,7 +11781,7 @@
       "market_cap": 186786106720,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2368.TW",
@@ -11654,7 +12093,7 @@
       "market_cap": 311459248564,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "TTMI",
@@ -12271,7 +12710,7 @@
       "market_cap": null,
       "market_cap_as_of": null,
       "shares_as_of": null,
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "3013.TW",
@@ -12582,7 +13021,7 @@
       "market_cap": null,
       "market_cap_as_of": null,
       "shares_as_of": null,
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "6117.TW",
@@ -12893,7 +13332,7 @@
       "market_cap": null,
       "market_cap_as_of": null,
       "shares_as_of": null,
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2059.TW",
@@ -13205,7 +13644,7 @@
       "market_cap": 497450715840,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "6584.TWO",
@@ -13517,7 +13956,7 @@
       "market_cap": null,
       "market_cap_as_of": null,
       "shares_as_of": null,
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "3665.TW",
@@ -13829,7 +14268,7 @@
       "market_cap": 228517273725,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "APH",
@@ -14446,7 +14885,7 @@
       "market_cap": null,
       "market_cap_as_of": null,
       "shares_as_of": null,
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "1504.TW",
@@ -14757,7 +15196,7 @@
       "market_cap": 140922932561,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2464.TW",
@@ -15068,7 +15507,7 @@
       "market_cap": null,
       "market_cap_as_of": null,
       "shares_as_of": null,
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "1597.TW",
@@ -15380,7 +15819,7 @@
       "market_cap": null,
       "market_cap_as_of": null,
       "shares_as_of": null,
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2049.TW",
@@ -15692,7 +16131,7 @@
       "market_cap": null,
       "market_cap_as_of": null,
       "shares_as_of": null,
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "ROK",
@@ -16308,7 +16747,7 @@
       "market_cap": 3089626356092,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2360.TW",
@@ -16620,7 +17059,7 @@
       "market_cap": 369963795540,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2404.TW",
@@ -16931,7 +17370,7 @@
       "market_cap": 171337441502,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2881.TW",
@@ -17243,7 +17682,7 @@
       "market_cap": 1757924301476,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2882.TW",
@@ -17555,7 +17994,7 @@
       "market_cap": 1381839594058,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2891.TW",
@@ -17867,7 +18306,7 @@
       "market_cap": 1086111490891,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2885.TW",
@@ -18179,7 +18618,7 @@
       "market_cap": 798589206374,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2887.TW",
@@ -18491,7 +18930,7 @@
       "market_cap": 789868699806,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2884.TW",
@@ -18803,7 +19242,7 @@
       "market_cap": 655769887427,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2886.TW",
@@ -19115,7 +19554,7 @@
       "market_cap": 633385252641,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2880.TW",
@@ -19427,7 +19866,7 @@
       "market_cap": 498289976498,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2890.TW",
@@ -19739,7 +20178,7 @@
       "market_cap": 492738290636,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2883.TW",
@@ -20051,7 +20490,7 @@
       "market_cap": 476137879924,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2892.TW",
@@ -20363,7 +20802,7 @@
       "market_cap": 469489651422,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "5880.TW",
@@ -20675,7 +21114,7 @@
       "market_cap": 393787528256,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2801.TW",
@@ -20987,7 +21426,7 @@
       "market_cap": 277384540407,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "5876.TW",
@@ -21299,7 +21738,7 @@
       "market_cap": 245265447591,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2834.TW",
@@ -21611,7 +22050,7 @@
       "market_cap": 161693972083,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "1303.TW",
@@ -21923,7 +22362,7 @@
       "market_cap": 1455305761582,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "1301.TW",
@@ -22235,7 +22674,7 @@
       "market_cap": 370486113454,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "1326.TW",
@@ -22547,7 +22986,7 @@
       "market_cap": 348154465685,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2412.TW",
@@ -22858,7 +23297,7 @@
       "market_cap": 1314887189378,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "3045.TW",
@@ -23169,7 +23608,7 @@
       "market_cap": 467290592382,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "4904.TW",
@@ -23481,7 +23920,7 @@
       "market_cap": 367985946414,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2382.TW",
@@ -23792,7 +24231,7 @@
       "market_cap": 1189158141564,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "6669.TW",
@@ -24103,7 +24542,7 @@
       "market_cap": 902319395955,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2395.TW",
@@ -24414,7 +24853,7 @@
       "market_cap": 709002678195,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2357.TW",
@@ -24725,7 +25164,7 @@
       "market_cap": 580095778680,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "3231.TW",
@@ -25037,7 +25476,7 @@
       "market_cap": 492182362875,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "4938.TW",
@@ -25348,7 +25787,7 @@
       "market_cap": 222329390334,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2376.TW",
@@ -25660,7 +26099,7 @@
       "market_cap": 170253721539,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2356.TW",
@@ -25972,7 +26411,7 @@
       "market_cap": 142781507627,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2383.TW",
@@ -26284,7 +26723,7 @@
       "market_cap": 1107212242260,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2327.TW",
@@ -26596,7 +27035,7 @@
       "market_cap": 658137979378,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "4958.TW",
@@ -26908,7 +27347,7 @@
       "market_cap": 295800372454,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "3044.TW",
@@ -27220,7 +27659,7 @@
       "market_cap": 250451210397,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2313.TW",
@@ -27532,7 +27971,7 @@
       "market_cap": 210983320719,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "3533.TW",
@@ -27843,7 +28282,7 @@
       "market_cap": 199749076525,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "6274.TWO",
@@ -28155,7 +28594,7 @@
       "market_cap": 152450255587,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-23",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "6213.TW",
@@ -28467,7 +28906,7 @@
       "market_cap": 142537949456,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2303.TW",
@@ -28779,7 +29218,7 @@
       "market_cap": 1034181884608,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "3443.TW",
@@ -29090,7 +29529,7 @@
       "market_cap": 808091823330,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "5274.TWO",
@@ -29401,7 +29840,7 @@
       "market_cap": 441610960860,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-23",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2379.TW",
@@ -29713,7 +30152,7 @@
       "market_cap": 441278820696,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "7769.TW",
@@ -30025,7 +30464,7 @@
       "market_cap": 439928850000,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "3661.TW",
@@ -30336,7 +30775,7 @@
       "market_cap": 362920588800,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "6223.TWO",
@@ -30648,7 +31087,7 @@
       "market_cap": 291004487730,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-23",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "3529.TWO",
@@ -30960,7 +31399,7 @@
       "market_cap": 282688372220,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-23",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "6488.TWO",
@@ -31271,7 +31710,7 @@
       "market_cap": 272506682100,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-23",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "3034.TW",
@@ -31582,7 +32021,7 @@
       "market_cap": 268147779156,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "6770.TW",
@@ -31894,7 +32333,7 @@
       "market_cap": 222975920664,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "3105.TWO",
@@ -32205,7 +32644,7 @@
       "market_cap": 219601118912,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-23",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "5347.TWO",
@@ -32517,7 +32956,7 @@
       "market_cap": 212270747696,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-23",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "6526.TW",
@@ -32689,7 +33128,7 @@
       "market_cap": 151425020816,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "6239.TW",
@@ -33001,7 +33440,7 @@
       "market_cap": 141580847241,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "6531.TW",
@@ -33313,7 +33752,7 @@
       "market_cap": null,
       "market_cap_as_of": null,
       "shares_as_of": null,
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "6505.TW",
@@ -33625,7 +34064,7 @@
       "market_cap": 714446973900,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "6446.TW",
@@ -33936,7 +34375,7 @@
       "market_cap": 610429609020,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2603.TW",
@@ -34247,7 +34686,7 @@
       "market_cap": 555333528474,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2615.TW",
@@ -34558,7 +34997,7 @@
       "market_cap": 287629995032,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2618.TW",
@@ -34869,7 +35308,7 @@
       "market_cap": 246800306110,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2609.TW",
@@ -35180,7 +35619,7 @@
       "market_cap": 210224677054,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2633.TW",
@@ -35477,7 +35916,7 @@
       "market_cap": 140707326450,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "3008.TW",
@@ -35789,7 +36228,7 @@
       "market_cap": 502919067465,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "3481.TW",
@@ -36101,7 +36540,7 @@
       "market_cap": 246348261446,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "8069.TWO",
@@ -36413,7 +36852,7 @@
       "market_cap": 165210775015,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-23",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2409.TW",
@@ -36725,7 +37164,7 @@
       "market_cap": 162262627898,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "1216.TW",
@@ -37037,7 +37476,7 @@
       "market_cap": 437515187417,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2207.TW",
@@ -37349,7 +37788,7 @@
       "market_cap": 314205961152,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2002.TW",
@@ -37661,7 +38100,7 @@
       "market_cap": 272999838298,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "3036.TW",
@@ -37972,7 +38411,7 @@
       "market_cap": 266616276498,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "3702.TW",
@@ -38233,7 +38672,7 @@
       "market_cap": 153245251862,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "3293.TWO",
@@ -38544,7 +38983,7 @@
       "market_cap": 228822866720,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-23",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "2912.TW",
@@ -38856,7 +39295,7 @@
       "market_cap": 207924451000,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "1519.TW",
@@ -39167,7 +39606,7 @@
       "market_cap": 205006668110,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "1590.TW",
@@ -39478,7 +39917,7 @@
       "market_cap": 200999997990,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "1101.TW",
@@ -39790,7 +40229,7 @@
       "market_cap": 176418611850,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "5871.TW",
@@ -40102,7 +40541,7 @@
       "market_cap": 163043671146,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "1802.TW",
@@ -40414,7 +40853,7 @@
       "market_cap": 145403040000,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     },
     {
       "symbol": "1402.TW",
@@ -40635,7 +41074,7 @@
       "market_cap": 142118837277,
       "market_cap_as_of": "2026-12-23",
       "shares_as_of": "2026-12-22",
-      "error": "最近 65 個個股交易日缺少對應指數行情，暫停計算"
+      "error": "官方已公布 2026-12-23，行情來源尚未補齊"
     }
   ],
   "groups": [
@@ -41348,15 +41787,15 @@
         }
       ],
       "status": "expired",
-      "trading_days": 63,
-      "as_of": "2026-12-23"
+      "trading_days": 62,
+      "as_of": "2026-12-21"
     }
   ],
   "briefings": [
     {
       "id": "asic-testing-20260918",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "expired",
       "focus_symbols": [],
       "items": [
@@ -41424,7 +41863,7 @@
       "id": "chips",
       "name": "AI 晶片／晶圓",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "insufficient",
       "total": 2,
       "available": 0,
@@ -41456,7 +41895,7 @@
       "id": "testing",
       "name": "封測／AI ASIC 測試",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "insufficient",
       "total": 5,
       "available": 0,
@@ -41472,7 +41911,7 @@
       "id": "optical",
       "name": "光通訊／CPO",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "insufficient",
       "total": 2,
       "available": 0,
@@ -41504,7 +41943,7 @@
       "id": "memory",
       "name": "記憶體",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "insufficient",
       "total": 3,
       "available": 0,
@@ -41536,7 +41975,7 @@
       "id": "cooling",
       "name": "散熱",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "insufficient",
       "total": 3,
       "available": 0,
@@ -41568,7 +42007,7 @@
       "id": "power",
       "name": "電源／BBU",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "insufficient",
       "total": 5,
       "available": 0,
@@ -41600,7 +42039,7 @@
       "id": "network",
       "name": "網通／交換器",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "insufficient",
       "total": 3,
       "available": 0,
@@ -41632,7 +42071,7 @@
       "id": "pcb",
       "name": "PCB／載板",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "insufficient",
       "total": 4,
       "available": 0,
@@ -41664,7 +42103,7 @@
       "id": "components",
       "name": "機殼／滑軌／連接",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "insufficient",
       "total": 6,
       "available": 0,
@@ -41696,7 +42135,7 @@
       "id": "robotics",
       "name": "機器人／自動化",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "insufficient",
       "total": 5,
       "available": 0,
@@ -41728,7 +42167,7 @@
       "id": "industry-其他電子業",
       "name": "其他電子業",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "insufficient",
       "total": 3,
       "available": 0,
@@ -41744,7 +42183,7 @@
       "id": "industry-金融保險業",
       "name": "金融保險業",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "insufficient",
       "total": 15,
       "available": 0,
@@ -41760,7 +42199,7 @@
       "id": "industry-塑膠工業",
       "name": "塑膠工業",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "insufficient",
       "total": 3,
       "available": 0,
@@ -41776,7 +42215,7 @@
       "id": "industry-通信網路業",
       "name": "通信網路業",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "insufficient",
       "total": 3,
       "available": 0,
@@ -41792,7 +42231,7 @@
       "id": "industry-電腦及週邊設備業",
       "name": "電腦及週邊設備業",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "insufficient",
       "total": 8,
       "available": 0,
@@ -41808,7 +42247,7 @@
       "id": "industry-電子零組件業",
       "name": "電子零組件業",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "insufficient",
       "total": 8,
       "available": 0,
@@ -41824,7 +42263,7 @@
       "id": "industry-半導體業",
       "name": "半導體業",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "insufficient",
       "total": 16,
       "available": 0,
@@ -41840,7 +42279,7 @@
       "id": "industry-油電燃氣業",
       "name": "油電燃氣業",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "insufficient",
       "total": 1,
       "available": 0,
@@ -41856,7 +42295,7 @@
       "id": "industry-生技醫療業",
       "name": "生技醫療業",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "insufficient",
       "total": 1,
       "available": 0,
@@ -41872,7 +42311,7 @@
       "id": "industry-航運業",
       "name": "航運業",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "insufficient",
       "total": 5,
       "available": 0,
@@ -41888,7 +42327,7 @@
       "id": "industry-光電業",
       "name": "光電業",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "insufficient",
       "total": 4,
       "available": 0,
@@ -41904,7 +42343,7 @@
       "id": "industry-食品工業",
       "name": "食品工業",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "insufficient",
       "total": 1,
       "available": 0,
@@ -41920,7 +42359,7 @@
       "id": "industry-汽車工業",
       "name": "汽車工業",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "insufficient",
       "total": 1,
       "available": 0,
@@ -41936,7 +42375,7 @@
       "id": "industry-鋼鐵工業",
       "name": "鋼鐵工業",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "insufficient",
       "total": 1,
       "available": 0,
@@ -41952,7 +42391,7 @@
       "id": "industry-電子通路業",
       "name": "電子通路業",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "insufficient",
       "total": 2,
       "available": 0,
@@ -41968,7 +42407,7 @@
       "id": "industry-文化創意業",
       "name": "文化創意業",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "insufficient",
       "total": 1,
       "available": 0,
@@ -41984,7 +42423,7 @@
       "id": "industry-貿易百貨業",
       "name": "貿易百貨業",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "insufficient",
       "total": 1,
       "available": 0,
@@ -42000,7 +42439,7 @@
       "id": "industry-電機機械",
       "name": "電機機械",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "insufficient",
       "total": 2,
       "available": 0,
@@ -42016,7 +42455,7 @@
       "id": "industry-水泥工業",
       "name": "水泥工業",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "insufficient",
       "total": 1,
       "available": 0,
@@ -42032,7 +42471,7 @@
       "id": "industry-其他業",
       "name": "其他業",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "insufficient",
       "total": 1,
       "available": 0,
@@ -42048,7 +42487,7 @@
       "id": "industry-玻璃陶瓷",
       "name": "玻璃陶瓷",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "insufficient",
       "total": 1,
       "available": 0,
@@ -42064,7 +42503,7 @@
       "id": "industry-紡織纖維",
       "name": "紡織纖維",
       "market": "TW",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-21",
       "status": "insufficient",
       "total": 1,
       "available": 0,
@@ -42082,7 +42521,7 @@
     "schema_version": 1,
     "status": "ok",
     "as_of": "2026-12-23",
-    "generated_at": "2026-12-23T15:11:48.339392+00:00",
+    "generated_at": "2026-12-23T19:17:33.986307+00:00",
     "market_size": 1980,
     "method": "上市＋上櫃普通股；最近公告普通股股數 × 同日官方收盤價估算市值，依市值排序取前100，不含ETF與TDR。",
     "sources": [
