@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T06:28:54.401896+00:00",
-  "last_success_at": "2026-12-24T06:28:54.401896+00:00",
-  "status": "partial",
+  "generated_at": "2026-12-24T13:45:54.744922+00:00",
+  "last_success_at": "2026-12-24T13:45:54.744922+00:00",
+  "status": "ok",
   "source": "Yahoo Finance 還原日線；台股最新缺失收盤價以官方同日資料核對補齊，成交量沿用 Yahoo",
   "methodology_version": "event-rotation-v7-identity",
   "data_quality_version": "session-gap-guard-v1",
@@ -21,25 +21,19 @@
     }
   },
   "price_check": {
-    "checked_at": "2026-12-24T06:28:54.401896+00:00",
+    "checked_at": "2026-12-24T13:45:54.744922+00:00",
     "expected_tw_date": "2026-12-24",
-    "errors": [
-      "TPEX 官方收盤價核對失敗"
-    ],
+    "errors": [],
     "cached_symbols": [],
     "repairs": {},
     "single_symbol_retry": {
       "attempted": [
-        "GFS",
-        "VRT",
-        "ANET"
+        "1301.TW"
       ],
-      "recovered": [],
-      "unresolved": [
-        "GFS",
-        "VRT",
-        "ANET"
+      "recovered": [
+        "1301.TW"
       ],
+      "unresolved": [],
       "skipped": []
     }
   },
@@ -54,7 +48,7 @@
     }
   ],
   "coverage": {
-    "available": 128,
+    "available": 131,
     "total": 131
   },
   "stocks": [
@@ -350,9 +344,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -384,9 +378,27 @@
             "trust": -66728,
             "dealer": 437845,
             "total": -3039726
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 3014681,
+            "trust": 134312,
+            "dealer": 652926,
+            "total": 3801919
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 5902776,
+          "trust": -1794190,
+          "dealer": 4689029,
+          "total": 8797615
+        },
+        "core_net_5d": 4108586,
+        "buy_days": 3,
+        "sell_days": 2,
+        "buy_streak": 1,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 1,
@@ -686,9 +698,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -720,9 +732,27 @@
             "trust": -638301,
             "dealer": -27850,
             "total": -719716
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 499549,
+            "trust": -514254,
+            "dealer": 187200,
+            "total": 172495
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 4949952,
+          "trust": -2343016,
+          "dealer": 513121,
+          "total": 3120057
+        },
+        "core_net_5d": 2606936,
+        "buy_days": 3,
+        "sell_days": 2,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 2,
@@ -2273,9 +2303,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -2307,9 +2337,27 @@
             "trust": 53000,
             "dealer": -124493,
             "total": -27265
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -525991,
+            "trust": 0,
+            "dealer": 10227,
+            "total": -515764
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -1263300,
+          "trust": 111961,
+          "dealer": -198456,
+          "total": -1349795
+        },
+        "core_net_5d": -1151339,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": null,
@@ -2609,9 +2657,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -2643,9 +2691,27 @@
             "trust": 5285850,
             "dealer": -46320,
             "total": -929999
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -5685876,
+            "trust": 4487500,
+            "dealer": -168527,
+            "total": -1366903
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 9908076,
+          "trust": -11308793,
+          "dealer": -255221,
+          "total": -1655938
+        },
+        "core_net_5d": -1400717,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 76,
@@ -2945,9 +3011,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -2979,9 +3045,27 @@
             "trust": -3148390,
             "dealer": -54287,
             "total": -2844671
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 3466099,
+            "trust": -2594800,
+            "dealer": -74677,
+            "total": 796622
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 13669383,
+          "trust": -14445806,
+          "dealer": 340826,
+          "total": -435597
+        },
+        "core_net_5d": -776423,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 1,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 5,
@@ -4310,141 +4394,136 @@
       "group_name": "光通訊／CPO",
       "currency": "USD",
       "laggard": false,
-      "laggard_watch": false,
-      "as_of": "2026-12-21",
-      "close": 39.5,
-      "change_1d": -1.5454,
-      "return_5d": 10.4277,
-      "return_20d": 11.0799,
-      "rs_5d": 4.9496,
-      "rs_20d": 4.448,
-      "rs_acceleration": 3.3045,
-      "volume_ratio": 0.9936,
-      "ma20_distance": 3.6337,
-      "ma20": 38.115,
-      "ma60": 42.3763,
-      "ma200": 53.9207,
-      "ma60_slope20": -5.5281,
+      "laggard_watch": true,
+      "as_of": "2026-12-23",
+      "close": 38.04,
+      "change_1d": 0.8484,
+      "return_5d": 1.5055,
+      "return_20d": 4.7664,
+      "rs_5d": -4.0573,
+      "rs_20d": 2.2482,
+      "rs_acceleration": -5.3013,
+      "volume_ratio": 0.8337,
+      "ma20_distance": 0.0259,
+      "ma20": 38.0302,
+      "ma60": 41.9211,
+      "ma200": 53.669,
+      "ma60_slope20": -5.7731,
       "above_ma20": true,
       "breakout_20d": false,
-      "previous_high20": 42.09,
-      "volume_mean20": 3585750.0,
-      "volume": 3562900.0,
-      "next_session_high20": 42.09,
-      "next_session_volume_mean20": 3515030.0,
+      "previous_high20": 41.9621,
+      "volume_mean20": 3321380.0,
+      "volume": 2768900.0,
+      "next_session_high20": 41.9621,
+      "next_session_volume_mean20": 3251355.0,
       "prior_session": {
-        "as_of": "2026-12-18",
-        "close": 40.119998931884766,
-        "ma20": 37.918000030517575,
-        "high20": 42.09000015258789,
-        "volume_mean20": 3585750.0
+        "as_of": "2026-12-22",
+        "close": 37.720001220703125,
+        "ma20": 37.943623542785645,
+        "high20": 41.962129555713275,
+        "volume_mean20": 3321380.0
       },
-      "score": 60.7,
-      "stage": "improving",
+      "score": 35.4,
+      "stage": "watch",
       "reasons": [
-        "5 日相對大盤 +4.95%",
-        "成交量為前 20 日均量 0.99 倍"
+        "5 日相對大盤 -4.06%",
+        "成交量為前 20 日均量 0.83 倍"
       ],
       "components": {
-        "relative_strength": 25.28,
-        "acceleration": 16.61,
+        "relative_strength": 21.43,
+        "acceleration": 0,
         "trend": 10,
-        "volume": 4.94,
-        "breakout": 3.85
+        "volume": 3.34,
+        "breakout": 0.65
       },
       "series": [
         {
-          "date": "2026-11-20",
+          "date": "2026-11-24",
           "value": 0.0
         },
         {
-          "date": "2026-11-23",
-          "value": 4.587
-        },
-        {
-          "date": "2026-11-24",
-          "value": -1.716
-        },
-        {
           "date": "2026-11-25",
-          "value": -2.061
+          "value": -0.351
         },
         {
           "date": "2026-11-27",
-          "value": 0.421
+          "value": 2.174
         },
         {
           "date": "2026-11-30",
-          "value": 0.913
+          "value": 2.675
         },
         {
           "date": "2026-12-01",
-          "value": 6.27
+          "value": 8.125
         },
         {
           "date": "2026-12-02",
-          "value": 4.579
+          "value": 6.405
         },
         {
           "date": "2026-12-03",
-          "value": 7.897
+          "value": 9.781
         },
         {
           "date": "2026-12-04",
-          "value": 2.77
+          "value": 4.565
         },
         {
           "date": "2026-12-07",
-          "value": -2.089
+          "value": -0.379
         },
         {
           "date": "2026-12-08",
-          "value": -0.145
+          "value": 1.599
         },
         {
           "date": "2026-12-09",
-          "value": 3.456
+          "value": 5.263
         },
         {
           "date": "2026-12-10",
-          "value": 0.246
+          "value": 1.996
         },
         {
           "date": "2026-12-11",
-          "value": 1.508
+          "value": 3.28
         },
         {
           "date": "2026-12-14",
-          "value": -0.478
+          "value": 1.26
         },
         {
           "date": "2026-12-15",
-          "value": 1.345
+          "value": 3.115
         },
         {
           "date": "2026-12-16",
-          "value": 4.743
+          "value": 6.572
         },
         {
           "date": "2026-12-17",
-          "value": 8.93
+          "value": 10.832
         },
         {
           "date": "2026-12-18",
-          "value": 6.782
+          "value": 8.647
         },
         {
           "date": "2026-12-21",
-          "value": 4.448
+          "value": 6.272
+        },
+        {
+          "date": "2026-12-22",
+          "value": 2.224
+        },
+        {
+          "date": "2026-12-23",
+          "value": 2.248
         }
       ],
-      "status": "stale",
+      "status": "ok",
       "history": [
-        {
-          "date": "2026-11-09",
-          "score": 15.9,
-          "stage": "weakening"
-        },
         {
           "date": "2026-11-10",
           "score": 13.9,
@@ -4589,23 +4668,28 @@
           "date": "2026-12-21",
           "score": 60.7,
           "stage": "improving"
+        },
+        {
+          "date": "2026-12-23",
+          "score": 35.4,
+          "stage": "watch"
         }
       ],
       "smart_money": {
         "method": "cmf_proxy",
-        "status": "unavailable",
-        "bias": "unknown",
-        "as_of": "2026-12-21",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-23",
         "source": "https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/cmf",
         "source_name": "CMF 指標說明",
         "note": "CMF20 是量價推估，不能辨識交易者身分，不是已確認的機構資金流。",
-        "price_confirmed": null
+        "cmf_20d": 0.1694,
+        "price_confirmed": false
       },
       "market_cap_rank": null,
       "market_cap": null,
       "market_cap_as_of": null,
-      "shares_as_of": null,
-      "error": "個股與指數資料日期不一致"
+      "shares_as_of": null
     },
     {
       "symbol": "2408.TW",
@@ -4899,9 +4983,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -4933,9 +5017,27 @@
             "trust": 7673291,
             "dealer": -583313,
             "total": -3823409
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -9940869,
+            "trust": 4439406,
+            "dealer": 445625,
+            "total": -5055838
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -57000648,
+          "trust": 40876602,
+          "dealer": 1266880,
+          "total": -14857166
+        },
+        "core_net_5d": -16124046,
+        "buy_days": 1,
+        "sell_days": 4,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 14,
@@ -5235,9 +5337,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -5269,9 +5371,27 @@
             "trust": 181690,
             "dealer": -750143,
             "total": -4183299
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -1436394,
+            "trust": -2160229,
+            "dealer": -217176,
+            "total": -3813799
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -17402416,
+          "trust": -530595,
+          "dealer": -717573,
+          "total": -18650584
+        },
+        "core_net_5d": -17933011,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 37,
@@ -6211,9 +6331,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -6245,9 +6365,27 @@
             "trust": -512907,
             "dealer": 64135,
             "total": 179151
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 546556,
+            "trust": 61000,
+            "dealer": 1397,
+            "total": 608953
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 1529662,
+          "trust": -490935,
+          "dealer": -11298,
+          "total": 1027429
+        },
+        "core_net_5d": 1038727,
+        "buy_days": 5,
+        "sell_days": 0,
+        "buy_streak": 5,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 18,
@@ -6883,9 +7021,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -6917,9 +7055,27 @@
             "trust": -46643,
             "dealer": -31221,
             "total": 239122
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 21547,
+            "trust": -6000,
+            "dealer": 10623,
+            "total": 26170
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 441468,
+          "trust": 114860,
+          "dealer": -133563,
+          "total": 422765
+        },
+        "core_net_5d": 556328,
+        "buy_days": 3,
+        "sell_days": 2,
+        "buy_streak": 2,
+        "joint_buying": true,
         "price_confirmed": false
       },
       "market_cap_rank": 24,
@@ -6936,140 +7092,135 @@
       "currency": "USD",
       "laggard": false,
       "laggard_watch": false,
-      "as_of": "2026-12-21",
-      "close": 195.08,
-      "change_1d": 1.7048,
-      "return_5d": 14.3628,
-      "return_20d": 17.4114,
-      "rs_5d": 8.6894,
-      "rs_20d": 10.4015,
-      "rs_acceleration": 7.7616,
-      "volume_ratio": 0.6065,
-      "ma20_distance": 5.9889,
-      "ma20": 184.057,
-      "ma60": 206.2214,
-      "ma200": 265.7202,
-      "ma60_slope20": -10.205,
+      "as_of": "2026-12-23",
+      "close": 186.97,
+      "change_1d": 2.8947,
+      "return_5d": 3.2242,
+      "return_20d": 7.5653,
+      "rs_5d": -2.4328,
+      "rs_20d": 4.9798,
+      "rs_acceleration": -4.3113,
+      "volume_ratio": 0.6402,
+      "ma20_distance": 1.3456,
+      "ma20": 184.4875,
+      "ma60": 204.1641,
+      "ma200": 264.8949,
+      "ma60_slope20": -10.0872,
       "above_ma20": true,
       "breakout_20d": false,
       "previous_high20": 211.975,
-      "volume_mean20": 6233190.0,
-      "volume": 3780700.0,
+      "volume_mean20": 5629855.0,
+      "volume": 3604000.0,
       "next_session_high20": 211.975,
-      "next_session_volume_mean20": 5821230.0,
+      "next_session_volume_mean20": 5506395.0,
       "prior_session": {
-        "as_of": "2026-12-18",
-        "close": 191.80999755859375,
-        "ma20": 182.61054077148438,
+        "as_of": "2026-12-22",
+        "close": 181.7100067138672,
+        "ma20": 183.83000106811522,
         "high20": 211.97500610351562,
-        "volume_mean20": 6233190.0
+        "volume_mean20": 5629855.0
       },
-      "score": 68.1,
-      "stage": "improving",
+      "score": 39.0,
+      "stage": "watch",
       "reasons": [
-        "5 日相對大盤 +8.69%",
-        "成交量為前 20 日均量 0.61 倍"
+        "5 日相對大盤 -2.43%",
+        "成交量為前 20 日均量 0.64 倍"
       ],
       "components": {
-        "relative_strength": 35,
-        "acceleration": 20,
+        "relative_strength": 26.21,
+        "acceleration": 1.38,
         "trend": 10,
-        "volume": 1.07,
-        "breakout": 2.03
+        "volume": 1.4,
+        "breakout": 0
       },
       "series": [
         {
-          "date": "2026-11-20",
+          "date": "2026-11-24",
           "value": 0.0
         },
         {
-          "date": "2026-11-23",
-          "value": 7.035
-        },
-        {
-          "date": "2026-11-24",
-          "value": 0.393
-        },
-        {
           "date": "2026-11-25",
-          "value": 0.388
+          "value": -0.005
         },
         {
           "date": "2026-11-27",
-          "value": 1.853
+          "value": 1.455
         },
         {
           "date": "2026-11-30",
-          "value": 6.312
+          "value": 5.896
         },
         {
           "date": "2026-12-01",
-          "value": 13.833
+          "value": 13.388
         },
         {
           "date": "2026-12-02",
-          "value": 14.058
+          "value": 13.612
         },
         {
           "date": "2026-12-03",
-          "value": 15.429
+          "value": 14.977
         },
         {
           "date": "2026-12-04",
-          "value": 9.172
+          "value": 8.745
         },
         {
           "date": "2026-12-07",
-          "value": 0.641
+          "value": 0.248
         },
         {
           "date": "2026-12-08",
-          "value": 2.501
+          "value": 2.1
         },
         {
           "date": "2026-12-09",
-          "value": 6.028
+          "value": 5.614
         },
         {
           "date": "2026-12-10",
-          "value": 0.611
+          "value": 0.217
         },
         {
           "date": "2026-12-11",
-          "value": 1.409
+          "value": 1.012
         },
         {
           "date": "2026-12-14",
-          "value": 1.575
+          "value": 1.178
         },
         {
           "date": "2026-12-15",
-          "value": 1.494
+          "value": 1.097
         },
         {
           "date": "2026-12-16",
-          "value": 8.02
+          "value": 7.597
         },
         {
           "date": "2026-12-17",
-          "value": 9.997
+          "value": 9.567
         },
         {
           "date": "2026-12-18",
-          "value": 9.262
+          "value": 8.835
         },
         {
           "date": "2026-12-21",
-          "value": 10.402
+          "value": 9.97
+        },
+        {
+          "date": "2026-12-22",
+          "value": 2.868
+        },
+        {
+          "date": "2026-12-23",
+          "value": 4.98
         }
       ],
-      "status": "stale",
+      "status": "ok",
       "history": [
-        {
-          "date": "2026-11-09",
-          "score": 3.8,
-          "stage": "weakening"
-        },
         {
           "date": "2026-11-10",
           "score": 2.6,
@@ -7214,23 +7365,28 @@
           "date": "2026-12-21",
           "score": 68.1,
           "stage": "improving"
+        },
+        {
+          "date": "2026-12-23",
+          "score": 39.0,
+          "stage": "watch"
         }
       ],
       "smart_money": {
         "method": "cmf_proxy",
-        "status": "unavailable",
-        "bias": "unknown",
-        "as_of": "2026-12-21",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-23",
         "source": "https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/cmf",
         "source_name": "CMF 指標說明",
         "note": "CMF20 是量價推估，不能辨識交易者身分，不是已確認的機構資金流。",
-        "price_confirmed": null
+        "cmf_20d": 0.1129,
+        "price_confirmed": false
       },
       "market_cap_rank": null,
       "market_cap": null,
       "market_cap_as_of": null,
-      "shares_as_of": null,
-      "error": "個股與指數資料日期不一致"
+      "shares_as_of": null
     },
     {
       "symbol": "2308.TW",
@@ -7524,9 +7680,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -7558,9 +7714,27 @@
             "trust": -142079,
             "dealer": -556,
             "total": -1022639
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 861871,
+            "trust": -107398,
+            "dealer": 130283,
+            "total": 884756
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 940717,
+          "trust": 1287131,
+          "dealer": 134920,
+          "total": 2362768
+        },
+        "core_net_5d": 2227848,
+        "buy_days": 3,
+        "sell_days": 2,
+        "buy_streak": 1,
+        "joint_buying": true,
         "price_confirmed": false
       },
       "market_cap_rank": 4,
@@ -7859,9 +8033,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -7893,9 +8067,27 @@
             "trust": 6334023,
             "dealer": 78267,
             "total": -31517
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -7701544,
+            "trust": 7357649,
+            "dealer": 267619,
+            "total": -76276
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -37489073,
+          "trust": 36508928,
+          "dealer": 546822,
+          "total": -433323
+        },
+        "core_net_5d": -980145,
+        "buy_days": 1,
+        "sell_days": 4,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": true
       },
       "market_cap_rank": 40,
@@ -8195,9 +8387,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -8229,9 +8421,27 @@
             "trust": 0,
             "dealer": 751,
             "total": 7518
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 4635,
+            "trust": 0,
+            "dealer": 2560,
+            "total": 7195
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 133734,
+          "trust": 195,
+          "dealer": 4293,
+          "total": 138222
+        },
+        "core_net_5d": 133929,
+        "buy_days": 5,
+        "sell_days": 0,
+        "buy_streak": 5,
+        "joint_buying": true,
         "price_confirmed": false
       },
       "market_cap_rank": null,
@@ -9508,9 +9718,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -9542,9 +9752,27 @@
             "trust": -1853940,
             "dealer": -48182,
             "total": -836628
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 516641,
+            "trust": 103645,
+            "dealer": 29604,
+            "total": 649890
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 3312164,
+          "trust": -3382780,
+          "dealer": -112329,
+          "total": -182945
+        },
+        "core_net_5d": -70616,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 1,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 17,
@@ -9843,9 +10071,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -9877,9 +10105,27 @@
             "trust": 3923000,
             "dealer": -1242324,
             "total": 2409029
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -1713070,
+            "trust": 1488000,
+            "dealer": -350537,
+            "total": -575607
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 12554529,
+          "trust": 21476041,
+          "dealer": -219254,
+          "total": 33811316
+        },
+        "core_net_5d": 34030570,
+        "buy_days": 4,
+        "sell_days": 1,
+        "buy_streak": 0,
+        "joint_buying": true,
         "price_confirmed": true
       },
       "market_cap_rank": 99,
@@ -10179,9 +10425,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -10213,9 +10459,27 @@
             "trust": 963000,
             "dealer": 314616,
             "total": 23364522
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 3041086,
+            "trust": 230000,
+            "dealer": -15711,
+            "total": 3255375
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 34459999,
+          "trust": 1403752,
+          "dealer": 1660775,
+          "total": 37524526
+        },
+        "core_net_5d": 35863751,
+        "buy_days": 5,
+        "sell_days": 0,
+        "buy_streak": 5,
+        "joint_buying": true,
         "price_confirmed": true
       },
       "market_cap_rank": null,
@@ -10232,141 +10496,135 @@
       "currency": "USD",
       "laggard": false,
       "laggard_watch": false,
-      "as_of": "2026-12-21",
-      "close": 230.67,
-      "change_1d": 1.9761,
-      "return_5d": 21.8993,
-      "return_20d": 37.6148,
-      "rs_5d": 15.852,
-      "rs_20d": 29.3988,
-      "rs_acceleration": 13.5106,
-      "volume_ratio": 0.982,
-      "ma20_distance": 18.9842,
-      "ma20": 193.866,
-      "ma60": 191.2422,
-      "ma200": 174.4336,
-      "ma60_slope20": -0.4705,
+      "as_of": "2026-12-23",
+      "close": 231.83,
+      "change_1d": 2.4437,
+      "return_5d": 13.5809,
+      "return_20d": 37.5356,
+      "rs_5d": 7.3564,
+      "rs_20d": 34.2298,
+      "rs_acceleration": -1.5778,
+      "volume_ratio": 0.6028,
+      "ma20_distance": 16.2469,
+      "ma20": 199.429,
+      "ma60": 192.0813,
+      "ma200": 175.3403,
+      "ma60_slope20": 0.351,
       "above_ma20": true,
-      "breakout_20d": true,
-      "previous_high20": 229.68,
-      "volume_mean20": 8345830.0,
-      "volume": 8195500.0,
-      "next_session_high20": 231.83,
-      "next_session_volume_mean20": 8062865.0,
+      "breakout_20d": false,
+      "previous_high20": 231.83,
+      "volume_mean20": 7890360.0,
+      "volume": 4756200.0,
+      "next_session_high20": 232.39,
+      "next_session_volume_mean20": 7749870.0,
       "prior_session": {
-        "as_of": "2026-12-18",
-        "close": 226.1999969482422,
-        "ma20": 190.7134994506836,
-        "high20": 229.67999267578125,
-        "volume_mean20": 8345830.0
+        "as_of": "2026-12-22",
+        "close": 226.3000030517578,
+        "ma20": 196.2654998779297,
+        "high20": 231.8300018310547,
+        "volume_mean20": 7890360.0
       },
-      "score": 89.8,
+      "score": 72.9,
       "stage": "extended",
       "reasons": [
-        "收盤突破前 20 日最高價",
-        "5 日相對大盤 +15.85%",
-        "成交量為前 20 日均量 0.98 倍"
+        "5 日相對大盤 +7.36%",
+        "成交量為前 20 日均量 0.60 倍"
       ],
       "components": {
         "relative_strength": 35,
-        "acceleration": 20,
+        "acceleration": 6.84,
         "trend": 20,
-        "volume": 4.82,
-        "breakout": 10
+        "volume": 1.03,
+        "breakout": 10.0
       },
       "series": [
         {
-          "date": "2026-11-20",
+          "date": "2026-11-24",
           "value": 0.0
         },
         {
-          "date": "2026-11-23",
-          "value": 1.574
-        },
-        {
-          "date": "2026-11-24",
-          "value": -3.499
-        },
-        {
           "date": "2026-11-25",
-          "value": -5.876
+          "value": -2.463
         },
         {
           "date": "2026-11-27",
-          "value": -1.288
+          "value": 2.291
         },
         {
           "date": "2026-11-30",
-          "value": 2.231
+          "value": 5.937
         },
         {
           "date": "2026-12-01",
-          "value": 8.971
+          "value": 12.922
         },
         {
           "date": "2026-12-02",
-          "value": 10.78
+          "value": 14.797
         },
         {
           "date": "2026-12-03",
-          "value": 11.973
+          "value": 16.033
         },
         {
           "date": "2026-12-04",
-          "value": 10.763
+          "value": 14.779
         },
         {
           "date": "2026-12-07",
-          "value": 9.138
+          "value": 13.095
         },
         {
           "date": "2026-12-08",
-          "value": 9.993
+          "value": 13.981
         },
         {
           "date": "2026-12-09",
-          "value": 10.762
+          "value": 14.778
         },
         {
           "date": "2026-12-10",
-          "value": 10.032
+          "value": 14.021
         },
         {
           "date": "2026-12-11",
-          "value": 10.596
+          "value": 14.606
         },
         {
           "date": "2026-12-14",
-          "value": 11.693
+          "value": 15.743
         },
         {
           "date": "2026-12-15",
-          "value": 13.917
+          "value": 18.047
         },
         {
           "date": "2026-12-16",
-          "value": 20.657
+          "value": 25.032
         },
         {
           "date": "2026-12-17",
-          "value": 25.84
+          "value": 30.403
         },
         {
           "date": "2026-12-18",
-          "value": 27.722
+          "value": 32.353
         },
         {
           "date": "2026-12-21",
-          "value": 29.399
+          "value": 34.09
+        },
+        {
+          "date": "2026-12-22",
+          "value": 32.109
+        },
+        {
+          "date": "2026-12-23",
+          "value": 34.23
         }
       ],
-      "status": "stale",
+      "status": "ok",
       "history": [
-        {
-          "date": "2026-11-09",
-          "score": 40.8,
-          "stage": "improving"
-        },
         {
           "date": "2026-11-10",
           "score": 41.8,
@@ -10511,23 +10769,28 @@
           "date": "2026-12-21",
           "score": 89.8,
           "stage": "extended"
+        },
+        {
+          "date": "2026-12-23",
+          "score": 72.9,
+          "stage": "extended"
         }
       ],
       "smart_money": {
         "method": "cmf_proxy",
-        "status": "unavailable",
-        "bias": "unknown",
-        "as_of": "2026-12-21",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-23",
         "source": "https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/cmf",
         "source_name": "CMF 指標說明",
         "note": "CMF20 是量價推估，不能辨識交易者身分，不是已確認的機構資金流。",
-        "price_confirmed": null
+        "cmf_20d": 0.3643,
+        "price_confirmed": true
       },
       "market_cap_rank": null,
       "market_cap": null,
       "market_cap_as_of": null,
-      "shares_as_of": null,
-      "error": "個股與指數資料日期不一致"
+      "shares_as_of": null
     },
     {
       "symbol": "CSCO",
@@ -11126,9 +11389,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "mixed",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -11160,9 +11423,27 @@
             "trust": -3417363,
             "dealer": 179957,
             "total": 2670141
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 1719317,
+            "trust": -1087436,
+            "dealer": 224822,
+            "total": 856703
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -4279944,
+          "trust": -2593842,
+          "dealer": 36203,
+          "total": -6837583
+        },
+        "core_net_5d": -6873786,
+        "buy_days": 3,
+        "sell_days": 2,
+        "buy_streak": 2,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 16,
@@ -11462,9 +11743,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "mixed",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -11496,9 +11777,27 @@
             "trust": -1815972,
             "dealer": -78350,
             "total": 178143
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 4256232,
+            "trust": -2176533,
+            "dealer": 111141,
+            "total": 2190840
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 6588588,
+          "trust": -5067838,
+          "dealer": 358889,
+          "total": 1879639
+        },
+        "core_net_5d": 1520750,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 2,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 57,
@@ -11798,9 +12097,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "mixed",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -11832,9 +12131,27 @@
             "trust": -2238000,
             "dealer": 213186,
             "total": 606549
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 2024362,
+            "trust": -995549,
+            "dealer": -74045,
+            "total": 954768
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 10148049,
+          "trust": -10174576,
+          "dealer": -140688,
+          "total": -167215
+        },
+        "core_net_5d": -26527,
+        "buy_days": 3,
+        "sell_days": 2,
+        "buy_streak": 2,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 81,
@@ -12134,9 +12451,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -12168,9 +12485,27 @@
             "trust": -396541,
             "dealer": 282375,
             "total": 1771375
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 462195,
+            "trust": -163333,
+            "dealer": 44247,
+            "total": 343109
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 5375175,
+          "trust": -2318308,
+          "dealer": 134197,
+          "total": 3191064
+        },
+        "core_net_5d": 3056867,
+        "buy_days": 4,
+        "sell_days": 1,
+        "buy_streak": 4,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 53,
@@ -12775,9 +13110,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -12809,9 +13144,27 @@
             "trust": -1000,
             "dealer": -5197,
             "total": 12076
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 154132,
+            "trust": 0,
+            "dealer": 3523,
+            "total": 157655
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 240943,
+          "trust": 1365,
+          "dealer": 7853,
+          "total": 250161
+        },
+        "core_net_5d": 242308,
+        "buy_days": 4,
+        "sell_days": 1,
+        "buy_streak": 2,
+        "joint_buying": true,
         "price_confirmed": false
       },
       "market_cap_rank": null,
@@ -13110,9 +13463,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -13144,9 +13497,27 @@
             "trust": 0,
             "dealer": -171,
             "total": -52076
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 145093,
+            "trust": 0,
+            "dealer": -2000,
+            "total": 143093
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 706153,
+          "trust": 0,
+          "dealer": 929,
+          "total": 707082
+        },
+        "core_net_5d": 706153,
+        "buy_days": 4,
+        "sell_days": 1,
+        "buy_streak": 1,
+        "joint_buying": false,
         "price_confirmed": true
       },
       "market_cap_rank": null,
@@ -13445,9 +13816,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -13479,9 +13850,27 @@
             "trust": 0,
             "dealer": 0,
             "total": 16070
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 36018,
+            "trust": 0,
+            "dealer": -1000,
+            "total": 35018
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 83177,
+          "trust": 0,
+          "dealer": 0,
+          "total": 83177
+        },
+        "core_net_5d": 83177,
+        "buy_days": 5,
+        "sell_days": 0,
+        "buy_streak": 5,
+        "joint_buying": false,
         "price_confirmed": true
       },
       "market_cap_rank": null,
@@ -13781,9 +14170,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "mixed",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -13815,9 +14204,27 @@
             "trust": -165784,
             "dealer": -8003,
             "total": -33847
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -58372,
+            "trust": 22203,
+            "dealer": 10578,
+            "total": -25591
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 88501,
+          "trust": -19702,
+          "dealer": -106,
+          "total": 68693
+        },
+        "core_net_5d": 68799,
+        "buy_days": 1,
+        "sell_days": 4,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 33,
@@ -14452,9 +14859,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -14486,9 +14893,27 @@
             "trust": -359750,
             "dealer": -11956,
             "total": 965996
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 984063,
+            "trust": -794817,
+            "dealer": 6823,
+            "total": 196069
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 3856748,
+          "trust": -2285540,
+          "dealer": -2198,
+          "total": 1569010
+        },
+        "core_net_5d": 1571208,
+        "buy_days": 5,
+        "sell_days": 0,
+        "buy_streak": 5,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 69,
@@ -15092,9 +15517,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -15126,9 +15551,27 @@
             "trust": 0,
             "dealer": -10888,
             "total": -711004
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -212943,
+            "trust": 0,
+            "dealer": -1205,
+            "total": -214148
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -1802926,
+          "trust": 0,
+          "dealer": 45245,
+          "total": -1757681
+        },
+        "core_net_5d": -1802926,
+        "buy_days": 0,
+        "sell_days": 5,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": true
       },
       "market_cap_rank": null,
@@ -15427,9 +15870,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -15461,9 +15904,27 @@
             "trust": -34466,
             "dealer": -76598,
             "total": 290518
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 500264,
+            "trust": 0,
+            "dealer": -367,
+            "total": 499897
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 5055774,
+          "trust": -62435,
+          "dealer": 476096,
+          "total": 5469435
+        },
+        "core_net_5d": 4993339,
+        "buy_days": 5,
+        "sell_days": 0,
+        "buy_streak": 5,
+        "joint_buying": false,
         "price_confirmed": true
       },
       "market_cap_rank": 97,
@@ -15762,9 +16223,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "mixed",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -15796,9 +16257,27 @@
             "trust": 22000,
             "dealer": -308542,
             "total": 2807879
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -7079052,
+            "trust": 1939000,
+            "dealer": 85761,
+            "total": -5054291
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -3879768,
+          "trust": 3010000,
+          "dealer": 176652,
+          "total": -693116
+        },
+        "core_net_5d": -869768,
+        "buy_days": 3,
+        "sell_days": 2,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": true
       },
       "market_cap_rank": null,
@@ -16097,9 +16576,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -16131,9 +16610,27 @@
             "trust": 0,
             "dealer": -37714,
             "total": -169710
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -197301,
+            "trust": 0,
+            "dealer": 12802,
+            "total": -184499
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -1245146,
+          "trust": 0,
+          "dealer": 166900,
+          "total": -1078246
+        },
+        "core_net_5d": -1245146,
+        "buy_days": 1,
+        "sell_days": 4,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": true
       },
       "market_cap_rank": null,
@@ -16432,9 +16929,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -16466,9 +16963,27 @@
             "trust": -434426,
             "dealer": -385120,
             "total": -545611
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -4670017,
+            "trust": 1436000,
+            "dealer": 564950,
+            "total": -2669067
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -2892348,
+          "trust": 7521694,
+          "dealer": 1708465,
+          "total": 6337811
+        },
+        "core_net_5d": 4629346,
+        "buy_days": 3,
+        "sell_days": 2,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": true
       },
       "market_cap_rank": null,
@@ -17072,9 +17587,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -17106,9 +17621,27 @@
             "trust": 8329087,
             "dealer": 366927,
             "total": 134561
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -7023422,
+            "trust": 12527779,
+            "dealer": 741688,
+            "total": 6246045
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -24215027,
+          "trust": 55268853,
+          "dealer": 2532062,
+          "total": 33585888
+        },
+        "core_net_5d": 31053826,
+        "buy_days": 4,
+        "sell_days": 1,
+        "buy_streak": 1,
+        "joint_buying": false,
         "price_confirmed": true
       },
       "market_cap_rank": 3,
@@ -17408,9 +17941,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -17442,9 +17975,27 @@
             "trust": -230488,
             "dealer": -14930,
             "total": 122619
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 304854,
+            "trust": -137312,
+            "dealer": -14636,
+            "total": 152906
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 1382174,
+          "trust": -453555,
+          "dealer": 16415,
+          "total": 945034
+        },
+        "core_net_5d": 928619,
+        "buy_days": 4,
+        "sell_days": 1,
+        "buy_streak": 2,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 47,
@@ -17744,9 +18295,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -17778,9 +18329,27 @@
             "trust": 200000,
             "dealer": -92680,
             "total": -63895
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -93727,
+            "trust": 0,
+            "dealer": 1197,
+            "total": -92530
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 63207,
+          "trust": 53925,
+          "dealer": -129386,
+          "total": -12254
+        },
+        "core_net_5d": 117132,
+        "buy_days": 4,
+        "sell_days": 1,
+        "buy_streak": 0,
+        "joint_buying": true,
         "price_confirmed": false
       },
       "market_cap_rank": 83,
@@ -18080,9 +18649,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -18114,9 +18683,27 @@
             "trust": -7319113,
             "dealer": 243171,
             "total": -1504376
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 8530503,
+            "trust": -12480000,
+            "dealer": 644821,
+            "total": -3304676
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 31161296,
+          "trust": -44482809,
+          "dealer": 1884424,
+          "total": -11437089
+        },
+        "core_net_5d": -13321513,
+        "buy_days": 0,
+        "sell_days": 5,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 6,
@@ -18416,9 +19003,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -18450,9 +19037,27 @@
             "trust": 9003754,
             "dealer": 55290,
             "total": -1494428
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -6710275,
+            "trust": 8024791,
+            "dealer": 32391,
+            "total": 1346907
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -36192654,
+          "trust": 44193467,
+          "dealer": 1122463,
+          "total": 9123276
+        },
+        "core_net_5d": 8000813,
+        "buy_days": 4,
+        "sell_days": 1,
+        "buy_streak": 1,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 8,
@@ -18752,9 +19357,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -18786,9 +19391,27 @@
             "trust": -133073457,
             "dealer": 1397525,
             "total": -21578446
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 120088867,
+            "trust": -138132997,
+            "dealer": 789860,
+            "total": -17254270
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 574411135,
+          "trust": -754871655,
+          "dealer": 8162866,
+          "total": -172297654
+        },
+        "core_net_5d": -180460520,
+        "buy_days": 0,
+        "sell_days": 5,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 12,
@@ -19088,9 +19711,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "mixed",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -19122,9 +19745,27 @@
             "trust": 1148043,
             "dealer": 934873,
             "total": -606475
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -534693,
+            "trust": 179392,
+            "dealer": 234486,
+            "total": -120815
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 3387745,
+          "trust": 1615216,
+          "dealer": 2809179,
+          "total": 7812140
+        },
+        "core_net_5d": 5002961,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 0,
+        "joint_buying": true,
         "price_confirmed": false
       },
       "market_cap_rank": 19,
@@ -19423,9 +20064,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -19457,9 +20098,27 @@
             "trust": 3850129,
             "dealer": 946736,
             "total": 2783600
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -6858846,
+            "trust": 11878717,
+            "dealer": -987882,
+            "total": 4031989
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 48010379,
+          "trust": -35861853,
+          "dealer": -573188,
+          "total": 11575338
+        },
+        "core_net_5d": 12148526,
+        "buy_days": 4,
+        "sell_days": 1,
+        "buy_streak": 2,
+        "joint_buying": false,
         "price_confirmed": true
       },
       "market_cap_rank": 21,
@@ -19759,9 +20418,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -19793,9 +20452,27 @@
             "trust": -12901571,
             "dealer": 730799,
             "total": -7179875
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 2521328,
+            "trust": -11334185,
+            "dealer": 805060,
+            "total": -8007797
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 45731268,
+          "trust": -67654026,
+          "dealer": 4888711,
+          "total": -17034047
+        },
+        "core_net_5d": -21922758,
+        "buy_days": 1,
+        "sell_days": 4,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 26,
@@ -20095,9 +20772,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -20129,9 +20806,27 @@
             "trust": -104637788,
             "dealer": 593918,
             "total": -8998029
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 89043600,
+            "trust": -92016951,
+            "dealer": -354280,
+            "total": -3327631
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 466654983,
+          "trust": -528773402,
+          "dealer": 7078028,
+          "total": -55040391
+        },
+        "core_net_5d": -62118419,
+        "buy_days": 0,
+        "sell_days": 5,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 27,
@@ -20431,9 +21126,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -20465,9 +21160,27 @@
             "trust": -139943913,
             "dealer": 415314,
             "total": 273270
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 127255705,
+            "trust": -121671679,
+            "dealer": -2414299,
+            "total": 3169727
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 643912122,
+          "trust": -701921178,
+          "dealer": 5693329,
+          "total": -52315727
+        },
+        "core_net_5d": -58009056,
+        "buy_days": 1,
+        "sell_days": 4,
+        "buy_streak": 1,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 32,
@@ -20767,9 +21480,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -20801,9 +21514,27 @@
             "trust": -38012613,
             "dealer": 1198093,
             "total": -8659946
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 14352065,
+            "trust": -19019719,
+            "dealer": 122443,
+            "total": -4545211
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 100662729,
+          "trust": -185136944,
+          "dealer": 4216912,
+          "total": -80257303
+        },
+        "core_net_5d": -84474215,
+        "buy_days": 0,
+        "sell_days": 5,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 34,
@@ -21103,9 +21834,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -21137,9 +21868,27 @@
             "trust": -7198098,
             "dealer": 796364,
             "total": 1361967
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 12691919,
+            "trust": -11746622,
+            "dealer": 317633,
+            "total": 1262930
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 55703502,
+          "trust": -49276581,
+          "dealer": 4816332,
+          "total": 11243253
+        },
+        "core_net_5d": 6426921,
+        "buy_days": 3,
+        "sell_days": 2,
+        "buy_streak": 2,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 36,
@@ -21439,9 +22188,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -21473,9 +22222,27 @@
             "trust": -84059,
             "dealer": -6250,
             "total": -1812156
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -3944371,
+            "trust": -2075107,
+            "dealer": 160503,
+            "total": -5858975
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 11061710,
+          "trust": -33599017,
+          "dealer": 1967388,
+          "total": -20569919
+        },
+        "core_net_5d": -22537307,
+        "buy_days": 0,
+        "sell_days": 5,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 38,
@@ -21775,9 +22542,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -21809,9 +22576,27 @@
             "trust": 67371,
             "dealer": 219362,
             "total": -3721042
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -1915105,
+            "trust": 20017,
+            "dealer": 39705,
+            "total": -1855383
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -3141052,
+          "trust": -1669076,
+          "dealer": 1859522,
+          "total": -2950606
+        },
+        "core_net_5d": -4810128,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 45,
@@ -22111,9 +22896,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -22145,9 +22930,27 @@
             "trust": -26500,
             "dealer": -285443,
             "total": -5894863
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -6313067,
+            "trust": 0,
+            "dealer": 86629,
+            "total": -6226438
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -5620081,
+          "trust": -30311767,
+          "dealer": 1272499,
+          "total": -34659349
+        },
+        "core_net_5d": -35931848,
+        "buy_days": 0,
+        "sell_days": 5,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 59,
@@ -22447,9 +23250,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "mixed",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -22481,9 +23284,27 @@
             "trust": -2689000,
             "dealer": 314951,
             "total": 215977
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 2290106,
+            "trust": -2902000,
+            "dealer": 123700,
+            "total": -488194
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 14786424,
+          "trust": -14416377,
+          "dealer": 1419726,
+          "total": 1789773
+        },
+        "core_net_5d": 370047,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 67,
@@ -22783,9 +23604,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -22817,9 +23638,27 @@
             "trust": -11200,
             "dealer": -86590,
             "total": -3879330
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -1511610,
+            "trust": 0,
+            "dealer": 49000,
+            "total": -1462610
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -10779069,
+          "trust": 213532,
+          "dealer": 1205769,
+          "total": -9359768
+        },
+        "core_net_5d": -10565537,
+        "buy_days": 1,
+        "sell_days": 4,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 88,
@@ -23119,9 +23958,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -23153,9 +23992,27 @@
             "trust": -24194794,
             "dealer": 815277,
             "total": 3843521
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 20219309,
+            "trust": -23699000,
+            "dealer": 1765354,
+            "total": -1714337
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 117510355,
+          "trust": -129497638,
+          "dealer": 4659486,
+          "total": -7327797
+        },
+        "core_net_5d": -11987283,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 7,
@@ -23455,9 +24312,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "mixed",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -23489,9 +24346,27 @@
             "trust": 63941,
             "dealer": 7675,
             "total": 285315
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 934037,
+            "trust": 13704,
+            "dealer": 134034,
+            "total": 1081775
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -146533683,
+          "trust": 136244423,
+          "dealer": 291827,
+          "total": -9997433
+        },
+        "core_net_5d": -10289260,
+        "buy_days": 3,
+        "sell_days": 2,
+        "buy_streak": 2,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 46,
@@ -23791,9 +24666,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "mixed",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -23825,9 +24700,27 @@
             "trust": 1036000,
             "dealer": 101013,
             "total": -219149
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -1132107,
+            "trust": 0,
+            "dealer": 68954,
+            "total": -1063153
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 100261,
+          "trust": 1055370,
+          "dealer": 767143,
+          "total": 1922774
+        },
+        "core_net_5d": 1155631,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 0,
+        "joint_buying": true,
         "price_confirmed": false
       },
       "market_cap_rank": 50,
@@ -24126,9 +25019,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -24160,9 +25053,27 @@
             "trust": 954650,
             "dealer": 137254,
             "total": 3581395
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -21201,
+            "trust": -763883,
+            "dealer": 241768,
+            "total": -543316
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 12350104,
+          "trust": 672752,
+          "dealer": 1385353,
+          "total": 14408209
+        },
+        "core_net_5d": 13022856,
+        "buy_days": 4,
+        "sell_days": 1,
+        "buy_streak": 0,
+        "joint_buying": true,
         "price_confirmed": true
       },
       "market_cap_rank": 9,
@@ -24462,9 +25373,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -24496,9 +25407,27 @@
             "trust": -2612135,
             "dealer": 420640,
             "total": 2629858
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 5099763,
+            "trust": -2994333,
+            "dealer": 212010,
+            "total": 2317440
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 34711787,
+          "trust": -15883525,
+          "dealer": 1743549,
+          "total": 20571811
+        },
+        "core_net_5d": 18828262,
+        "buy_days": 5,
+        "sell_days": 0,
+        "buy_streak": 5,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 39,
@@ -24798,9 +25727,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -24832,9 +25761,27 @@
             "trust": -2373723,
             "dealer": 383601,
             "total": -1011808
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 374963,
+            "trust": -2473691,
+            "dealer": 127160,
+            "total": -1971568
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 8667189,
+          "trust": -13675420,
+          "dealer": 1095801,
+          "total": -3912430
+        },
+        "core_net_5d": -5008231,
+        "buy_days": 0,
+        "sell_days": 5,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 48,
@@ -25134,9 +26081,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -25168,9 +26115,27 @@
             "trust": 15449531,
             "dealer": -505680,
             "total": 7939839
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -5460021,
+            "trust": 13246244,
+            "dealer": -140444,
+            "total": 7645779
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -57751876,
+          "trust": 83326593,
+          "dealer": -2031260,
+          "total": 23543457
+        },
+        "core_net_5d": 25574717,
+        "buy_days": 5,
+        "sell_days": 0,
+        "buy_streak": 5,
+        "joint_buying": false,
         "price_confirmed": true
       },
       "market_cap_rank": 10,
@@ -25469,9 +26434,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -25503,9 +26468,27 @@
             "trust": 3435272,
             "dealer": -226117,
             "total": 736050
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -1573940,
+            "trust": 3922578,
+            "dealer": -238807,
+            "total": 2109831
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -16371068,
+          "trust": 22004014,
+          "dealer": -650149,
+          "total": 4982797
+        },
+        "core_net_5d": 5632946,
+        "buy_days": 5,
+        "sell_days": 0,
+        "buy_streak": 5,
+        "joint_buying": false,
         "price_confirmed": true
       },
       "market_cap_rank": 15,
@@ -25804,9 +26787,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -25838,9 +26821,27 @@
             "trust": 1037891,
             "dealer": -2155,
             "total": 509234
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 241258,
+            "trust": 121860,
+            "dealer": -115309,
+            "total": 247809
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -2033037,
+          "trust": 3191126,
+          "dealer": 202110,
+          "total": 1360199
+        },
+        "core_net_5d": 1158089,
+        "buy_days": 4,
+        "sell_days": 1,
+        "buy_streak": 3,
+        "joint_buying": false,
         "price_confirmed": true
       },
       "market_cap_rank": 23,
@@ -26139,9 +27140,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -26173,9 +27174,27 @@
             "trust": -7232,
             "dealer": 35226,
             "total": 255614
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -173278,
+            "trust": 375459,
+            "dealer": 35179,
+            "total": 237360
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 3458117,
+          "trust": -2738355,
+          "dealer": 324339,
+          "total": 1044101
+        },
+        "core_net_5d": 719762,
+        "buy_days": 4,
+        "sell_days": 1,
+        "buy_streak": 2,
+        "joint_buying": false,
         "price_confirmed": true
       },
       "market_cap_rank": 29,
@@ -26475,9 +27494,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -26509,9 +27528,27 @@
             "trust": -20642,
             "dealer": -2007893,
             "total": -2280652
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -1616689,
+            "trust": 3615075,
+            "dealer": -2095996,
+            "total": -97610
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -4442147,
+          "trust": 16895936,
+          "dealer": -5409491,
+          "total": 7044298
+        },
+        "core_net_5d": 12453789,
+        "buy_days": 3,
+        "sell_days": 2,
+        "buy_streak": 1,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 35,
@@ -26810,9 +27847,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -26844,9 +27881,27 @@
             "trust": -384000,
             "dealer": 186554,
             "total": 364392
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 1433061,
+            "trust": -841000,
+            "dealer": 59192,
+            "total": 651253
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 7154967,
+          "trust": -2896146,
+          "dealer": 789031,
+          "total": 5047852
+        },
+        "core_net_5d": 4258821,
+        "buy_days": 5,
+        "sell_days": 0,
+        "buy_streak": 5,
+        "joint_buying": false,
         "price_confirmed": true
       },
       "market_cap_rank": 71,
@@ -27146,9 +28201,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -27180,9 +28235,27 @@
             "trust": 2825000,
             "dealer": -368264,
             "total": -87790
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -811024,
+            "trust": 2011000,
+            "dealer": 73128,
+            "total": 1273104
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -10686654,
+          "trust": 16160032,
+          "dealer": -176576,
+          "total": 5296802
+        },
+        "core_net_5d": 5473378,
+        "buy_days": 5,
+        "sell_days": 0,
+        "buy_streak": 5,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 84,
@@ -27482,9 +28555,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -27516,9 +28589,27 @@
             "trust": -1441000,
             "dealer": 440491,
             "total": 219177
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 2010340,
+            "trust": -1755000,
+            "dealer": 100700,
+            "total": 356040
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 8726025,
+          "trust": -6828924,
+          "dealer": 1303659,
+          "total": 3200760
+        },
+        "core_net_5d": 1897101,
+        "buy_days": 3,
+        "sell_days": 2,
+        "buy_streak": 1,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 93,
@@ -27818,9 +28909,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -27852,9 +28943,27 @@
             "trust": -623308,
             "dealer": -37343,
             "total": 275727
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 108482,
+            "trust": -120458,
+            "dealer": 44631,
+            "total": 32655
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 1375483,
+          "trust": -1457237,
+          "dealer": -65500,
+          "total": -147254
+        },
+        "core_net_5d": -81754,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 11,
@@ -28154,9 +29263,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "mixed",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -28188,9 +29297,27 @@
             "trust": -1534540,
             "dealer": -114062,
             "total": -1412177
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 1332424,
+            "trust": -1488062,
+            "dealer": 333724,
+            "total": 178086
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 6064218,
+          "trust": -4382619,
+          "dealer": 254629,
+          "total": 1936228
+        },
+        "core_net_5d": 1681599,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 25,
@@ -28490,9 +29617,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "mixed",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -28524,9 +29651,27 @@
             "trust": -1095688,
             "dealer": -88100,
             "total": 2402327
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 4792170,
+            "trust": -5588140,
+            "dealer": 487139,
+            "total": -308831
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 15569871,
+          "trust": -15730677,
+          "dealer": 1036879,
+          "total": 876073
+        },
+        "core_net_5d": -160806,
+        "buy_days": 3,
+        "sell_days": 2,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 54,
@@ -28826,9 +29971,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -28860,9 +30005,27 @@
             "trust": -227000,
             "dealer": -28736,
             "total": -284521
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 202006,
+            "trust": -221000,
+            "dealer": 41895,
+            "total": 22901
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 601092,
+          "trust": -751835,
+          "dealer": 49991,
+          "total": -100752
+        },
+        "core_net_5d": -150743,
+        "buy_days": 1,
+        "sell_days": 4,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 64,
@@ -29162,9 +30325,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -29196,9 +30359,27 @@
             "trust": 372000,
             "dealer": -1241989,
             "total": -5150327
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -3334572,
+            "trust": 5042000,
+            "dealer": -687202,
+            "total": 1020226
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -18755333,
+          "trust": 5012977,
+          "dealer": -4003647,
+          "total": -17746003
+        },
+        "core_net_5d": -13742356,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 1,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 74,
@@ -29497,9 +30678,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -29531,9 +30712,27 @@
             "trust": 45000,
             "dealer": -12710,
             "total": 208407
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 245287,
+            "trust": 0,
+            "dealer": 5267,
+            "total": 250554
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 91285,
+          "trust": 1216491,
+          "dealer": -97580,
+          "total": 1210196
+        },
+        "core_net_5d": 1307776,
+        "buy_days": 5,
+        "sell_days": 0,
+        "buy_streak": 5,
+        "joint_buying": true,
         "price_confirmed": true
       },
       "market_cap_rank": 80,
@@ -30169,9 +31368,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -30203,9 +31402,27 @@
             "trust": 630000,
             "dealer": -25433,
             "total": 2606793
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -2145599,
+            "trust": 147000,
+            "dealer": 45868,
+            "total": -1952731
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -16879475,
+          "trust": 11071994,
+          "dealer": -578739,
+          "total": -6386220
+        },
+        "core_net_5d": -5807481,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 94,
@@ -30505,9 +31722,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -30539,9 +31756,27 @@
             "trust": 20447847,
             "dealer": 417582,
             "total": -3517803
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -13936472,
+            "trust": 10619760,
+            "dealer": 950490,
+            "total": -2366222
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -111254839,
+          "trust": 98805002,
+          "dealer": 2810989,
+          "total": -9638848
+        },
+        "core_net_5d": -12449837,
+        "buy_days": 1,
+        "sell_days": 4,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 13,
@@ -30840,9 +32075,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -30874,9 +32109,27 @@
             "trust": -112651,
             "dealer": 51593,
             "total": 350137
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 38573,
+            "trust": 43159,
+            "dealer": -11902,
+            "total": 69830
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 706651,
+          "trust": -83460,
+          "dealer": 35606,
+          "total": 658797
+        },
+        "core_net_5d": 623191,
+        "buy_days": 5,
+        "sell_days": 0,
+        "buy_streak": 5,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 20,
@@ -31511,9 +32764,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -31545,9 +32798,27 @@
             "trust": -810000,
             "dealer": -26710,
             "total": 2253731
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 2058851,
+            "trust": -1655000,
+            "dealer": 170728,
+            "total": 574579
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 14852247,
+          "trust": -9352050,
+          "dealer": 444632,
+          "total": 5944829
+        },
+        "core_net_5d": 5500197,
+        "buy_days": 4,
+        "sell_days": 1,
+        "buy_streak": 3,
+        "joint_buying": false,
         "price_confirmed": true
       },
       "market_cap_rank": 42,
@@ -31847,9 +33118,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -31881,9 +33152,27 @@
             "trust": 8234,
             "dealer": 6738,
             "total": -104776
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 18628,
+            "trust": -65894,
+            "dealer": 2011,
+            "total": -45255
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 135128,
+          "trust": -392848,
+          "dealer": -7944,
+          "total": -265664
+        },
+        "core_net_5d": -257720,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 43,
@@ -32183,9 +33472,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -32217,9 +33506,27 @@
             "trust": -108000,
             "dealer": -64733,
             "total": -33155
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 219719,
+            "trust": -263000,
+            "dealer": -14808,
+            "total": -58089
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 436085,
+          "trust": 102448,
+          "dealer": -32070,
+          "total": 506463
+        },
+        "core_net_5d": 538533,
+        "buy_days": 4,
+        "sell_days": 1,
+        "buy_streak": 0,
+        "joint_buying": true,
         "price_confirmed": false
       },
       "market_cap_rank": 49,
@@ -33526,9 +34833,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "mixed",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -33560,9 +34867,27 @@
             "trust": 88000,
             "dealer": 28976,
             "total": -13725
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -529600,
+            "trust": 415000,
+            "dealer": 22055,
+            "total": -92545
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 437816,
+          "trust": -241542,
+          "dealer": 269060,
+          "total": 465334
+        },
+        "core_net_5d": 196274,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 62,
@@ -33862,9 +35187,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "mixed",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -33896,9 +35221,27 @@
             "trust": 93000,
             "dealer": -1976271,
             "total": 1935436
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -8632610,
+            "trust": -165000,
+            "dealer": -407732,
+            "total": -9205342
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 2336768,
+          "trust": -21450,
+          "dealer": -1955849,
+          "total": 359469
+        },
+        "core_net_5d": 2315318,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 70,
@@ -34739,9 +36082,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -34773,9 +36116,27 @@
             "trust": 346000,
             "dealer": -14245,
             "total": 321386
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -510124,
+            "trust": 170000,
+            "dealer": 31488,
+            "total": -308636
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 1610641,
+          "trust": 690325,
+          "dealer": 138484,
+          "total": 2439450
+        },
+        "core_net_5d": 2300966,
+        "buy_days": 4,
+        "sell_days": 1,
+        "buy_streak": 0,
+        "joint_buying": true,
         "price_confirmed": true
       },
       "market_cap_rank": 91,
@@ -35075,9 +36436,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -35109,9 +36470,27 @@
             "trust": -331000,
             "dealer": 23398,
             "total": 258392
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 597132,
+            "trust": -326000,
+            "dealer": 18811,
+            "total": 289943
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 3814150,
+          "trust": -2576517,
+          "dealer": 149873,
+          "total": 1387506
+        },
+        "core_net_5d": 1237633,
+        "buy_days": 4,
+        "sell_days": 1,
+        "buy_streak": 2,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 96,
@@ -35411,9 +36790,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "mixed",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -35445,9 +36824,27 @@
             "trust": 1000,
             "dealer": -24936,
             "total": -136680
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -75477,
+            "trust": 0,
+            "dealer": 7133,
+            "total": -68344
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -1147188,
+          "trust": 1205428,
+          "dealer": -24677,
+          "total": 33563
+        },
+        "core_net_5d": 58240,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": null,
@@ -35747,9 +37144,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -35781,9 +37178,27 @@
             "trust": 28484706,
             "dealer": 354377,
             "total": 1818573
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -24194362,
+            "trust": 24447140,
+            "dealer": 595079,
+            "total": 847857
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -123122131,
+          "trust": 132035479,
+          "dealer": 2009768,
+          "total": 10923116
+        },
+        "core_net_5d": 8913348,
+        "buy_days": 4,
+        "sell_days": 1,
+        "buy_streak": 4,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 22,
@@ -36082,9 +37497,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -36116,9 +37531,27 @@
             "trust": 771296,
             "dealer": 33267,
             "total": 1802941
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 183775,
+            "trust": 268589,
+            "dealer": 8442,
+            "total": 460806
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 2279680,
+          "trust": 1570048,
+          "dealer": 109113,
+          "total": 3958841
+        },
+        "core_net_5d": 3849728,
+        "buy_days": 4,
+        "sell_days": 1,
+        "buy_streak": 4,
+        "joint_buying": true,
         "price_confirmed": true
       },
       "market_cap_rank": 28,
@@ -36418,9 +37851,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "mixed",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -36452,9 +37885,27 @@
             "trust": 1463084,
             "dealer": 126478,
             "total": 51684
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -1362671,
+            "trust": 926227,
+            "dealer": 133469,
+            "total": -302975
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 2319465,
+          "trust": 225716,
+          "dealer": 826549,
+          "total": 3371730
+        },
+        "core_net_5d": 2545181,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 0,
+        "joint_buying": true,
         "price_confirmed": false
       },
       "market_cap_rank": 30,
@@ -36753,9 +38204,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -36787,9 +38238,27 @@
             "trust": 91613,
             "dealer": -189035,
             "total": 321648
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 819958,
+            "trust": 0,
+            "dealer": 24633,
+            "total": 844591
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 5850036,
+          "trust": -144263,
+          "dealer": 744179,
+          "total": 6449952
+        },
+        "core_net_5d": 5705773,
+        "buy_days": 4,
+        "sell_days": 1,
+        "buy_streak": 4,
+        "joint_buying": false,
         "price_confirmed": true
       },
       "market_cap_rank": 56,
@@ -37088,9 +38557,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -37122,9 +38591,27 @@
             "trust": -27075626,
             "dealer": 290343,
             "total": -2304924
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 20475259,
+            "trust": -28716000,
+            "dealer": 683558,
+            "total": -7557183
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 124423227,
+          "trust": -141859848,
+          "dealer": 5119759,
+          "total": -12316862
+        },
+        "core_net_5d": -17436621,
+        "buy_days": 1,
+        "sell_days": 4,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": true
       },
       "market_cap_rank": 65,
@@ -37423,9 +38910,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -37457,9 +38944,27 @@
             "trust": 2451779,
             "dealer": -114901,
             "total": 3066195
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -704695,
+            "trust": 2718000,
+            "dealer": 155880,
+            "total": 2169185
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 4500860,
+          "trust": 11911973,
+          "dealer": 965624,
+          "total": 17378457
+        },
+        "core_net_5d": 16412833,
+        "buy_days": 5,
+        "sell_days": 0,
+        "buy_streak": 5,
+        "joint_buying": true,
         "price_confirmed": true
       },
       "market_cap_rank": 75,
@@ -37754,9 +39259,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -37788,9 +39293,27 @@
             "trust": -1817000,
             "dealer": 3000,
             "total": 100650
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 850419,
+            "trust": -1846000,
+            "dealer": 0,
+            "total": -995581
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 9887228,
+          "trust": -12115406,
+          "dealer": 384000,
+          "total": -1844178
+        },
+        "core_net_5d": -2228178,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 98,
@@ -38090,9 +39613,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -38124,9 +39647,27 @@
             "trust": -15615,
             "dealer": -25128,
             "total": -59870
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 285626,
+            "trust": -240825,
+            "dealer": 16478,
+            "total": 61279
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 222377,
+          "trust": -290429,
+          "dealer": -43311,
+          "total": -111363
+        },
+        "core_net_5d": -68052,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 1,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 31,
@@ -38426,9 +39967,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -38460,9 +40001,27 @@
             "trust": -5000,
             "dealer": -2415547,
             "total": -6147901
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 2266242,
+            "trust": 0,
+            "dealer": 679592,
+            "total": 2945834
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 21581436,
+          "trust": -31081,
+          "dealer": 2291823,
+          "total": 23842178
+        },
+        "core_net_5d": 21550355,
+        "buy_days": 4,
+        "sell_days": 1,
+        "buy_streak": 1,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 66,
@@ -39097,9 +40656,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -39131,9 +40690,27 @@
             "trust": 0,
             "dealer": -1825683,
             "total": -5079429
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 919909,
+            "trust": 0,
+            "dealer": -146261,
+            "total": 773648
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -17891444,
+          "trust": -20430,
+          "dealer": -205521,
+          "total": -18117395
+        },
+        "core_net_5d": -17911874,
+        "buy_days": 1,
+        "sell_days": 4,
+        "buy_streak": 1,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 87,
@@ -39433,9 +41010,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -39467,9 +41044,27 @@
             "trust": -2577731,
             "dealer": 752351,
             "total": 2268087
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 3157810,
+            "trust": -2269782,
+            "dealer": 161437,
+            "total": 1049465
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 25085315,
+          "trust": -20488255,
+          "dealer": 2006006,
+          "total": 6603066
+        },
+        "core_net_5d": 4597060,
+        "buy_days": 4,
+        "sell_days": 1,
+        "buy_streak": 4,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 44,
@@ -39768,9 +41363,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -39802,9 +41397,27 @@
             "trust": 76235,
             "dealer": -2898,
             "total": 49490
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -19220,
+            "trust": 61000,
+            "dealer": -2998,
+            "total": 38782
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 77617,
+          "trust": 425693,
+          "dealer": 65618,
+          "total": 568928
+        },
+        "core_net_5d": 503310,
+        "buy_days": 5,
+        "sell_days": 0,
+        "buy_streak": 5,
+        "joint_buying": true,
         "price_confirmed": true
       },
       "market_cap_rank": 52,
@@ -40104,9 +41717,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "mixed",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -40138,9 +41751,27 @@
             "trust": 40123,
             "dealer": -416417,
             "total": -1409520
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -222482,
+            "trust": 0,
+            "dealer": 46310,
+            "total": -176172
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 3795894,
+          "trust": 5558175,
+          "dealer": 1681669,
+          "total": 11035738
+        },
+        "core_net_5d": 9354069,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 0,
+        "joint_buying": true,
         "price_confirmed": false
       },
       "market_cap_rank": 60,
@@ -40440,9 +42071,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -40474,9 +42105,27 @@
             "trust": 10864000,
             "dealer": -424653,
             "total": 4057685
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -5565643,
+            "trust": 11784000,
+            "dealer": -569025,
+            "total": 5649332
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -38909508,
+          "trust": 57636064,
+          "dealer": -1597830,
+          "total": 17128726
+        },
+        "core_net_5d": 18726556,
+        "buy_days": 4,
+        "sell_days": 1,
+        "buy_streak": 3,
+        "joint_buying": false,
         "price_confirmed": true
       },
       "market_cap_rank": 63,
@@ -40736,9 +42385,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -40770,9 +42419,27 @@
             "trust": 20624000,
             "dealer": -362516,
             "total": 5861390
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -12347301,
+            "trust": 20662600,
+            "dealer": -679400,
+            "total": 7635899
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -76888649,
+          "trust": 91862211,
+          "dealer": -664598,
+          "total": 14308964
+        },
+        "core_net_5d": 14973562,
+        "buy_days": 3,
+        "sell_days": 2,
+        "buy_streak": 2,
+        "joint_buying": false,
         "price_confirmed": true
       },
       "market_cap_rank": 89,
@@ -41408,9 +43075,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -41442,9 +43109,27 @@
             "trust": -661337,
             "dealer": 10995,
             "total": -204373
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 660237,
+            "trust": -694000,
+            "dealer": 0,
+            "total": -33763
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 2718431,
+          "trust": -4109886,
+          "dealer": 124945,
+          "total": -1266510
+        },
+        "core_net_5d": -1391455,
+        "buy_days": 0,
+        "sell_days": 5,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 77,
@@ -41743,9 +43428,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -41777,9 +43462,27 @@
             "trust": -1000,
             "dealer": -17555,
             "total": 139011
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -108164,
+            "trust": 303000,
+            "dealer": 17470,
+            "total": 212306
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -358361,
+          "trust": 1391141,
+          "dealer": -8126,
+          "total": 1024654
+        },
+        "core_net_5d": 1032780,
+        "buy_days": 5,
+        "sell_days": 0,
+        "buy_streak": 5,
+        "joint_buying": false,
         "price_confirmed": true
       },
       "market_cap_rank": 78,
@@ -42078,9 +43781,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -42112,9 +43815,27 @@
             "trust": 0,
             "dealer": -1739,
             "total": -58383
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -149172,
+            "trust": 0,
+            "dealer": -3781,
+            "total": -152953
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -493752,
+          "trust": -85078,
+          "dealer": 33520,
+          "total": -545310
+        },
+        "core_net_5d": -578830,
+        "buy_days": 1,
+        "sell_days": 4,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": true
       },
       "market_cap_rank": 79,
@@ -42413,9 +44134,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "mixed",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -42447,9 +44168,27 @@
             "trust": 24000,
             "dealer": 314278,
             "total": -952129
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 4653119,
+            "trust": 0,
+            "dealer": -591899,
+            "total": 4061220
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 2797187,
+          "trust": 3314038,
+          "dealer": -1412791,
+          "total": 4698434
+        },
+        "core_net_5d": 6111225,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 1,
+        "joint_buying": true,
         "price_confirmed": true
       },
       "market_cap_rank": 82,
@@ -42749,9 +44488,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -42783,9 +44522,27 @@
             "trust": 184000,
             "dealer": 3234,
             "total": -1518232
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -1280421,
+            "trust": 180000,
+            "dealer": 8044,
+            "total": -1092377
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -6751838,
+          "trust": 4119217,
+          "dealer": 115204,
+          "total": -2517417
+        },
+        "core_net_5d": -2632621,
+        "buy_days": 1,
+        "sell_days": 4,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 86,
@@ -43085,9 +44842,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -43119,9 +44876,27 @@
             "trust": -211000,
             "dealer": -3253839,
             "total": -6473460
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -553089,
+            "trust": 0,
+            "dealer": -1053162,
+            "total": -1606251
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -38294251,
+          "trust": 1894952,
+          "dealer": -9324651,
+          "total": -45723950
+        },
+        "core_net_5d": -36399299,
+        "buy_days": 0,
+        "sell_days": 5,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 92,
@@ -43340,9 +45115,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
         "source_name": "臺灣證券交易所",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -43374,9 +45149,27 @@
             "trust": -2227000,
             "dealer": -177652,
             "total": 1668482
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 136394,
+            "trust": -139000,
+            "dealer": 217099,
+            "total": 214493
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 34809804,
+          "trust": -25426556,
+          "dealer": 629081,
+          "total": 10012329
+        },
+        "core_net_5d": 9383248,
+        "buy_days": 4,
+        "sell_days": 1,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": true
       },
       "market_cap_rank": 95,
@@ -43443,13 +45236,13 @@
       "name": "光通訊／CPO",
       "market": "US",
       "count": 2,
-      "usable": 1,
-      "coverage": 50,
-      "status": "insufficient",
-      "score": null,
-      "breadth": null,
-      "rs_5d": null,
-      "return_20d": null
+      "usable": 2,
+      "coverage": 100,
+      "status": "ok",
+      "score": 41.7,
+      "breadth": 100,
+      "rs_5d": -3.16,
+      "return_20d": 14.93
     },
     {
       "id": "memory",
@@ -43495,13 +45288,13 @@
       "name": "散熱",
       "market": "US",
       "count": 1,
-      "usable": 0,
-      "coverage": 0,
-      "status": "insufficient",
-      "score": null,
-      "breadth": null,
-      "rs_5d": null,
-      "return_20d": null
+      "usable": 1,
+      "coverage": 100,
+      "status": "ok",
+      "score": 39.0,
+      "breadth": 100,
+      "rs_5d": -2.43,
+      "return_20d": 7.57
     },
     {
       "id": "power",
@@ -43547,13 +45340,13 @@
       "name": "網通／交換器",
       "market": "US",
       "count": 2,
-      "usable": 1,
-      "coverage": 50,
-      "status": "insufficient",
-      "score": null,
-      "breadth": null,
-      "rs_5d": null,
-      "return_20d": null
+      "usable": 2,
+      "coverage": 100,
+      "status": "ok",
+      "score": 77.5,
+      "breadth": 100,
+      "rs_5d": 5.24,
+      "return_20d": 38.5
     },
     {
       "id": "pcb",
@@ -44238,7 +46031,7 @@
       "as_of": "2026-12-23",
       "status": "insufficient",
       "total": 2,
-      "available": 1,
+      "available": 2,
       "up_count": 0,
       "down_count": 0,
       "up_symbols": [],
@@ -44302,7 +46095,7 @@
       "as_of": "2026-12-23",
       "status": "insufficient",
       "total": 1,
-      "available": 0,
+      "available": 1,
       "up_count": 0,
       "down_count": 0,
       "up_symbols": [],
@@ -44357,7 +46150,9 @@
         "5388.TW"
       ],
       "down_symbols": [],
-      "money_confirmed": [],
+      "money_confirmed": [
+        "5388.TW"
+      ],
       "money_divergence": [],
       "baseline_pct": 23.3
     },
@@ -44368,7 +46163,7 @@
       "as_of": "2026-12-23",
       "status": "insufficient",
       "total": 2,
-      "available": 1,
+      "available": 2,
       "up_count": 0,
       "down_count": 0,
       "up_symbols": [],
@@ -44456,7 +46251,9 @@
         "2049.TW"
       ],
       "down_symbols": [],
-      "money_confirmed": [],
+      "money_confirmed": [
+        "2049.TW"
+      ],
       "money_divergence": [],
       "baseline_pct": 17.0
     },
@@ -44717,7 +46514,10 @@
         "3702.TW"
       ],
       "down_symbols": [],
-      "money_confirmed": [],
+      "money_confirmed": [
+        "3036.TW",
+        "3702.TW"
+      ],
       "money_divergence": [],
       "baseline_pct": null
     },
@@ -44835,7 +46635,6 @@
     }
   ],
   "institutional_refresh_errors": [
-    "TWSE 2026-12-24 法人資料未更新",
     "TPEX 2026-12-24 法人資料未更新"
   ],
   "top100": {
@@ -44850,7 +46649,7 @@
       "https://www.tpex.org.tw/openapi/v1/tpex_daily_market_value",
       "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html"
     ],
-    "last_attempt_at": "2026-12-24T06:26:48.163560+00:00",
+    "last_attempt_at": "2026-12-24T13:44:00.289307+00:00",
     "error": "The read operation timed out"
   }
 }
