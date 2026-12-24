@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T13:45:54.744922+00:00",
-  "last_success_at": "2026-12-24T13:45:54.744922+00:00",
+  "generated_at": "2026-12-24T15:08:59.872593+00:00",
+  "last_success_at": "2026-12-24T15:08:59.872593+00:00",
   "status": "ok",
   "source": "Yahoo Finance 還原日線；台股最新缺失收盤價以官方同日資料核對補齊，成交量沿用 Yahoo",
   "methodology_version": "event-rotation-v7-identity",
@@ -21,18 +21,14 @@
     }
   },
   "price_check": {
-    "checked_at": "2026-12-24T13:45:54.744922+00:00",
+    "checked_at": "2026-12-24T15:08:59.872593+00:00",
     "expected_tw_date": "2026-12-24",
     "errors": [],
     "cached_symbols": [],
     "repairs": {},
     "single_symbol_retry": {
-      "attempted": [
-        "1301.TW"
-      ],
-      "recovered": [
-        "1301.TW"
-      ],
+      "attempted": [],
+      "recovered": [],
       "unresolved": [],
       "skipped": []
     }
@@ -48,8 +44,8 @@
     }
   ],
   "coverage": {
-    "available": 131,
-    "total": 131
+    "available": 132,
+    "total": 132
   },
   "stocks": [
     {
@@ -402,8 +398,8 @@
         "price_confirmed": false
       },
       "market_cap_rank": 1,
-      "market_cap": 53550333663050,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 54976613736400,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -756,8 +752,8 @@
         "price_confirmed": false
       },
       "market_cap_rank": 2,
-      "market_cap": 5633282913570,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 5641307533105,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -1967,9 +1963,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/major-institutional/detail/day.html",
         "source_name": "櫃買中心",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -2001,9 +1997,27 @@
             "trust": -30000,
             "dealer": -131488,
             "total": -118729
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -465443,
+            "trust": 0,
+            "dealer": 962,
+            "total": -464481
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 1621395,
+          "trust": -2536000,
+          "dealer": 18563,
+          "total": -896042
+        },
+        "core_net_5d": -914605,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": null,
@@ -2714,9 +2728,9 @@
         "joint_buying": false,
         "price_confirmed": false
       },
-      "market_cap_rank": 76,
-      "market_cap": 208630876675,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 78,
+      "market_cap": 207988935516,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -3069,8 +3083,8 @@
         "price_confirmed": false
       },
       "market_cap_rank": 5,
-      "market_cap": 2228336309150,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 2279949335444,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -3365,9 +3379,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/major-institutional/detail/day.html",
         "source_name": "櫃買中心",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -3399,9 +3413,27 @@
             "trust": 0,
             "dealer": -5702,
             "total": -129702
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -8720,
+            "trust": 0,
+            "dealer": 1721,
+            "total": -6999
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -251039,
+          "trust": 0,
+          "dealer": -13570,
+          "total": -264609
+        },
+        "core_net_5d": -251039,
+        "buy_days": 1,
+        "sell_days": 4,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": null,
@@ -3701,9 +3733,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/major-institutional/detail/day.html",
         "source_name": "櫃買中心",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -3735,15 +3767,33 @@
             "trust": -130000,
             "dealer": -5635,
             "total": -592404
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 292543,
+            "trust": -888338,
+            "dealer": -20162,
+            "total": -615957
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -1406271,
+          "trust": -1094338,
+          "dealer": -12207,
+          "total": -2512816
+        },
+        "core_net_5d": -2500609,
+        "buy_days": 1,
+        "sell_days": 4,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
-      "market_cap_rank": 100,
-      "market_cap": 137013810380,
-      "market_cap_as_of": "2026-12-23",
-      "shares_as_of": "2026-12-23"
+      "market_cap_rank": null,
+      "market_cap": null,
+      "market_cap_as_of": null,
+      "shares_as_of": null
     },
     {
       "symbol": "3363.TWO",
@@ -4037,9 +4087,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/major-institutional/detail/day.html",
         "source_name": "櫃買中心",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -4071,9 +4121,27 @@
             "trust": 0,
             "dealer": -3461,
             "total": -372981
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -301454,
+            "trust": 0,
+            "dealer": 0,
+            "total": -301454
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -705339,
+          "trust": 0,
+          "dealer": -8743,
+          "total": -714082
+        },
+        "core_net_5d": -705339,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": null,
@@ -5040,9 +5108,9 @@
         "joint_buying": false,
         "price_confirmed": false
       },
-      "market_cap_rank": 14,
-      "market_cap": 953981929691,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 15,
+      "market_cap": 931555591380,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -5394,9 +5462,9 @@
         "joint_buying": false,
         "price_confirmed": false
       },
-      "market_cap_rank": 37,
-      "market_cap": 472049080200,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 40,
+      "market_cap": 463080147676,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -5690,9 +5758,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/major-institutional/detail/day.html",
         "source_name": "櫃買中心",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -5724,15 +5792,33 @@
             "trust": 7000,
             "dealer": -140402,
             "total": 115099
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 286839,
+            "trust": -2000,
+            "dealer": -63990,
+            "total": 220849
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 1161666,
+          "trust": 737064,
+          "dealer": -324878,
+          "total": 1573852
+        },
+        "core_net_5d": 1898730,
+        "buy_days": 5,
+        "sell_days": 0,
+        "buy_streak": 5,
+        "joint_buying": true,
         "price_confirmed": true
       },
-      "market_cap_rank": 51,
-      "market_cap": 345445225320,
-      "market_cap_as_of": "2026-12-23",
-      "shares_as_of": "2026-12-23"
+      "market_cap_rank": 49,
+      "market_cap": 356517187670,
+      "market_cap_as_of": "2026-12-24",
+      "shares_as_of": "2026-12-24"
     },
     {
       "symbol": "MU",
@@ -6388,9 +6474,9 @@
         "joint_buying": false,
         "price_confirmed": false
       },
-      "market_cap_rank": 18,
-      "market_cap": 834322253805,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 17,
+      "market_cap": 917162761275,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -6685,9 +6771,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/major-institutional/detail/day.html",
         "source_name": "櫃買中心",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -6719,9 +6805,27 @@
             "trust": 0,
             "dealer": -16500,
             "total": -13008
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 84116,
+            "trust": 0,
+            "dealer": 65161,
+            "total": 149277
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -876727,
+          "trust": 0,
+          "dealer": -37264,
+          "total": -913991
+        },
+        "core_net_5d": -876727,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 2,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": null,
@@ -7078,9 +7182,9 @@
         "joint_buying": true,
         "price_confirmed": false
       },
-      "market_cap_rank": 24,
-      "market_cap": 659471939840,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 23,
+      "market_cap": 724977523150,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -7738,8 +7842,8 @@
         "price_confirmed": false
       },
       "market_cap_rank": 4,
-      "market_cap": 2571567895710,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 2688457345515,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -8090,9 +8194,9 @@
         "joint_buying": false,
         "price_confirmed": true
       },
-      "market_cap_rank": 40,
-      "market_cap": 457497660363,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 36,
+      "market_cap": 489363169045,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -8741,9 +8845,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/major-institutional/detail/day.html",
         "source_name": "櫃買中心",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -8775,9 +8879,27 @@
             "trust": -1000000,
             "dealer": 410,
             "total": -425543
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 954142,
+            "trust": -1003000,
+            "dealer": 25140,
+            "total": -23718
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 3531640,
+          "trust": -5005000,
+          "dealer": 45099,
+          "total": -1428261
+        },
+        "core_net_5d": -1473360,
+        "buy_days": 0,
+        "sell_days": 5,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": null,
@@ -9077,9 +9199,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/major-institutional/detail/day.html",
         "source_name": "櫃買中心",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -9111,9 +9233,27 @@
             "trust": 0,
             "dealer": -24687,
             "total": 219
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -3876,
+            "trust": 0,
+            "dealer": -8695,
+            "total": -12571
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -34874,
+          "trust": -3000,
+          "dealer": -52174,
+          "total": -90048
+        },
+        "core_net_5d": -37874,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": null,
@@ -9775,9 +9915,9 @@
         "joint_buying": false,
         "price_confirmed": false
       },
-      "market_cap_rank": 17,
-      "market_cap": 838871256015,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 18,
+      "market_cap": 892177456230,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -10128,10 +10268,10 @@
         "joint_buying": true,
         "price_confirmed": true
       },
-      "market_cap_rank": 99,
-      "market_cap": 139113148998,
-      "market_cap_as_of": "2026-12-23",
-      "shares_as_of": "2026-12-23"
+      "market_cap_rank": null,
+      "market_cap": null,
+      "market_cap_as_of": null,
+      "shares_as_of": null
     },
     {
       "symbol": "5388.TW",
@@ -11447,8 +11587,8 @@
         "price_confirmed": false
       },
       "market_cap_rank": 16,
-      "market_cap": 874540550912,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 922212874176,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -11800,9 +11940,9 @@
         "joint_buying": false,
         "price_confirmed": false
       },
-      "market_cap_rank": 57,
-      "market_cap": 287543641715,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 55,
+      "market_cap": 296913041276,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -12155,8 +12295,8 @@
         "price_confirmed": false
       },
       "market_cap_rank": 81,
-      "market_cap": 186786106720,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 188366807200,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -12508,9 +12648,9 @@
         "joint_buying": false,
         "price_confirmed": false
       },
-      "market_cap_rank": 53,
-      "market_cap": 311459248564,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 52,
+      "market_cap": 324724122864,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -14227,9 +14367,9 @@
         "joint_buying": false,
         "price_confirmed": false
       },
-      "market_cap_rank": 33,
-      "market_cap": 497450715840,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 31,
+      "market_cap": 526516322800,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -14523,9 +14663,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
         "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/major-institutional/detail/day.html",
         "source_name": "櫃買中心",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -14557,9 +14697,27 @@
             "trust": 0,
             "dealer": 22574,
             "total": -60668
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 5272,
+            "trust": 0,
+            "dealer": 2619,
+            "total": 7891
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -40329,
+          "trust": 54000,
+          "dealer": 14831,
+          "total": 28502
+        },
+        "core_net_5d": 13671,
+        "buy_days": 3,
+        "sell_days": 2,
+        "buy_streak": 1,
+        "joint_buying": false,
         "price_confirmed": true
       },
       "market_cap_rank": null,
@@ -14916,9 +15074,9 @@
         "joint_buying": false,
         "price_confirmed": false
       },
-      "market_cap_rank": 69,
-      "market_cap": 228517273725,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 68,
+      "market_cap": 229515165750,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -15928,8 +16086,8 @@
         "price_confirmed": true
       },
       "market_cap_rank": 97,
-      "market_cap": 140922932561,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 142111152903,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -16986,10 +17144,10 @@
         "joint_buying": false,
         "price_confirmed": true
       },
-      "market_cap_rank": null,
-      "market_cap": null,
-      "market_cap_as_of": null,
-      "shares_as_of": null
+      "market_cap_rank": 99,
+      "market_cap": 139571038680,
+      "market_cap_as_of": "2026-12-24",
+      "shares_as_of": "2026-12-23"
     },
     {
       "symbol": "ROK",
@@ -17645,8 +17803,8 @@
         "price_confirmed": true
       },
       "market_cap_rank": 3,
-      "market_cap": 3089626356092,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 3167042961825,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -17998,9 +18156,9 @@
         "joint_buying": false,
         "price_confirmed": false
       },
-      "market_cap_rank": 47,
-      "market_cap": 369963795540,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 46,
+      "market_cap": 380169693348,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -18352,9 +18510,217 @@
         "joint_buying": true,
         "price_confirmed": false
       },
-      "market_cap_rank": 83,
-      "market_cap": 171337441502,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 84,
+      "market_cap": 172480961690,
+      "market_cap_as_of": "2026-12-24",
+      "shares_as_of": "2026-12-23"
+    },
+    {
+      "symbol": "6139.TW",
+      "name": "亞翔",
+      "market": "TW",
+      "group": "industry-其他電子業",
+      "group_name": "其他電子業",
+      "currency": "TWD",
+      "laggard": false,
+      "laggard_watch": false,
+      "as_of": "2026-12-24",
+      "close": 592.0,
+      "change_1d": 2.4221,
+      "return_5d": 3.6778,
+      "return_20d": -1.0033,
+      "rs_5d": 4.297,
+      "rs_20d": 1.89,
+      "rs_acceleration": 6.1337,
+      "volume_ratio": 0.718,
+      "ma20_distance": 2.0514,
+      "ma20": 580.1,
+      "ma60": 627.5667,
+      "ma200": 688.7129,
+      "ma60_slope20": -7.3002,
+      "above_ma20": true,
+      "breakout_20d": false,
+      "previous_high20": 643.0,
+      "volume_mean20": 1272793.0,
+      "volume": 913892.0,
+      "next_session_high20": 643.0,
+      "next_session_volume_mean20": 1233335.65,
+      "prior_session": {
+        "as_of": "2026-12-23",
+        "close": 578.0,
+        "ma20": 580.4,
+        "high20": 643.0,
+        "volume_mean20": 1272793.0
+      },
+      "score": 55.1,
+      "stage": "improving",
+      "reasons": [
+        "5 日相對大盤 +4.30%",
+        "成交量為前 20 日均量 0.72 倍"
+      ],
+      "components": {
+        "relative_strength": 20.81,
+        "acceleration": 20,
+        "trend": 10,
+        "volume": 2.18,
+        "breakout": 2.07
+      },
+      "series": [
+        {
+          "date": "2026-11-26",
+          "value": 0.0
+        },
+        {
+          "date": "2026-11-27",
+          "value": -0.564
+        },
+        {
+          "date": "2026-11-30",
+          "value": -0.486
+        },
+        {
+          "date": "2026-12-01",
+          "value": -1.651
+        },
+        {
+          "date": "2026-12-02",
+          "value": -4.139
+        },
+        {
+          "date": "2026-12-03",
+          "value": -2.828
+        },
+        {
+          "date": "2026-12-04",
+          "value": -2.824
+        },
+        {
+          "date": "2026-12-07",
+          "value": -6.052
+        },
+        {
+          "date": "2026-12-08",
+          "value": -2.743
+        },
+        {
+          "date": "2026-12-09",
+          "value": -2.725
+        },
+        {
+          "date": "2026-12-10",
+          "value": -0.48
+        },
+        {
+          "date": "2026-12-11",
+          "value": -4.855
+        },
+        {
+          "date": "2026-12-14",
+          "value": -8.056
+        },
+        {
+          "date": "2026-12-15",
+          "value": -7.33
+        },
+        {
+          "date": "2026-12-16",
+          "value": -3.746
+        },
+        {
+          "date": "2026-12-17",
+          "value": -2.308
+        },
+        {
+          "date": "2026-12-18",
+          "value": -2.059
+        },
+        {
+          "date": "2026-12-21",
+          "value": -1.265
+        },
+        {
+          "date": "2026-12-22",
+          "value": 1.253
+        },
+        {
+          "date": "2026-12-23",
+          "value": 1.533
+        },
+        {
+          "date": "2026-12-24",
+          "value": 1.89
+        }
+      ],
+      "status": "ok",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "score": 55.1,
+          "stage": "improving"
+        }
+      ],
+      "smart_money": {
+        "method": "institutional",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
+        "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
+        "source_name": "臺灣證券交易所",
+        "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
+        "history": [
+          {
+            "date": "2026-12-18",
+            "foreign": 54264,
+            "trust": 167303,
+            "dealer": 5841,
+            "total": 227408
+          },
+          {
+            "date": "2026-12-21",
+            "foreign": 3814,
+            "trust": 178400,
+            "dealer": 17526,
+            "total": 199740
+          },
+          {
+            "date": "2026-12-22",
+            "foreign": -44483,
+            "trust": 215000,
+            "dealer": -8563,
+            "total": 161954
+          },
+          {
+            "date": "2026-12-23",
+            "foreign": -206439,
+            "trust": 381000,
+            "dealer": -28605,
+            "total": 145956
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 314872,
+            "trust": 0,
+            "dealer": 22609,
+            "total": 337481
+          }
+        ],
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 122028,
+          "trust": 941703,
+          "dealer": 8808,
+          "total": 1072539
+        },
+        "core_net_5d": 1063731,
+        "buy_days": 5,
+        "sell_days": 0,
+        "buy_streak": 5,
+        "joint_buying": true,
+        "price_confirmed": true
+      },
+      "market_cap_rank": 100,
+      "market_cap": 139460828608,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -18707,8 +19073,8 @@
         "price_confirmed": false
       },
       "market_cap_rank": 6,
-      "market_cap": 1757924301476,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 1743916936524,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -19061,8 +19427,8 @@
         "price_confirmed": false
       },
       "market_cap_rank": 8,
-      "market_cap": 1381839594058,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 1400909567224,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -19415,8 +19781,8 @@
         "price_confirmed": false
       },
       "market_cap_rank": 12,
-      "market_cap": 1086111490891,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 1109722610258,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -19768,9 +20134,9 @@
         "joint_buying": true,
         "price_confirmed": false
       },
-      "market_cap_rank": 19,
-      "market_cap": 812783926253,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 20,
+      "market_cap": 819839342279,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -20122,8 +20488,8 @@
         "price_confirmed": true
       },
       "market_cap_rank": 21,
-      "market_cap": 789868699806,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 806193490104,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -20476,8 +20842,8 @@
         "price_confirmed": false
       },
       "market_cap_rank": 26,
-      "market_cap": 655769887427,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 650452834286,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -20831,7 +21197,7 @@
       },
       "market_cap_rank": 27,
       "market_cap": 633385252641,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -21184,8 +21550,8 @@
         "price_confirmed": false
       },
       "market_cap_rank": 32,
-      "market_cap": 498289976498,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 515157338184,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -21537,9 +21903,9 @@
         "joint_buying": false,
         "price_confirmed": false
       },
-      "market_cap_rank": 34,
-      "market_cap": 492738290636,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 35,
+      "market_cap": 503533808741,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -21891,9 +22257,9 @@
         "joint_buying": false,
         "price_confirmed": false
       },
-      "market_cap_rank": 36,
-      "market_cap": 476137879924,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 37,
+      "market_cap": 486322647409,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -22246,8 +22612,8 @@
         "price_confirmed": false
       },
       "market_cap_rank": 38,
-      "market_cap": 469489651422,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 468051704557,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -22601,7 +22967,7 @@
       },
       "market_cap_rank": 45,
       "market_cap": 393787528256,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -22954,8 +23320,8 @@
         "price_confirmed": false
       },
       "market_cap_rank": 59,
-      "market_cap": 277384540407,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 276781530537,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -23308,8 +23674,8 @@
         "price_confirmed": false
       },
       "market_cap_rank": 67,
-      "market_cap": 245265447591,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 243301359923,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -23662,8 +24028,8 @@
         "price_confirmed": false
       },
       "market_cap_rank": 88,
-      "market_cap": 161693972083,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 162213888392,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -24017,7 +24383,7 @@
       },
       "market_cap_rank": 7,
       "market_cap": 1455305761582,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -24369,9 +24735,9 @@
         "joint_buying": false,
         "price_confirmed": false
       },
-      "market_cap_rank": 46,
-      "market_cap": 370486113454,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 47,
+      "market_cap": 375578706079,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -24723,9 +25089,9 @@
         "joint_buying": true,
         "price_confirmed": false
       },
-      "market_cap_rank": 50,
-      "market_cap": 348154465685,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 51,
+      "market_cap": 352257296089,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -25077,8 +25443,8 @@
         "price_confirmed": true
       },
       "market_cap_rank": 9,
-      "market_cap": 1314887189378,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 1318765912650,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -25432,7 +25798,7 @@
       },
       "market_cap_rank": 39,
       "market_cap": 467456820019,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -25785,8 +26151,8 @@
         "price_confirmed": false
       },
       "market_cap_rank": 48,
-      "market_cap": 367985946414,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 364378241057,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -26139,8 +26505,8 @@
         "price_confirmed": true
       },
       "market_cap_rank": 10,
-      "market_cap": 1189158141564,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 1215857719872,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -26491,9 +26857,9 @@
         "joint_buying": false,
         "price_confirmed": true
       },
-      "market_cap_rank": 15,
-      "market_cap": 902319395955,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 14,
+      "market_cap": 978242710825,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -26844,9 +27210,9 @@
         "joint_buying": false,
         "price_confirmed": true
       },
-      "market_cap_rank": 23,
-      "market_cap": 709002678195,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 24,
+      "market_cap": 703770186105,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -27198,8 +27564,8 @@
         "price_confirmed": true
       },
       "market_cap_rank": 29,
-      "market_cap": 580095778680,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 583066819800,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -27551,9 +27917,9 @@
         "joint_buying": false,
         "price_confirmed": false
       },
-      "market_cap_rank": 35,
-      "market_cap": 492182362875,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 34,
+      "market_cap": 504186810750,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -27905,8 +28271,8 @@
         "price_confirmed": true
       },
       "market_cap_rank": 71,
-      "market_cap": 222329390334,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 224202201083,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -28258,9 +28624,9 @@
         "joint_buying": false,
         "price_confirmed": false
       },
-      "market_cap_rank": 84,
-      "market_cap": 170253721539,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 83,
+      "market_cap": 173493221526,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -28612,9 +28978,9 @@
         "joint_buying": false,
         "price_confirmed": false
       },
-      "market_cap_rank": 93,
-      "market_cap": 142781507627,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 94,
+      "market_cap": 143499002640,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -28967,8 +29333,8 @@
         "price_confirmed": false
       },
       "market_cap_rank": 11,
-      "market_cap": 1107212242260,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 1164543620500,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -29321,8 +29687,8 @@
         "price_confirmed": false
       },
       "market_cap_rank": 25,
-      "market_cap": 658137979378,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 666390493226,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -29675,8 +30041,8 @@
         "price_confirmed": false
       },
       "market_cap_rank": 54,
-      "market_cap": 295800372454,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 298071392588,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -30029,8 +30395,8 @@
         "price_confirmed": false
       },
       "market_cap_rank": 64,
-      "market_cap": 250451210397,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 253342042836,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -30382,9 +30748,9 @@
         "joint_buying": false,
         "price_confirmed": false
       },
-      "market_cap_rank": 74,
-      "market_cap": 210983320719,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 72,
+      "market_cap": 220236975136,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -30736,8 +31102,8 @@
         "price_confirmed": true
       },
       "market_cap_rank": 80,
-      "market_cap": 199749076525,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 199186403070,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -31032,9 +31398,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/major-institutional/detail/day.html",
         "source_name": "櫃買中心",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -31066,15 +31432,33 @@
             "trust": -63565,
             "dealer": -251813,
             "total": 113604
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -235202,
+            "trust": -592000,
+            "dealer": 487515,
+            "total": -339687
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -1041555,
+          "trust": -945565,
+          "dealer": 393328,
+          "total": -1593792
+        },
+        "core_net_5d": -1987120,
+        "buy_days": 1,
+        "sell_days": 4,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
       "market_cap_rank": 90,
-      "market_cap": 152450255587,
-      "market_cap_as_of": "2026-12-23",
-      "shares_as_of": "2026-12-23"
+      "market_cap": 155744858360,
+      "market_cap_as_of": "2026-12-24",
+      "shares_as_of": "2026-12-24"
     },
     {
       "symbol": "6213.TW",
@@ -31425,9 +31809,9 @@
         "joint_buying": false,
         "price_confirmed": false
       },
-      "market_cap_rank": 94,
-      "market_cap": 142537949456,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 91,
+      "market_cap": 148174016335,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -31780,8 +32164,8 @@
         "price_confirmed": false
       },
       "market_cap_rank": 13,
-      "market_cap": 1034181884608,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 1036701207104,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -32132,698 +32516,9 @@
         "joint_buying": false,
         "price_confirmed": false
       },
-      "market_cap_rank": 20,
-      "market_cap": 808091823330,
-      "market_cap_as_of": "2026-12-23",
-      "shares_as_of": "2026-12-23"
-    },
-    {
-      "symbol": "5274.TWO",
-      "name": "信驊",
-      "market": "TW",
-      "group": "industry-半導體業",
-      "group_name": "半導體業",
-      "currency": "TWD",
-      "laggard": false,
-      "laggard_watch": false,
-      "as_of": "2026-12-24",
-      "close": 9650.0,
-      "change_1d": -9.1337,
-      "return_5d": -24.7563,
-      "return_20d": 2.8785,
-      "rs_5d": -24.3069,
-      "rs_20d": 5.8853,
-      "rs_acceleration": -33.6683,
-      "volume_ratio": 1.9423,
-      "ma20_distance": -14.1936,
-      "ma20": 11246.25,
-      "ma60": 13357.6667,
-      "ma200": 14387.3414,
-      "ma60_slope20": -15.1153,
-      "above_ma20": false,
-      "breakout_20d": false,
-      "previous_high20": 13775.0,
-      "volume_mean20": 444625.85,
-      "volume": 863617.0,
-      "next_session_high20": 13775.0,
-      "next_session_volume_mean20": 463736.05,
-      "prior_session": {
-        "as_of": "2026-12-23",
-        "close": 10620.0,
-        "ma20": 11232.75,
-        "high20": 13775.0,
-        "volume_mean20": 444625.85
-      },
-      "score": 42.2,
-      "stage": "weakening",
-      "reasons": [
-        "5 日相對大盤 -24.31%",
-        "成交量為前 20 日均量 1.94 倍",
-        "收盤低於 20 日均線"
-      ],
-      "components": {
-        "relative_strength": 27.8,
-        "acceleration": 0,
-        "trend": 0,
-        "volume": 14.42,
-        "breakout": 0
-      },
-      "series": [
-        {
-          "date": "2026-11-26",
-          "value": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "value": 1.939
-        },
-        {
-          "date": "2026-11-30",
-          "value": 7.193
-        },
-        {
-          "date": "2026-12-01",
-          "value": 12.438
-        },
-        {
-          "date": "2026-12-02",
-          "value": 12.97
-        },
-        {
-          "date": "2026-12-03",
-          "value": 14.418
-        },
-        {
-          "date": "2026-12-04",
-          "value": 23.649
-        },
-        {
-          "date": "2026-12-07",
-          "value": 17.589
-        },
-        {
-          "date": "2026-12-08",
-          "value": 20.1
-        },
-        {
-          "date": "2026-12-09",
-          "value": 23.545
-        },
-        {
-          "date": "2026-12-10",
-          "value": 27.913
-        },
-        {
-          "date": "2026-12-11",
-          "value": 21.599
-        },
-        {
-          "date": "2026-12-14",
-          "value": 24.278
-        },
-        {
-          "date": "2026-12-15",
-          "value": 22.553
-        },
-        {
-          "date": "2026-12-16",
-          "value": 32.013
-        },
-        {
-          "date": "2026-12-17",
-          "value": 39.888
-        },
-        {
-          "date": "2026-12-18",
-          "value": 35.088
-        },
-        {
-          "date": "2026-12-21",
-          "value": 25.523
-        },
-        {
-          "date": "2026-12-22",
-          "value": 27.375
-        },
-        {
-          "date": "2026-12-23",
-          "value": 18.933
-        },
-        {
-          "date": "2026-12-24",
-          "value": 5.885
-        }
-      ],
-      "status": "ok",
-      "history": [
-        {
-          "date": "2026-11-13",
-          "score": 23.6,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-16",
-          "score": 20.4,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-17",
-          "score": 31.8,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-18",
-          "score": 18.7,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-19",
-          "score": 1.3,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-20",
-          "score": 2.4,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-23",
-          "score": 9.9,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-24",
-          "score": 18.7,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-25",
-          "score": 29.9,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-26",
-          "score": 25.0,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-27",
-          "score": 23.6,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-30",
-          "score": 22.7,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-01",
-          "score": 37.6,
-          "stage": "improving"
-        },
-        {
-          "date": "2026-12-02",
-          "score": 37.5,
-          "stage": "improving"
-        },
-        {
-          "date": "2026-12-03",
-          "score": 32.0,
-          "stage": "improving"
-        },
-        {
-          "date": "2026-12-04",
-          "score": 69.2,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-07",
-          "score": 31.5,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-08",
-          "score": 35.5,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-09",
-          "score": 35.1,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-10",
-          "score": 54.9,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-11",
-          "score": 39.3,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-14",
-          "score": 47.9,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-15",
-          "score": 47.1,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-16",
-          "score": 58.0,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-17",
-          "score": 63.2,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-18",
-          "score": 81.4,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-21",
-          "score": 49.2,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-22",
-          "score": 63.4,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-23",
-          "score": 37.9,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-12-24",
-          "score": 42.2,
-          "stage": "weakening"
-        }
-      ],
-      "smart_money": {
-        "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
-        "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/major-institutional/detail/day.html",
-        "source_name": "櫃買中心",
-        "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
-        "history": [
-          {
-            "date": "2026-12-18",
-            "foreign": -10142,
-            "trust": 74700,
-            "dealer": -3657,
-            "total": 60901
-          },
-          {
-            "date": "2026-12-21",
-            "foreign": 132444,
-            "trust": -88000,
-            "dealer": 4000,
-            "total": 48444
-          },
-          {
-            "date": "2026-12-22",
-            "foreign": -9304,
-            "trust": 29416,
-            "dealer": -2625,
-            "total": 17487
-          },
-          {
-            "date": "2026-12-23",
-            "foreign": -29474,
-            "trust": -41946,
-            "dealer": 46,
-            "total": -71374
-          }
-        ],
-        "coverage": 4,
-        "price_confirmed": false
-      },
-      "market_cap_rank": 41,
-      "market_cap": 441610960860,
-      "market_cap_as_of": "2026-12-23",
-      "shares_as_of": "2026-12-23"
-    },
-    {
-      "symbol": "2379.TW",
-      "name": "瑞昱",
-      "market": "TW",
-      "group": "industry-半導體業",
-      "group_name": "半導體業",
-      "currency": "TWD",
-      "laggard": false,
-      "laggard_watch": false,
-      "as_of": "2026-12-24",
-      "close": 830.0,
-      "change_1d": -3.0374,
-      "return_5d": 22.0588,
-      "return_20d": 13.6986,
-      "rs_5d": 22.7879,
-      "rs_20d": 17.0217,
-      "rs_acceleration": 23.2359,
-      "volume_ratio": 1.2683,
-      "ma20_distance": 14.7518,
-      "ma20": 723.3,
-      "ma60": 740.65,
-      "ma200": 660.5972,
-      "ma60_slope20": 0.4072,
-      "above_ma20": true,
-      "breakout_20d": false,
-      "previous_high20": 867.0,
-      "volume_mean20": 5773582.15,
-      "volume": 7322516.0,
-      "next_session_high20": 867.0,
-      "next_session_volume_mean20": 5960469.7,
-      "prior_session": {
-        "as_of": "2026-12-23",
-        "close": 856.0,
-        "ma20": 718.3,
-        "high20": 867.0,
-        "volume_mean20": 5773582.15
-      },
-      "score": 78.4,
-      "stage": "improving",
-      "reasons": [
-        "5 日相對大盤 +22.79%",
-        "成交量為前 20 日均量 1.27 倍"
-      ],
-      "components": {
-        "relative_strength": 35,
-        "acceleration": 20,
-        "trend": 10,
-        "volume": 7.68,
-        "breakout": 5.73
-      },
-      "series": [
-        {
-          "date": "2026-11-26",
-          "value": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "value": 3.013
-        },
-        {
-          "date": "2026-11-30",
-          "value": -4.003
-        },
-        {
-          "date": "2026-12-01",
-          "value": -5.749
-        },
-        {
-          "date": "2026-12-02",
-          "value": -5.221
-        },
-        {
-          "date": "2026-12-03",
-          "value": -9.556
-        },
-        {
-          "date": "2026-12-04",
-          "value": -8.874
-        },
-        {
-          "date": "2026-12-07",
-          "value": -4.558
-        },
-        {
-          "date": "2026-12-08",
-          "value": -0.377
-        },
-        {
-          "date": "2026-12-09",
-          "value": -1.296
-        },
-        {
-          "date": "2026-12-10",
-          "value": -4.267
-        },
-        {
-          "date": "2026-12-11",
-          "value": -6.325
-        },
-        {
-          "date": "2026-12-14",
-          "value": -4.838
-        },
-        {
-          "date": "2026-12-15",
-          "value": -6.557
-        },
-        {
-          "date": "2026-12-16",
-          "value": -2.675
-        },
-        {
-          "date": "2026-12-17",
-          "value": -4.696
-        },
-        {
-          "date": "2026-12-18",
-          "value": -1.909
-        },
-        {
-          "date": "2026-12-21",
-          "value": 4.902
-        },
-        {
-          "date": "2026-12-22",
-          "value": 17.897
-        },
-        {
-          "date": "2026-12-23",
-          "value": 23.177
-        },
-        {
-          "date": "2026-12-24",
-          "value": 17.022
-        }
-      ],
-      "status": "ok",
-      "history": [
-        {
-          "date": "2026-11-13",
-          "score": 49.3,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-16",
-          "score": 44.5,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-17",
-          "score": 62.0,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-18",
-          "score": 67.6,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-19",
-          "score": 71.2,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-20",
-          "score": 69.6,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-23",
-          "score": 65.0,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-24",
-          "score": 43.5,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-25",
-          "score": 42.4,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-26",
-          "score": 38.2,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-27",
-          "score": 48.5,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-30",
-          "score": 47.2,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-01",
-          "score": 58.4,
-          "stage": "improving"
-        },
-        {
-          "date": "2026-12-02",
-          "score": 38.9,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-03",
-          "score": 18.1,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-12-04",
-          "score": 12.8,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-12-07",
-          "score": 29.6,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-12-08",
-          "score": 64.3,
-          "stage": "improving"
-        },
-        {
-          "date": "2026-12-09",
-          "score": 51.8,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-10",
-          "score": 46.6,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-11",
-          "score": 46.7,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-14",
-          "score": 38.5,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-12-15",
-          "score": 23.4,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-12-16",
-          "score": 27.1,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-12-17",
-          "score": 13.8,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-12-18",
-          "score": 55.9,
-          "stage": "improving"
-        },
-        {
-          "date": "2026-12-21",
-          "score": 86.7,
-          "stage": "breakout"
-        },
-        {
-          "date": "2026-12-22",
-          "score": 90,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-23",
-          "score": 90,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-24",
-          "score": 78.4,
-          "stage": "improving"
-        }
-      ],
-      "smart_money": {
-        "method": "institutional",
-        "status": "ok",
-        "bias": "buying",
-        "as_of": "2026-12-24",
-        "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
-        "source_name": "臺灣證券交易所",
-        "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
-        "history": [
-          {
-            "date": "2026-12-18",
-            "foreign": 4002908,
-            "trust": -3455050,
-            "dealer": 223366,
-            "total": 771224
-          },
-          {
-            "date": "2026-12-21",
-            "foreign": 1490287,
-            "trust": -2620000,
-            "dealer": 160160,
-            "total": -969553
-          },
-          {
-            "date": "2026-12-22",
-            "foreign": 4209760,
-            "trust": -812000,
-            "dealer": -82912,
-            "total": 3314848
-          },
-          {
-            "date": "2026-12-23",
-            "foreign": 3090441,
-            "trust": -810000,
-            "dealer": -26710,
-            "total": 2253731
-          },
-          {
-            "date": "2026-12-24",
-            "foreign": 2058851,
-            "trust": -1655000,
-            "dealer": 170728,
-            "total": 574579
-          }
-        ],
-        "coverage": 5,
-        "net_5d": {
-          "foreign": 14852247,
-          "trust": -9352050,
-          "dealer": 444632,
-          "total": 5944829
-        },
-        "core_net_5d": 5500197,
-        "buy_days": 4,
-        "sell_days": 1,
-        "buy_streak": 3,
-        "joint_buying": false,
-        "price_confirmed": true
-      },
-      "market_cap_rank": 42,
-      "market_cap": 441278820696,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 19,
+      "market_cap": 863706766395,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -33175,10 +32870,717 @@
         "joint_buying": false,
         "price_confirmed": false
       },
-      "market_cap_rank": 43,
-      "market_cap": 439928850000,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 41,
+      "market_cap": 440828500000,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
+    },
+    {
+      "symbol": "2379.TW",
+      "name": "瑞昱",
+      "market": "TW",
+      "group": "industry-半導體業",
+      "group_name": "半導體業",
+      "currency": "TWD",
+      "laggard": false,
+      "laggard_watch": false,
+      "as_of": "2026-12-24",
+      "close": 830.0,
+      "change_1d": -3.0374,
+      "return_5d": 22.0588,
+      "return_20d": 13.6986,
+      "rs_5d": 22.7879,
+      "rs_20d": 17.0217,
+      "rs_acceleration": 23.2359,
+      "volume_ratio": 1.2683,
+      "ma20_distance": 14.7518,
+      "ma20": 723.3,
+      "ma60": 740.65,
+      "ma200": 660.5972,
+      "ma60_slope20": 0.4072,
+      "above_ma20": true,
+      "breakout_20d": false,
+      "previous_high20": 867.0,
+      "volume_mean20": 5773582.15,
+      "volume": 7322516.0,
+      "next_session_high20": 867.0,
+      "next_session_volume_mean20": 5960469.7,
+      "prior_session": {
+        "as_of": "2026-12-23",
+        "close": 856.0,
+        "ma20": 718.3,
+        "high20": 867.0,
+        "volume_mean20": 5773582.15
+      },
+      "score": 78.4,
+      "stage": "improving",
+      "reasons": [
+        "5 日相對大盤 +22.79%",
+        "成交量為前 20 日均量 1.27 倍"
+      ],
+      "components": {
+        "relative_strength": 35,
+        "acceleration": 20,
+        "trend": 10,
+        "volume": 7.68,
+        "breakout": 5.73
+      },
+      "series": [
+        {
+          "date": "2026-11-26",
+          "value": 0.0
+        },
+        {
+          "date": "2026-11-27",
+          "value": 3.013
+        },
+        {
+          "date": "2026-11-30",
+          "value": -4.003
+        },
+        {
+          "date": "2026-12-01",
+          "value": -5.749
+        },
+        {
+          "date": "2026-12-02",
+          "value": -5.221
+        },
+        {
+          "date": "2026-12-03",
+          "value": -9.556
+        },
+        {
+          "date": "2026-12-04",
+          "value": -8.874
+        },
+        {
+          "date": "2026-12-07",
+          "value": -4.558
+        },
+        {
+          "date": "2026-12-08",
+          "value": -0.377
+        },
+        {
+          "date": "2026-12-09",
+          "value": -1.296
+        },
+        {
+          "date": "2026-12-10",
+          "value": -4.267
+        },
+        {
+          "date": "2026-12-11",
+          "value": -6.325
+        },
+        {
+          "date": "2026-12-14",
+          "value": -4.838
+        },
+        {
+          "date": "2026-12-15",
+          "value": -6.557
+        },
+        {
+          "date": "2026-12-16",
+          "value": -2.675
+        },
+        {
+          "date": "2026-12-17",
+          "value": -4.696
+        },
+        {
+          "date": "2026-12-18",
+          "value": -1.909
+        },
+        {
+          "date": "2026-12-21",
+          "value": 4.902
+        },
+        {
+          "date": "2026-12-22",
+          "value": 17.897
+        },
+        {
+          "date": "2026-12-23",
+          "value": 23.177
+        },
+        {
+          "date": "2026-12-24",
+          "value": 17.022
+        }
+      ],
+      "status": "ok",
+      "history": [
+        {
+          "date": "2026-11-13",
+          "score": 49.3,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-16",
+          "score": 44.5,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-17",
+          "score": 62.0,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-18",
+          "score": 67.6,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-19",
+          "score": 71.2,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-20",
+          "score": 69.6,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-23",
+          "score": 65.0,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-24",
+          "score": 43.5,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-25",
+          "score": 42.4,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-26",
+          "score": 38.2,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-27",
+          "score": 48.5,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-30",
+          "score": 47.2,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-01",
+          "score": 58.4,
+          "stage": "improving"
+        },
+        {
+          "date": "2026-12-02",
+          "score": 38.9,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-03",
+          "score": 18.1,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-12-04",
+          "score": 12.8,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-12-07",
+          "score": 29.6,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-12-08",
+          "score": 64.3,
+          "stage": "improving"
+        },
+        {
+          "date": "2026-12-09",
+          "score": 51.8,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-10",
+          "score": 46.6,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-11",
+          "score": 46.7,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-14",
+          "score": 38.5,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-12-15",
+          "score": 23.4,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-12-16",
+          "score": 27.1,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-12-17",
+          "score": 13.8,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-12-18",
+          "score": 55.9,
+          "stage": "improving"
+        },
+        {
+          "date": "2026-12-21",
+          "score": 86.7,
+          "stage": "breakout"
+        },
+        {
+          "date": "2026-12-22",
+          "score": 90,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-23",
+          "score": 90,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-24",
+          "score": 78.4,
+          "stage": "improving"
+        }
+      ],
+      "smart_money": {
+        "method": "institutional",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
+        "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
+        "source_name": "臺灣證券交易所",
+        "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
+        "history": [
+          {
+            "date": "2026-12-18",
+            "foreign": 4002908,
+            "trust": -3455050,
+            "dealer": 223366,
+            "total": 771224
+          },
+          {
+            "date": "2026-12-21",
+            "foreign": 1490287,
+            "trust": -2620000,
+            "dealer": 160160,
+            "total": -969553
+          },
+          {
+            "date": "2026-12-22",
+            "foreign": 4209760,
+            "trust": -812000,
+            "dealer": -82912,
+            "total": 3314848
+          },
+          {
+            "date": "2026-12-23",
+            "foreign": 3090441,
+            "trust": -810000,
+            "dealer": -26710,
+            "total": 2253731
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 2058851,
+            "trust": -1655000,
+            "dealer": 170728,
+            "total": 574579
+          }
+        ],
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 14852247,
+          "trust": -9352050,
+          "dealer": 444632,
+          "total": 5944829
+        },
+        "core_net_5d": 5500197,
+        "buy_days": 4,
+        "sell_days": 1,
+        "buy_streak": 3,
+        "joint_buying": false,
+        "price_confirmed": true
+      },
+      "market_cap_rank": 43,
+      "market_cap": 427875492030,
+      "market_cap_as_of": "2026-12-24",
+      "shares_as_of": "2026-12-23"
+    },
+    {
+      "symbol": "5274.TWO",
+      "name": "信驊",
+      "market": "TW",
+      "group": "industry-半導體業",
+      "group_name": "半導體業",
+      "currency": "TWD",
+      "laggard": false,
+      "laggard_watch": false,
+      "as_of": "2026-12-24",
+      "close": 9650.0,
+      "change_1d": -9.1337,
+      "return_5d": -24.7563,
+      "return_20d": 2.8785,
+      "rs_5d": -24.3069,
+      "rs_20d": 5.8853,
+      "rs_acceleration": -33.6683,
+      "volume_ratio": 1.9423,
+      "ma20_distance": -14.1936,
+      "ma20": 11246.25,
+      "ma60": 13357.6667,
+      "ma200": 14387.3414,
+      "ma60_slope20": -15.1153,
+      "above_ma20": false,
+      "breakout_20d": false,
+      "previous_high20": 13775.0,
+      "volume_mean20": 444625.85,
+      "volume": 863617.0,
+      "next_session_high20": 13775.0,
+      "next_session_volume_mean20": 463736.05,
+      "prior_session": {
+        "as_of": "2026-12-23",
+        "close": 10620.0,
+        "ma20": 11232.75,
+        "high20": 13775.0,
+        "volume_mean20": 444625.85
+      },
+      "score": 42.2,
+      "stage": "weakening",
+      "reasons": [
+        "5 日相對大盤 -24.31%",
+        "成交量為前 20 日均量 1.94 倍",
+        "收盤低於 20 日均線"
+      ],
+      "components": {
+        "relative_strength": 27.8,
+        "acceleration": 0,
+        "trend": 0,
+        "volume": 14.42,
+        "breakout": 0
+      },
+      "series": [
+        {
+          "date": "2026-11-26",
+          "value": 0.0
+        },
+        {
+          "date": "2026-11-27",
+          "value": 1.939
+        },
+        {
+          "date": "2026-11-30",
+          "value": 7.193
+        },
+        {
+          "date": "2026-12-01",
+          "value": 12.438
+        },
+        {
+          "date": "2026-12-02",
+          "value": 12.97
+        },
+        {
+          "date": "2026-12-03",
+          "value": 14.418
+        },
+        {
+          "date": "2026-12-04",
+          "value": 23.649
+        },
+        {
+          "date": "2026-12-07",
+          "value": 17.589
+        },
+        {
+          "date": "2026-12-08",
+          "value": 20.1
+        },
+        {
+          "date": "2026-12-09",
+          "value": 23.545
+        },
+        {
+          "date": "2026-12-10",
+          "value": 27.913
+        },
+        {
+          "date": "2026-12-11",
+          "value": 21.599
+        },
+        {
+          "date": "2026-12-14",
+          "value": 24.278
+        },
+        {
+          "date": "2026-12-15",
+          "value": 22.553
+        },
+        {
+          "date": "2026-12-16",
+          "value": 32.013
+        },
+        {
+          "date": "2026-12-17",
+          "value": 39.888
+        },
+        {
+          "date": "2026-12-18",
+          "value": 35.088
+        },
+        {
+          "date": "2026-12-21",
+          "value": 25.523
+        },
+        {
+          "date": "2026-12-22",
+          "value": 27.375
+        },
+        {
+          "date": "2026-12-23",
+          "value": 18.933
+        },
+        {
+          "date": "2026-12-24",
+          "value": 5.885
+        }
+      ],
+      "status": "ok",
+      "history": [
+        {
+          "date": "2026-11-13",
+          "score": 23.6,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-16",
+          "score": 20.4,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-17",
+          "score": 31.8,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-18",
+          "score": 18.7,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-19",
+          "score": 1.3,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-20",
+          "score": 2.4,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-23",
+          "score": 9.9,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-24",
+          "score": 18.7,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-25",
+          "score": 29.9,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-26",
+          "score": 25.0,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-27",
+          "score": 23.6,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-30",
+          "score": 22.7,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-01",
+          "score": 37.6,
+          "stage": "improving"
+        },
+        {
+          "date": "2026-12-02",
+          "score": 37.5,
+          "stage": "improving"
+        },
+        {
+          "date": "2026-12-03",
+          "score": 32.0,
+          "stage": "improving"
+        },
+        {
+          "date": "2026-12-04",
+          "score": 69.2,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-07",
+          "score": 31.5,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-08",
+          "score": 35.5,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-09",
+          "score": 35.1,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-10",
+          "score": 54.9,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-11",
+          "score": 39.3,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-14",
+          "score": 47.9,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-15",
+          "score": 47.1,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-16",
+          "score": 58.0,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-17",
+          "score": 63.2,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-18",
+          "score": 81.4,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-21",
+          "score": 49.2,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-22",
+          "score": 63.4,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-23",
+          "score": 37.9,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-12-24",
+          "score": 42.2,
+          "stage": "weakening"
+        }
+      ],
+      "smart_money": {
+        "method": "institutional",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
+        "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/major-institutional/detail/day.html",
+        "source_name": "櫃買中心",
+        "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
+        "history": [
+          {
+            "date": "2026-12-18",
+            "foreign": -10142,
+            "trust": 74700,
+            "dealer": -3657,
+            "total": 60901
+          },
+          {
+            "date": "2026-12-21",
+            "foreign": 132444,
+            "trust": -88000,
+            "dealer": 4000,
+            "total": 48444
+          },
+          {
+            "date": "2026-12-22",
+            "foreign": -9304,
+            "trust": 29416,
+            "dealer": -2625,
+            "total": 17487
+          },
+          {
+            "date": "2026-12-23",
+            "foreign": -29474,
+            "trust": -41946,
+            "dealer": 46,
+            "total": -71374
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 208675,
+            "trust": -197400,
+            "dealer": 1763,
+            "total": 13038
+          }
+        ],
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 292199,
+          "trust": -223230,
+          "dealer": -473,
+          "total": 68496
+        },
+        "core_net_5d": 68969,
+        "buy_days": 4,
+        "sell_days": 1,
+        "buy_streak": 1,
+        "joint_buying": false,
+        "price_confirmed": false
+      },
+      "market_cap_rank": 44,
+      "market_cap": 401275496450,
+      "market_cap_as_of": "2026-12-24",
+      "shares_as_of": "2026-12-24"
     },
     {
       "symbol": "3661.TW",
@@ -33529,9 +33931,9 @@
         "joint_buying": true,
         "price_confirmed": false
       },
-      "market_cap_rank": 49,
-      "market_cap": 362920588800,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 50,
+      "market_cap": 356439864000,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -33826,9 +34228,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/major-institutional/detail/day.html",
         "source_name": "櫃買中心",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -33860,350 +34262,33 @@
             "trust": -362000,
             "dealer": -8274,
             "total": 170348
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 227553,
+            "trust": -275000,
+            "dealer": 17501,
+            "total": -29946
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 1229876,
+          "trust": -1505200,
+          "dealer": 47341,
+          "total": -227983
+        },
+        "core_net_5d": -275324,
+        "buy_days": 1,
+        "sell_days": 4,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
-      "market_cap_rank": 55,
-      "market_cap": 291004487730,
-      "market_cap_as_of": "2026-12-23",
-      "shares_as_of": "2026-12-23"
-    },
-    {
-      "symbol": "3529.TWO",
-      "name": "力旺電子",
-      "market": "TW",
-      "group": "industry-半導體業",
-      "group_name": "半導體業",
-      "currency": "TWD",
-      "laggard": false,
-      "laggard_watch": false,
-      "as_of": "2026-12-24",
-      "close": 3670.0,
-      "change_1d": -3.0383,
-      "return_5d": 14.3302,
-      "return_20d": 86.2944,
-      "rs_5d": 15.0131,
-      "rs_20d": 91.7392,
-      "rs_acceleration": 13.727,
-      "volume_ratio": 1.543,
-      "ma20_distance": 21.0522,
-      "ma20": 3031.75,
-      "ma60": 2669.3333,
-      "ma200": 2888.9888,
-      "ma60_slope20": 4.1454,
-      "above_ma20": true,
-      "breakout_20d": false,
-      "previous_high20": 4185.0,
-      "volume_mean20": 1409674.25,
-      "volume": 2175134.0,
-      "next_session_high20": 4185.0,
-      "next_session_volume_mean20": 1480919.4,
-      "prior_session": {
-        "as_of": "2026-12-23",
-        "close": 3785.0,
-        "ma20": 2946.75,
-        "high20": 4185.0,
-        "volume_mean20": 1409674.25
-      },
-      "score": 85.4,
-      "stage": "extended",
-      "reasons": [
-        "5 日相對大盤 +15.01%",
-        "成交量為前 20 日均量 1.54 倍"
-      ],
-      "components": {
-        "relative_strength": 35,
-        "acceleration": 20,
-        "trend": 20,
-        "volume": 10.43,
-        "breakout": 0
-      },
-      "series": [
-        {
-          "date": "2026-11-26",
-          "value": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "value": -5.706
-        },
-        {
-          "date": "2026-11-30",
-          "value": -0.919
-        },
-        {
-          "date": "2026-12-01",
-          "value": 7.886
-        },
-        {
-          "date": "2026-12-02",
-          "value": 4.544
-        },
-        {
-          "date": "2026-12-03",
-          "value": 11.559
-        },
-        {
-          "date": "2026-12-04",
-          "value": 25.9
-        },
-        {
-          "date": "2026-12-07",
-          "value": 45.658
-        },
-        {
-          "date": "2026-12-08",
-          "value": 50.419
-        },
-        {
-          "date": "2026-12-09",
-          "value": 60.244
-        },
-        {
-          "date": "2026-12-10",
-          "value": 64.594
-        },
-        {
-          "date": "2026-12-11",
-          "value": 67.082
-        },
-        {
-          "date": "2026-12-14",
-          "value": 82.487
-        },
-        {
-          "date": "2026-12-15",
-          "value": 76.984
-        },
-        {
-          "date": "2026-12-16",
-          "value": 89.756
-        },
-        {
-          "date": "2026-12-17",
-          "value": 66.711
-        },
-        {
-          "date": "2026-12-18",
-          "value": 79.416
-        },
-        {
-          "date": "2026-12-21",
-          "value": 91.847
-        },
-        {
-          "date": "2026-12-22",
-          "value": 106.874
-        },
-        {
-          "date": "2026-12-23",
-          "value": 101.827
-        },
-        {
-          "date": "2026-12-24",
-          "value": 91.739
-        }
-      ],
-      "status": "ok",
-      "history": [
-        {
-          "date": "2026-11-13",
-          "score": 33.2,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-16",
-          "score": 31.4,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-17",
-          "score": 28.0,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-18",
-          "score": 36.8,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-19",
-          "score": 8.2,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-20",
-          "score": 1.4,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-23",
-          "score": 14.1,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-24",
-          "score": 19.4,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-25",
-          "score": 7.2,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-26",
-          "score": 5.2,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-27",
-          "score": 13.5,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-30",
-          "score": 13.3,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-12-01",
-          "score": 66.0,
-          "stage": "improving"
-        },
-        {
-          "date": "2026-12-02",
-          "score": 58.9,
-          "stage": "improving"
-        },
-        {
-          "date": "2026-12-03",
-          "score": 79.1,
-          "stage": "improving"
-        },
-        {
-          "date": "2026-12-04",
-          "score": 75,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-07",
-          "score": 79.3,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-08",
-          "score": 90,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-09",
-          "score": 79.5,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-10",
-          "score": 76.2,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-11",
-          "score": 61.8,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-14",
-          "score": 58.7,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-15",
-          "score": 50.3,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-16",
-          "score": 58.4,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-17",
-          "score": 47.5,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-18",
-          "score": 64.6,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-21",
-          "score": 73.0,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-22",
-          "score": 88.5,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-23",
-          "score": 70.4,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-24",
-          "score": 85.4,
-          "stage": "extended"
-        }
-      ],
-      "smart_money": {
-        "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
-        "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/major-institutional/detail/day.html",
-        "source_name": "櫃買中心",
-        "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
-        "history": [
-          {
-            "date": "2026-12-18",
-            "foreign": 218528,
-            "trust": 0,
-            "dealer": 40325,
-            "total": 258853
-          },
-          {
-            "date": "2026-12-21",
-            "foreign": -258220,
-            "trust": 23000,
-            "dealer": 37441,
-            "total": -197779
-          },
-          {
-            "date": "2026-12-22",
-            "foreign": -49896,
-            "trust": 635100,
-            "dealer": -29721,
-            "total": 555483
-          },
-          {
-            "date": "2026-12-23",
-            "foreign": -561203,
-            "trust": 226000,
-            "dealer": 13092,
-            "total": -322111
-          }
-        ],
-        "coverage": 4,
-        "price_confirmed": true
-      },
-      "market_cap_rank": 58,
-      "market_cap": 282688372220,
-      "market_cap_as_of": "2026-12-23",
-      "shares_as_of": "2026-12-23"
+      "market_cap_rank": 56,
+      "market_cap": 289534768095,
+      "market_cap_as_of": "2026-12-24",
+      "shares_as_of": "2026-12-24"
     },
     {
       "symbol": "6488.TWO",
@@ -34497,9 +34582,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "mixed",
+        "as_of": "2026-12-24",
         "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/major-institutional/detail/day.html",
         "source_name": "櫃買中心",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -34531,15 +34616,386 @@
             "trust": 18000,
             "dealer": -346231,
             "total": 143122
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 109013,
+            "trust": 0,
+            "dealer": -49341,
+            "total": 59672
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -223554,
+          "trust": -146548,
+          "dealer": -853021,
+          "total": -1223123
+        },
+        "core_net_5d": -370102,
+        "buy_days": 4,
+        "sell_days": 1,
+        "buy_streak": 2,
+        "joint_buying": false,
         "price_confirmed": false
       },
+      "market_cap_rank": 60,
+      "market_cap": 276731591900,
+      "market_cap_as_of": "2026-12-24",
+      "shares_as_of": "2026-12-24"
+    },
+    {
+      "symbol": "3529.TWO",
+      "name": "力旺電子",
+      "market": "TW",
+      "group": "industry-半導體業",
+      "group_name": "半導體業",
+      "currency": "TWD",
+      "laggard": false,
+      "laggard_watch": false,
+      "as_of": "2026-12-24",
+      "close": 3670.0,
+      "change_1d": -3.0383,
+      "return_5d": 14.3302,
+      "return_20d": 86.2944,
+      "rs_5d": 15.0131,
+      "rs_20d": 91.7392,
+      "rs_acceleration": 13.727,
+      "volume_ratio": 1.543,
+      "ma20_distance": 21.0522,
+      "ma20": 3031.75,
+      "ma60": 2669.3333,
+      "ma200": 2888.9888,
+      "ma60_slope20": 4.1454,
+      "above_ma20": true,
+      "breakout_20d": false,
+      "previous_high20": 4185.0,
+      "volume_mean20": 1409674.25,
+      "volume": 2175134.0,
+      "next_session_high20": 4185.0,
+      "next_session_volume_mean20": 1480919.4,
+      "prior_session": {
+        "as_of": "2026-12-23",
+        "close": 3785.0,
+        "ma20": 2946.75,
+        "high20": 4185.0,
+        "volume_mean20": 1409674.25
+      },
+      "score": 85.4,
+      "stage": "extended",
+      "reasons": [
+        "5 日相對大盤 +15.01%",
+        "成交量為前 20 日均量 1.54 倍"
+      ],
+      "components": {
+        "relative_strength": 35,
+        "acceleration": 20,
+        "trend": 20,
+        "volume": 10.43,
+        "breakout": 0
+      },
+      "series": [
+        {
+          "date": "2026-11-26",
+          "value": 0.0
+        },
+        {
+          "date": "2026-11-27",
+          "value": -5.706
+        },
+        {
+          "date": "2026-11-30",
+          "value": -0.919
+        },
+        {
+          "date": "2026-12-01",
+          "value": 7.886
+        },
+        {
+          "date": "2026-12-02",
+          "value": 4.544
+        },
+        {
+          "date": "2026-12-03",
+          "value": 11.559
+        },
+        {
+          "date": "2026-12-04",
+          "value": 25.9
+        },
+        {
+          "date": "2026-12-07",
+          "value": 45.658
+        },
+        {
+          "date": "2026-12-08",
+          "value": 50.419
+        },
+        {
+          "date": "2026-12-09",
+          "value": 60.244
+        },
+        {
+          "date": "2026-12-10",
+          "value": 64.594
+        },
+        {
+          "date": "2026-12-11",
+          "value": 67.082
+        },
+        {
+          "date": "2026-12-14",
+          "value": 82.487
+        },
+        {
+          "date": "2026-12-15",
+          "value": 76.984
+        },
+        {
+          "date": "2026-12-16",
+          "value": 89.756
+        },
+        {
+          "date": "2026-12-17",
+          "value": 66.711
+        },
+        {
+          "date": "2026-12-18",
+          "value": 79.416
+        },
+        {
+          "date": "2026-12-21",
+          "value": 91.847
+        },
+        {
+          "date": "2026-12-22",
+          "value": 106.874
+        },
+        {
+          "date": "2026-12-23",
+          "value": 101.827
+        },
+        {
+          "date": "2026-12-24",
+          "value": 91.739
+        }
+      ],
+      "status": "ok",
+      "history": [
+        {
+          "date": "2026-11-13",
+          "score": 33.2,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-16",
+          "score": 31.4,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-17",
+          "score": 28.0,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-18",
+          "score": 36.8,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-19",
+          "score": 8.2,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-20",
+          "score": 1.4,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-23",
+          "score": 14.1,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-24",
+          "score": 19.4,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-25",
+          "score": 7.2,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-26",
+          "score": 5.2,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-27",
+          "score": 13.5,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-30",
+          "score": 13.3,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-12-01",
+          "score": 66.0,
+          "stage": "improving"
+        },
+        {
+          "date": "2026-12-02",
+          "score": 58.9,
+          "stage": "improving"
+        },
+        {
+          "date": "2026-12-03",
+          "score": 79.1,
+          "stage": "improving"
+        },
+        {
+          "date": "2026-12-04",
+          "score": 75,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-07",
+          "score": 79.3,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-08",
+          "score": 90,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-09",
+          "score": 79.5,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-10",
+          "score": 76.2,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-11",
+          "score": 61.8,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-14",
+          "score": 58.7,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-15",
+          "score": 50.3,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-16",
+          "score": 58.4,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-17",
+          "score": 47.5,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-18",
+          "score": 64.6,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-21",
+          "score": 73.0,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-22",
+          "score": 88.5,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-23",
+          "score": 70.4,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-24",
+          "score": 85.4,
+          "stage": "extended"
+        }
+      ],
+      "smart_money": {
+        "method": "institutional",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
+        "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/major-institutional/detail/day.html",
+        "source_name": "櫃買中心",
+        "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
+        "history": [
+          {
+            "date": "2026-12-18",
+            "foreign": 218528,
+            "trust": 0,
+            "dealer": 40325,
+            "total": 258853
+          },
+          {
+            "date": "2026-12-21",
+            "foreign": -258220,
+            "trust": 23000,
+            "dealer": 37441,
+            "total": -197779
+          },
+          {
+            "date": "2026-12-22",
+            "foreign": -49896,
+            "trust": 635100,
+            "dealer": -29721,
+            "total": 555483
+          },
+          {
+            "date": "2026-12-23",
+            "foreign": -561203,
+            "trust": 226000,
+            "dealer": 13092,
+            "total": -322111
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 171508,
+            "trust": 139500,
+            "dealer": 58320,
+            "total": 369328
+          }
+        ],
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -479283,
+          "trust": 1023600,
+          "dealer": 119457,
+          "total": 663774
+        },
+        "core_net_5d": 544317,
+        "buy_days": 3,
+        "sell_days": 2,
+        "buy_streak": 1,
+        "joint_buying": false,
+        "price_confirmed": true
+      },
       "market_cap_rank": 61,
-      "market_cap": 272506682100,
-      "market_cap_as_of": "2026-12-23",
-      "shares_as_of": "2026-12-23"
+      "market_cap": 274099425640,
+      "market_cap_as_of": "2026-12-24",
+      "shares_as_of": "2026-12-24"
     },
     {
       "symbol": "3034.TW",
@@ -34890,10 +35346,364 @@
         "joint_buying": false,
         "price_confirmed": false
       },
-      "market_cap_rank": 62,
-      "market_cap": 268147779156,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 63,
+      "market_cap": 267230511953,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
+    },
+    {
+      "symbol": "3105.TWO",
+      "name": "穩懋",
+      "market": "TW",
+      "group": "industry-半導體業",
+      "group_name": "半導體業",
+      "currency": "TWD",
+      "laggard": false,
+      "laggard_watch": false,
+      "as_of": "2026-12-24",
+      "close": 537.0,
+      "change_1d": 3.668,
+      "return_5d": -8.2051,
+      "return_20d": 20.8099,
+      "rs_5d": -7.6568,
+      "rs_20d": 24.3408,
+      "rs_acceleration": -12.855,
+      "volume_ratio": 1.0071,
+      "ma20_distance": -1.3593,
+      "ma20": 544.4,
+      "ma60": 521.1417,
+      "ma200": 458.6073,
+      "ma60_slope20": 5.2404,
+      "above_ma20": false,
+      "breakout_20d": false,
+      "previous_high20": 636.0,
+      "volume_mean20": 38548123.05,
+      "volume": 38822460.0,
+      "next_session_high20": 636.0,
+      "next_session_volume_mean20": 39776529.0,
+      "prior_session": {
+        "as_of": "2026-12-23",
+        "close": 518.0,
+        "ma20": 539.775,
+        "high20": 636.0,
+        "volume_mean20": 38548123.05
+      },
+      "score": 50.1,
+      "stage": "weakening",
+      "reasons": [
+        "5 日相對大盤 -7.66%",
+        "成交量為前 20 日均量 1.01 倍",
+        "收盤低於 20 日均線"
+      ],
+      "components": {
+        "relative_strength": 35,
+        "acceleration": 0,
+        "trend": 10,
+        "volume": 5.07,
+        "breakout": 0
+      },
+      "series": [
+        {
+          "date": "2026-11-26",
+          "value": 0.0
+        },
+        {
+          "date": "2026-11-27",
+          "value": -0.398
+        },
+        {
+          "date": "2026-11-30",
+          "value": 4.64
+        },
+        {
+          "date": "2026-12-01",
+          "value": 13.864
+        },
+        {
+          "date": "2026-12-02",
+          "value": 20.424
+        },
+        {
+          "date": "2026-12-03",
+          "value": 28.214
+        },
+        {
+          "date": "2026-12-04",
+          "value": 25.573
+        },
+        {
+          "date": "2026-12-07",
+          "value": 19.143
+        },
+        {
+          "date": "2026-12-08",
+          "value": 30.618
+        },
+        {
+          "date": "2026-12-09",
+          "value": 27.903
+        },
+        {
+          "date": "2026-12-10",
+          "value": 27.997
+        },
+        {
+          "date": "2026-12-11",
+          "value": 21.781
+        },
+        {
+          "date": "2026-12-14",
+          "value": 20.364
+        },
+        {
+          "date": "2026-12-15",
+          "value": 22.232
+        },
+        {
+          "date": "2026-12-16",
+          "value": 27.104
+        },
+        {
+          "date": "2026-12-17",
+          "value": 34.651
+        },
+        {
+          "date": "2026-12-18",
+          "value": 34.284
+        },
+        {
+          "date": "2026-12-21",
+          "value": 29.043
+        },
+        {
+          "date": "2026-12-22",
+          "value": 30.979
+        },
+        {
+          "date": "2026-12-23",
+          "value": 22.416
+        },
+        {
+          "date": "2026-12-24",
+          "value": 24.341
+        }
+      ],
+      "status": "ok",
+      "history": [
+        {
+          "date": "2026-11-13",
+          "score": 86.8,
+          "stage": "improving"
+        },
+        {
+          "date": "2026-11-16",
+          "score": 84.3,
+          "stage": "improving"
+        },
+        {
+          "date": "2026-11-17",
+          "score": 74.4,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-18",
+          "score": 65.2,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-19",
+          "score": 44.7,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-20",
+          "score": 22.0,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-23",
+          "score": 43.0,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-24",
+          "score": 26.4,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-25",
+          "score": 9.0,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-26",
+          "score": 20,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-27",
+          "score": 34.7,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-30",
+          "score": 35.7,
+          "stage": "improving"
+        },
+        {
+          "date": "2026-12-01",
+          "score": 65.7,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-02",
+          "score": 86.6,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-03",
+          "score": 88.5,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-04",
+          "score": 77.0,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-07",
+          "score": 67.3,
+          "stage": "improving"
+        },
+        {
+          "date": "2026-12-08",
+          "score": 63.2,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-09",
+          "score": 58.5,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-10",
+          "score": 54.0,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-11",
+          "score": 38.5,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-14",
+          "score": 50.0,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-15",
+          "score": 51.8,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-16",
+          "score": 54.2,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-17",
+          "score": 72.3,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-18",
+          "score": 95.6,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-21",
+          "score": 80.6,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-22",
+          "score": 90.6,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-23",
+          "score": 54.5,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-12-24",
+          "score": 50.1,
+          "stage": "weakening"
+        }
+      ],
+      "smart_money": {
+        "method": "institutional",
+        "status": "ok",
+        "bias": "mixed",
+        "as_of": "2026-12-24",
+        "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/major-institutional/detail/day.html",
+        "source_name": "櫃買中心",
+        "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
+        "history": [
+          {
+            "date": "2026-12-18",
+            "foreign": 7579671,
+            "trust": 1252000,
+            "dealer": 609822,
+            "total": 9441493
+          },
+          {
+            "date": "2026-12-21",
+            "foreign": -5432108,
+            "trust": 722000,
+            "dealer": -93778,
+            "total": -4803886
+          },
+          {
+            "date": "2026-12-22",
+            "foreign": -562613,
+            "trust": -93000,
+            "dealer": 615316,
+            "total": -40297
+          },
+          {
+            "date": "2026-12-23",
+            "foreign": -3942859,
+            "trust": 346000,
+            "dealer": -23341,
+            "total": -3620200
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 2059133,
+            "trust": 50000,
+            "dealer": 27753,
+            "total": 2136886
+          }
+        ],
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -298776,
+          "trust": 2277000,
+          "dealer": 1135772,
+          "total": 3113996
+        },
+        "core_net_5d": 1978224,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 1,
+        "joint_buying": false,
+        "price_confirmed": false
+      },
+      "market_cap_rank": 69,
+      "market_cap": 227655986208,
+      "market_cap_as_of": "2026-12-24",
+      "shares_as_of": "2026-12-24"
     },
     {
       "symbol": "6770.TW",
@@ -35244,345 +36054,9 @@
         "joint_buying": false,
         "price_confirmed": false
       },
-      "market_cap_rank": 70,
-      "market_cap": 222975920664,
-      "market_cap_as_of": "2026-12-23",
-      "shares_as_of": "2026-12-23"
-    },
-    {
-      "symbol": "3105.TWO",
-      "name": "穩懋",
-      "market": "TW",
-      "group": "industry-半導體業",
-      "group_name": "半導體業",
-      "currency": "TWD",
-      "laggard": false,
-      "laggard_watch": false,
-      "as_of": "2026-12-24",
-      "close": 537.0,
-      "change_1d": 3.668,
-      "return_5d": -8.2051,
-      "return_20d": 20.8099,
-      "rs_5d": -7.6568,
-      "rs_20d": 24.3408,
-      "rs_acceleration": -12.855,
-      "volume_ratio": 1.0071,
-      "ma20_distance": -1.3593,
-      "ma20": 544.4,
-      "ma60": 521.1417,
-      "ma200": 458.6073,
-      "ma60_slope20": 5.2404,
-      "above_ma20": false,
-      "breakout_20d": false,
-      "previous_high20": 636.0,
-      "volume_mean20": 38548123.05,
-      "volume": 38822460.0,
-      "next_session_high20": 636.0,
-      "next_session_volume_mean20": 39776529.0,
-      "prior_session": {
-        "as_of": "2026-12-23",
-        "close": 518.0,
-        "ma20": 539.775,
-        "high20": 636.0,
-        "volume_mean20": 38548123.05
-      },
-      "score": 50.1,
-      "stage": "weakening",
-      "reasons": [
-        "5 日相對大盤 -7.66%",
-        "成交量為前 20 日均量 1.01 倍",
-        "收盤低於 20 日均線"
-      ],
-      "components": {
-        "relative_strength": 35,
-        "acceleration": 0,
-        "trend": 10,
-        "volume": 5.07,
-        "breakout": 0
-      },
-      "series": [
-        {
-          "date": "2026-11-26",
-          "value": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "value": -0.398
-        },
-        {
-          "date": "2026-11-30",
-          "value": 4.64
-        },
-        {
-          "date": "2026-12-01",
-          "value": 13.864
-        },
-        {
-          "date": "2026-12-02",
-          "value": 20.424
-        },
-        {
-          "date": "2026-12-03",
-          "value": 28.214
-        },
-        {
-          "date": "2026-12-04",
-          "value": 25.573
-        },
-        {
-          "date": "2026-12-07",
-          "value": 19.143
-        },
-        {
-          "date": "2026-12-08",
-          "value": 30.618
-        },
-        {
-          "date": "2026-12-09",
-          "value": 27.903
-        },
-        {
-          "date": "2026-12-10",
-          "value": 27.997
-        },
-        {
-          "date": "2026-12-11",
-          "value": 21.781
-        },
-        {
-          "date": "2026-12-14",
-          "value": 20.364
-        },
-        {
-          "date": "2026-12-15",
-          "value": 22.232
-        },
-        {
-          "date": "2026-12-16",
-          "value": 27.104
-        },
-        {
-          "date": "2026-12-17",
-          "value": 34.651
-        },
-        {
-          "date": "2026-12-18",
-          "value": 34.284
-        },
-        {
-          "date": "2026-12-21",
-          "value": 29.043
-        },
-        {
-          "date": "2026-12-22",
-          "value": 30.979
-        },
-        {
-          "date": "2026-12-23",
-          "value": 22.416
-        },
-        {
-          "date": "2026-12-24",
-          "value": 24.341
-        }
-      ],
-      "status": "ok",
-      "history": [
-        {
-          "date": "2026-11-13",
-          "score": 86.8,
-          "stage": "improving"
-        },
-        {
-          "date": "2026-11-16",
-          "score": 84.3,
-          "stage": "improving"
-        },
-        {
-          "date": "2026-11-17",
-          "score": 74.4,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-18",
-          "score": 65.2,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-19",
-          "score": 44.7,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-20",
-          "score": 22.0,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-23",
-          "score": 43.0,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-24",
-          "score": 26.4,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-25",
-          "score": 9.0,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-26",
-          "score": 20,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-27",
-          "score": 34.7,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-30",
-          "score": 35.7,
-          "stage": "improving"
-        },
-        {
-          "date": "2026-12-01",
-          "score": 65.7,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-02",
-          "score": 86.6,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-03",
-          "score": 88.5,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-04",
-          "score": 77.0,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-07",
-          "score": 67.3,
-          "stage": "improving"
-        },
-        {
-          "date": "2026-12-08",
-          "score": 63.2,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-09",
-          "score": 58.5,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-10",
-          "score": 54.0,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-11",
-          "score": 38.5,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-14",
-          "score": 50.0,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-15",
-          "score": 51.8,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-16",
-          "score": 54.2,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-17",
-          "score": 72.3,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-18",
-          "score": 95.6,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-21",
-          "score": 80.6,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-22",
-          "score": 90.6,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-23",
-          "score": 54.5,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-12-24",
-          "score": 50.1,
-          "stage": "weakening"
-        }
-      ],
-      "smart_money": {
-        "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
-        "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/major-institutional/detail/day.html",
-        "source_name": "櫃買中心",
-        "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
-        "history": [
-          {
-            "date": "2026-12-18",
-            "foreign": 7579671,
-            "trust": 1252000,
-            "dealer": 609822,
-            "total": 9441493
-          },
-          {
-            "date": "2026-12-21",
-            "foreign": -5432108,
-            "trust": 722000,
-            "dealer": -93778,
-            "total": -4803886
-          },
-          {
-            "date": "2026-12-22",
-            "foreign": -562613,
-            "trust": -93000,
-            "dealer": 615316,
-            "total": -40297
-          },
-          {
-            "date": "2026-12-23",
-            "foreign": -3942859,
-            "trust": 346000,
-            "dealer": -23341,
-            "total": -3620200
-          }
-        ],
-        "coverage": 4,
-        "price_confirmed": false
-      },
-      "market_cap_rank": 72,
-      "market_cap": 219601118912,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 73,
+      "market_cap": 220144480402,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -35877,9 +36351,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/major-institutional/detail/day.html",
         "source_name": "櫃買中心",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -35911,15 +36385,33 @@
             "trust": -1799000,
             "dealer": 142,
             "total": -495830
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -688650,
+            "trust": -1000,
+            "dealer": 14724,
+            "total": -674926
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -515256,
+          "trust": 185509,
+          "dealer": 71379,
+          "total": -258368
+        },
+        "core_net_5d": -329747,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
-      "market_cap_rank": 73,
+      "market_cap_rank": 75,
       "market_cap": 212270747696,
-      "market_cap_as_of": "2026-12-23",
-      "shares_as_of": "2026-12-23"
+      "market_cap_as_of": "2026-12-24",
+      "shares_as_of": "2026-12-24"
     },
     {
       "symbol": "6526.TW",
@@ -36139,9 +36631,9 @@
         "joint_buying": true,
         "price_confirmed": true
       },
-      "market_cap_rank": 91,
-      "market_cap": 151425020816,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 92,
+      "market_cap": 145897337534,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -36493,9 +36985,9 @@
         "joint_buying": false,
         "price_confirmed": false
       },
-      "market_cap_rank": 96,
-      "market_cap": 141580847241,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 95,
+      "market_cap": 143478713826,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -37202,8 +37694,8 @@
         "price_confirmed": false
       },
       "market_cap_rank": 22,
-      "market_cap": 714446973900,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 729688509343,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -37555,8 +38047,8 @@
         "price_confirmed": true
       },
       "market_cap_rank": 28,
-      "market_cap": 610429609020,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 608317395840,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -37909,8 +38401,8 @@
         "price_confirmed": false
       },
       "market_cap_rank": 30,
-      "market_cap": 555333528474,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 554251006976,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -38261,9 +38753,9 @@
         "joint_buying": false,
         "price_confirmed": true
       },
-      "market_cap_rank": 56,
-      "market_cap": 287629995032,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 57,
+      "market_cap": 289033068179,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -38615,8 +39107,8 @@
         "price_confirmed": true
       },
       "market_cap_rank": 65,
-      "market_cap": 246800306110,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 246260261676,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -38967,9 +39459,9 @@
         "joint_buying": true,
         "price_confirmed": true
       },
-      "market_cap_rank": 75,
-      "market_cap": 210224677054,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 76,
+      "market_cap": 210923097908,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -39318,7 +39810,7 @@
       },
       "market_cap_rank": 98,
       "market_cap": 140707326450,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -39670,9 +40162,9 @@
         "joint_buying": false,
         "price_confirmed": false
       },
-      "market_cap_rank": 31,
-      "market_cap": 502919067465,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 33,
+      "market_cap": 506189022390,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -40025,8 +40517,8 @@
         "price_confirmed": false
       },
       "market_cap_rank": 66,
-      "market_cap": 246348261446,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 243940949445,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -40320,9 +40812,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
         "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/major-institutional/detail/day.html",
         "source_name": "櫃買中心",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -40354,15 +40846,33 @@
             "trust": 68000,
             "dealer": -218978,
             "total": -1142203
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -1928538,
+            "trust": 5000,
+            "dealer": 24434,
+            "total": -1899104
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -2804184,
+          "trust": 2033702,
+          "dealer": 289255,
+          "total": -481227
+        },
+        "core_net_5d": -770482,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": true
       },
       "market_cap_rank": 85,
-      "market_cap": 165210775015,
-      "market_cap_as_of": "2026-12-23",
-      "shares_as_of": "2026-12-23"
+      "market_cap": 167521415225,
+      "market_cap_as_of": "2026-12-24",
+      "shares_as_of": "2026-12-24"
     },
     {
       "symbol": "2409.TW",
@@ -40713,9 +41223,9 @@
         "joint_buying": false,
         "price_confirmed": false
       },
-      "market_cap_rank": 87,
-      "market_cap": 162262627898,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 89,
+      "market_cap": 159998498206,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -41067,9 +41577,9 @@
         "joint_buying": false,
         "price_confirmed": false
       },
-      "market_cap_rank": 44,
+      "market_cap_rank": 42,
       "market_cap": 437515187417,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -41420,363 +41930,9 @@
         "joint_buying": true,
         "price_confirmed": true
       },
-      "market_cap_rank": 52,
-      "market_cap": 314205961152,
-      "market_cap_as_of": "2026-12-23",
-      "shares_as_of": "2026-12-23"
-    },
-    {
-      "symbol": "2002.TW",
-      "name": "中鋼",
-      "market": "TW",
-      "group": "industry-鋼鐵工業",
-      "group_name": "鋼鐵工業",
-      "currency": "TWD",
-      "laggard": false,
-      "laggard_watch": false,
-      "as_of": "2026-12-24",
-      "close": 17.35,
-      "change_1d": 0.0,
-      "return_5d": 1.462,
-      "return_20d": 0.0,
-      "rs_5d": 2.068,
-      "rs_20d": 2.9227,
-      "rs_acceleration": 3.9105,
-      "volume_ratio": 0.4078,
-      "ma20_distance": -0.3732,
-      "ma20": 17.415,
-      "ma60": 18.3158,
-      "ma200": 18.7572,
-      "ma60_slope20": -2.6056,
-      "above_ma20": false,
-      "breakout_20d": false,
-      "previous_high20": 18.45,
-      "volume_mean20": 24982287.65,
-      "volume": 10188393.0,
-      "next_session_high20": 18.45,
-      "next_session_volume_mean20": 24180560.95,
-      "prior_session": {
-        "as_of": "2026-12-23",
-        "close": 17.350000381469727,
-        "ma20": 17.41500015258789,
-        "high20": 18.450000762939453,
-        "volume_mean20": 24982287.65
-      },
-      "score": 44.5,
-      "stage": "watch",
-      "reasons": [
-        "5 日相對大盤 +2.07%",
-        "成交量為前 20 日均量 0.41 倍",
-        "收盤低於 20 日均線"
-      ],
-      "components": {
-        "relative_strength": 22.61,
-        "acceleration": 17.82,
-        "trend": 0,
-        "volume": 0,
-        "breakout": 4.04
-      },
-      "series": [
-        {
-          "date": "2026-11-26",
-          "value": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "value": -0.972
-        },
-        {
-          "date": "2026-11-30",
-          "value": 1.251
-        },
-        {
-          "date": "2026-12-01",
-          "value": -3.576
-        },
-        {
-          "date": "2026-12-02",
-          "value": -4.544
-        },
-        {
-          "date": "2026-12-03",
-          "value": -5.267
-        },
-        {
-          "date": "2026-12-04",
-          "value": -4.147
-        },
-        {
-          "date": "2026-12-07",
-          "value": 0.103
-        },
-        {
-          "date": "2026-12-08",
-          "value": 1.317
-        },
-        {
-          "date": "2026-12-09",
-          "value": 2.51
-        },
-        {
-          "date": "2026-12-10",
-          "value": 2.73
-        },
-        {
-          "date": "2026-12-11",
-          "value": 4.817
-        },
-        {
-          "date": "2026-12-14",
-          "value": 4.212
-        },
-        {
-          "date": "2026-12-15",
-          "value": 5.947
-        },
-        {
-          "date": "2026-12-16",
-          "value": 3.75
-        },
-        {
-          "date": "2026-12-17",
-          "value": 0.837
-        },
-        {
-          "date": "2026-12-18",
-          "value": 2.739
-        },
-        {
-          "date": "2026-12-21",
-          "value": 0.209
-        },
-        {
-          "date": "2026-12-22",
-          "value": 1.544
-        },
-        {
-          "date": "2026-12-23",
-          "value": 5.046
-        },
-        {
-          "date": "2026-12-24",
-          "value": 2.923
-        }
-      ],
-      "status": "ok",
-      "history": [
-        {
-          "date": "2026-11-13",
-          "score": 46.6,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-16",
-          "score": 50.0,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-17",
-          "score": 66.2,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-18",
-          "score": 53.1,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-19",
-          "score": 58.4,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-20",
-          "score": 66.5,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-23",
-          "score": 58.4,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-24",
-          "score": 27.6,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-25",
-          "score": 33.1,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-26",
-          "score": 28.0,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-27",
-          "score": 22.9,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-30",
-          "score": 47.4,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-01",
-          "score": 24.0,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-12-02",
-          "score": 10.6,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-12-03",
-          "score": 9.6,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-12-04",
-          "score": 21.8,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-12-07",
-          "score": 29.3,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-12-08",
-          "score": 44.6,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-09",
-          "score": 52.0,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-10",
-          "score": 60.9,
-          "stage": "improving"
-        },
-        {
-          "date": "2026-12-11",
-          "score": 61.0,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-14",
-          "score": 50.5,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-15",
-          "score": 38.3,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-16",
-          "score": 27.8,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-17",
-          "score": 15.9,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-12-18",
-          "score": 33.8,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-21",
-          "score": 28.5,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-22",
-          "score": 26.8,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-12-23",
-          "score": 39.5,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-24",
-          "score": 44.5,
-          "stage": "watch"
-        }
-      ],
-      "smart_money": {
-        "method": "institutional",
-        "status": "ok",
-        "bias": "mixed",
-        "as_of": "2026-12-24",
-        "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
-        "source_name": "臺灣證券交易所",
-        "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
-        "history": [
-          {
-            "date": "2026-12-18",
-            "foreign": 4283098,
-            "trust": 5496052,
-            "dealer": 1291037,
-            "total": 11070187
-          },
-          {
-            "date": "2026-12-21",
-            "foreign": 1205893,
-            "trust": 22000,
-            "dealer": 606000,
-            "total": 1833893
-          },
-          {
-            "date": "2026-12-22",
-            "foreign": -437389,
-            "trust": 0,
-            "dealer": 154739,
-            "total": -282650
-          },
-          {
-            "date": "2026-12-23",
-            "foreign": -1033226,
-            "trust": 40123,
-            "dealer": -416417,
-            "total": -1409520
-          },
-          {
-            "date": "2026-12-24",
-            "foreign": -222482,
-            "trust": 0,
-            "dealer": 46310,
-            "total": -176172
-          }
-        ],
-        "coverage": 5,
-        "net_5d": {
-          "foreign": 3795894,
-          "trust": 5558175,
-          "dealer": 1681669,
-          "total": 11035738
-        },
-        "core_net_5d": 9354069,
-        "buy_days": 2,
-        "sell_days": 3,
-        "buy_streak": 0,
-        "joint_buying": true,
-        "price_confirmed": false
-      },
-      "market_cap_rank": 60,
-      "market_cap": 272999838298,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 53,
+      "market_cap": 313648858384,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -42128,9 +42284,9 @@
         "joint_buying": false,
         "price_confirmed": true
       },
-      "market_cap_rank": 63,
-      "market_cap": 266616276498,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 58,
+      "market_cap": 288834299540,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -42442,9 +42598,363 @@
         "joint_buying": false,
         "price_confirmed": true
       },
-      "market_cap_rank": 89,
-      "market_cap": 153245251862,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 86,
+      "market_cap": 165855146873,
+      "market_cap_as_of": "2026-12-24",
+      "shares_as_of": "2026-12-23"
+    },
+    {
+      "symbol": "2002.TW",
+      "name": "中鋼",
+      "market": "TW",
+      "group": "industry-鋼鐵工業",
+      "group_name": "鋼鐵工業",
+      "currency": "TWD",
+      "laggard": false,
+      "laggard_watch": false,
+      "as_of": "2026-12-24",
+      "close": 17.35,
+      "change_1d": 0.0,
+      "return_5d": 1.462,
+      "return_20d": 0.0,
+      "rs_5d": 2.068,
+      "rs_20d": 2.9227,
+      "rs_acceleration": 3.9105,
+      "volume_ratio": 0.4078,
+      "ma20_distance": -0.3732,
+      "ma20": 17.415,
+      "ma60": 18.3158,
+      "ma200": 18.7572,
+      "ma60_slope20": -2.6056,
+      "above_ma20": false,
+      "breakout_20d": false,
+      "previous_high20": 18.45,
+      "volume_mean20": 24982287.65,
+      "volume": 10188393.0,
+      "next_session_high20": 18.45,
+      "next_session_volume_mean20": 24180560.95,
+      "prior_session": {
+        "as_of": "2026-12-23",
+        "close": 17.350000381469727,
+        "ma20": 17.41500015258789,
+        "high20": 18.450000762939453,
+        "volume_mean20": 24982287.65
+      },
+      "score": 44.5,
+      "stage": "watch",
+      "reasons": [
+        "5 日相對大盤 +2.07%",
+        "成交量為前 20 日均量 0.41 倍",
+        "收盤低於 20 日均線"
+      ],
+      "components": {
+        "relative_strength": 22.61,
+        "acceleration": 17.82,
+        "trend": 0,
+        "volume": 0,
+        "breakout": 4.04
+      },
+      "series": [
+        {
+          "date": "2026-11-26",
+          "value": 0.0
+        },
+        {
+          "date": "2026-11-27",
+          "value": -0.972
+        },
+        {
+          "date": "2026-11-30",
+          "value": 1.251
+        },
+        {
+          "date": "2026-12-01",
+          "value": -3.576
+        },
+        {
+          "date": "2026-12-02",
+          "value": -4.544
+        },
+        {
+          "date": "2026-12-03",
+          "value": -5.267
+        },
+        {
+          "date": "2026-12-04",
+          "value": -4.147
+        },
+        {
+          "date": "2026-12-07",
+          "value": 0.103
+        },
+        {
+          "date": "2026-12-08",
+          "value": 1.317
+        },
+        {
+          "date": "2026-12-09",
+          "value": 2.51
+        },
+        {
+          "date": "2026-12-10",
+          "value": 2.73
+        },
+        {
+          "date": "2026-12-11",
+          "value": 4.817
+        },
+        {
+          "date": "2026-12-14",
+          "value": 4.212
+        },
+        {
+          "date": "2026-12-15",
+          "value": 5.947
+        },
+        {
+          "date": "2026-12-16",
+          "value": 3.75
+        },
+        {
+          "date": "2026-12-17",
+          "value": 0.837
+        },
+        {
+          "date": "2026-12-18",
+          "value": 2.739
+        },
+        {
+          "date": "2026-12-21",
+          "value": 0.209
+        },
+        {
+          "date": "2026-12-22",
+          "value": 1.544
+        },
+        {
+          "date": "2026-12-23",
+          "value": 5.046
+        },
+        {
+          "date": "2026-12-24",
+          "value": 2.923
+        }
+      ],
+      "status": "ok",
+      "history": [
+        {
+          "date": "2026-11-13",
+          "score": 46.6,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-16",
+          "score": 50.0,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-17",
+          "score": 66.2,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-18",
+          "score": 53.1,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-19",
+          "score": 58.4,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-20",
+          "score": 66.5,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-23",
+          "score": 58.4,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-24",
+          "score": 27.6,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-25",
+          "score": 33.1,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-26",
+          "score": 28.0,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-27",
+          "score": 22.9,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-30",
+          "score": 47.4,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-01",
+          "score": 24.0,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-12-02",
+          "score": 10.6,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-12-03",
+          "score": 9.6,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-12-04",
+          "score": 21.8,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-12-07",
+          "score": 29.3,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-12-08",
+          "score": 44.6,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-09",
+          "score": 52.0,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-10",
+          "score": 60.9,
+          "stage": "improving"
+        },
+        {
+          "date": "2026-12-11",
+          "score": 61.0,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-14",
+          "score": 50.5,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-15",
+          "score": 38.3,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-16",
+          "score": 27.8,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-17",
+          "score": 15.9,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-12-18",
+          "score": 33.8,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-21",
+          "score": 28.5,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-22",
+          "score": 26.8,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-12-23",
+          "score": 39.5,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-24",
+          "score": 44.5,
+          "stage": "watch"
+        }
+      ],
+      "smart_money": {
+        "method": "institutional",
+        "status": "ok",
+        "bias": "mixed",
+        "as_of": "2026-12-24",
+        "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
+        "source_name": "臺灣證券交易所",
+        "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
+        "history": [
+          {
+            "date": "2026-12-18",
+            "foreign": 4283098,
+            "trust": 5496052,
+            "dealer": 1291037,
+            "total": 11070187
+          },
+          {
+            "date": "2026-12-21",
+            "foreign": 1205893,
+            "trust": 22000,
+            "dealer": 606000,
+            "total": 1833893
+          },
+          {
+            "date": "2026-12-22",
+            "foreign": -437389,
+            "trust": 0,
+            "dealer": 154739,
+            "total": -282650
+          },
+          {
+            "date": "2026-12-23",
+            "foreign": -1033226,
+            "trust": 40123,
+            "dealer": -416417,
+            "total": -1409520
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -222482,
+            "trust": 0,
+            "dealer": 46310,
+            "total": -176172
+          }
+        ],
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 3795894,
+          "trust": 5558175,
+          "dealer": 1681669,
+          "total": 11035738
+        },
+        "core_net_5d": 9354069,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 0,
+        "joint_buying": true,
+        "price_confirmed": false
+      },
+      "market_cap_rank": 62,
+      "market_cap": 272999838298,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -42739,9 +43249,9 @@
       ],
       "smart_money": {
         "method": "institutional",
-        "status": "partial",
-        "bias": "unknown",
-        "as_of": "2026-12-23",
+        "status": "ok",
+        "bias": "mixed",
+        "as_of": "2026-12-24",
         "source": "https://www.tpex.org.tw/zh-tw/mainboard/trading/major-institutional/detail/day.html",
         "source_name": "櫃買中心",
         "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
@@ -42773,14 +43283,738 @@
             "trust": -1272000,
             "dealer": -24780,
             "total": -56907
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": 993176,
+            "trust": -1150000,
+            "dealer": -4043,
+            "total": -160867
           }
         ],
-        "coverage": 4,
+        "coverage": 5,
+        "net_5d": {
+          "foreign": 7038078,
+          "trust": -6538000,
+          "dealer": 94053,
+          "total": 594131
+        },
+        "core_net_5d": 500078,
+        "buy_days": 2,
+        "sell_days": 3,
+        "buy_streak": 0,
+        "joint_buying": false,
         "price_confirmed": false
       },
-      "market_cap_rank": 68,
-      "market_cap": 228822866720,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 70,
+      "market_cap": 226286652680,
+      "market_cap_as_of": "2026-12-24",
+      "shares_as_of": "2026-12-24"
+    },
+    {
+      "symbol": "1519.TW",
+      "name": "華城",
+      "market": "TW",
+      "group": "industry-電機機械",
+      "group_name": "電機機械",
+      "currency": "TWD",
+      "laggard": false,
+      "laggard_watch": false,
+      "as_of": "2026-12-24",
+      "close": 611.0,
+      "change_1d": 3.5593,
+      "return_5d": 4.6233,
+      "return_20d": 28.3613,
+      "rs_5d": 5.2482,
+      "rs_20d": 32.1129,
+      "rs_acceleration": -14.7424,
+      "volume_ratio": 1.0666,
+      "ma20_distance": 12.9129,
+      "ma20": 541.125,
+      "ma60": 561.4583,
+      "ma200": 679.5087,
+      "ma60_slope20": -9.7019,
+      "above_ma20": true,
+      "breakout_20d": false,
+      "previous_high20": 633.0,
+      "volume_mean20": 1927920.9,
+      "volume": 2056397.0,
+      "next_session_high20": 633.0,
+      "next_session_volume_mean20": 1965640.75,
+      "prior_session": {
+        "as_of": "2026-12-23",
+        "close": 590.0,
+        "ma20": 534.375,
+        "high20": 633.0,
+        "volume_mean20": 1927920.9
+      },
+      "score": 57.2,
+      "stage": "extended",
+      "reasons": [
+        "5 日相對大盤 +5.25%",
+        "成交量為前 20 日均量 1.07 倍"
+      ],
+      "components": {
+        "relative_strength": 35,
+        "acceleration": 0,
+        "trend": 10,
+        "volume": 5.67,
+        "breakout": 6.52
+      },
+      "series": [
+        {
+          "date": "2026-11-26",
+          "value": 0.0
+        },
+        {
+          "date": "2026-11-27",
+          "value": 1.276
+        },
+        {
+          "date": "2026-11-30",
+          "value": 6.416
+        },
+        {
+          "date": "2026-12-01",
+          "value": 10.289
+        },
+        {
+          "date": "2026-12-02",
+          "value": 4.679
+        },
+        {
+          "date": "2026-12-03",
+          "value": 9.557
+        },
+        {
+          "date": "2026-12-04",
+          "value": 10.436
+        },
+        {
+          "date": "2026-12-07",
+          "value": 8.297
+        },
+        {
+          "date": "2026-12-08",
+          "value": 7.413
+        },
+        {
+          "date": "2026-12-09",
+          "value": 4.855
+        },
+        {
+          "date": "2026-12-10",
+          "value": 4.612
+        },
+        {
+          "date": "2026-12-11",
+          "value": 7.913
+        },
+        {
+          "date": "2026-12-14",
+          "value": 7.845
+        },
+        {
+          "date": "2026-12-15",
+          "value": 10.042
+        },
+        {
+          "date": "2026-12-16",
+          "value": 18.47
+        },
+        {
+          "date": "2026-12-17",
+          "value": 25.525
+        },
+        {
+          "date": "2026-12-18",
+          "value": 32.031
+        },
+        {
+          "date": "2026-12-21",
+          "value": 28.828
+        },
+        {
+          "date": "2026-12-22",
+          "value": 28.267
+        },
+        {
+          "date": "2026-12-23",
+          "value": 30.204
+        },
+        {
+          "date": "2026-12-24",
+          "value": 32.113
+        }
+      ],
+      "status": "ok",
+      "history": [
+        {
+          "date": "2026-11-13",
+          "score": 28.2,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-16",
+          "score": 18.6,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-17",
+          "score": 26.1,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-18",
+          "score": 19.3,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-19",
+          "score": 32.1,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-20",
+          "score": 10.6,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-23",
+          "score": 13.4,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-24",
+          "score": 10.8,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-25",
+          "score": 1.9,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-26",
+          "score": 19.7,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-27",
+          "score": 52.7,
+          "stage": "improving"
+        },
+        {
+          "date": "2026-11-30",
+          "score": 65.9,
+          "stage": "improving"
+        },
+        {
+          "date": "2026-12-01",
+          "score": 83.7,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-02",
+          "score": 70.4,
+          "stage": "improving"
+        },
+        {
+          "date": "2026-12-03",
+          "score": 75.5,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-04",
+          "score": 70.6,
+          "stage": "improving"
+        },
+        {
+          "date": "2026-12-07",
+          "score": 45.2,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-08",
+          "score": 45.3,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-09",
+          "score": 43.8,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-10",
+          "score": 45,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-11",
+          "score": 37.9,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-12-14",
+          "score": 42.1,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-12-15",
+          "score": 61.1,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-16",
+          "score": 76.4,
+          "stage": "improving"
+        },
+        {
+          "date": "2026-12-17",
+          "score": 87.1,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-18",
+          "score": 90,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-21",
+          "score": 84.0,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-22",
+          "score": 77.6,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-23",
+          "score": 57.3,
+          "stage": "extended"
+        },
+        {
+          "date": "2026-12-24",
+          "score": 57.2,
+          "stage": "extended"
+        }
+      ],
+      "smart_money": {
+        "method": "institutional",
+        "status": "ok",
+        "bias": "buying",
+        "as_of": "2026-12-24",
+        "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
+        "source_name": "臺灣證券交易所",
+        "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
+        "history": [
+          {
+            "date": "2026-12-18",
+            "foreign": 283130,
+            "trust": 226141,
+            "dealer": -60705,
+            "total": 448566
+          },
+          {
+            "date": "2026-12-21",
+            "foreign": -671702,
+            "trust": 795000,
+            "dealer": 37056,
+            "total": 160354
+          },
+          {
+            "date": "2026-12-22",
+            "foreign": -19191,
+            "trust": 68000,
+            "dealer": 15608,
+            "total": 64417
+          },
+          {
+            "date": "2026-12-23",
+            "foreign": 157566,
+            "trust": -1000,
+            "dealer": -17555,
+            "total": 139011
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -108164,
+            "trust": 303000,
+            "dealer": 17470,
+            "total": 212306
+          }
+        ],
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -358361,
+          "trust": 1391141,
+          "dealer": -8126,
+          "total": 1024654
+        },
+        "core_net_5d": 1032780,
+        "buy_days": 5,
+        "sell_days": 0,
+        "buy_streak": 5,
+        "joint_buying": false,
+        "price_confirmed": true
+      },
+      "market_cap_rank": 74,
+      "market_cap": 212303515619,
+      "market_cap_as_of": "2026-12-24",
+      "shares_as_of": "2026-12-23"
+    },
+    {
+      "symbol": "1590.TW",
+      "name": "亞德客-KY",
+      "market": "TW",
+      "group": "industry-電機機械",
+      "group_name": "電機機械",
+      "currency": "TWD",
+      "laggard": true,
+      "laggard_watch": true,
+      "as_of": "2026-12-24",
+      "close": 1030.0,
+      "change_1d": 2.4876,
+      "return_5d": 6.405,
+      "return_20d": 4.9949,
+      "rs_5d": 7.0405,
+      "rs_20d": 8.0636,
+      "rs_acceleration": 6.7853,
+      "volume_ratio": 0.5033,
+      "ma20_distance": 4.8506,
+      "ma20": 982.35,
+      "ma60": 1061.4833,
+      "ma200": 1225.8883,
+      "ma60_slope20": -9.4194,
+      "above_ma20": true,
+      "breakout_20d": false,
+      "previous_high20": 1060.0,
+      "volume_mean20": 763411.5,
+      "volume": 384190.0,
+      "next_session_high20": 1060.0,
+      "next_session_volume_mean20": 770170.2,
+      "prior_session": {
+        "as_of": "2026-12-23",
+        "close": 1005.0,
+        "ma20": 979.9,
+        "high20": 1060.0,
+        "volume_mean20": 763411.5
+      },
+      "score": 68.8,
+      "stage": "improving",
+      "reasons": [
+        "5 日相對大盤 +7.04%",
+        "成交量為前 20 日均量 0.50 倍"
+      ],
+      "components": {
+        "relative_strength": 31.61,
+        "acceleration": 20,
+        "trend": 10,
+        "volume": 0.03,
+        "breakout": 7.17
+      },
+      "series": [
+        {
+          "date": "2026-11-26",
+          "value": 0.0
+        },
+        {
+          "date": "2026-11-27",
+          "value": 0.009
+        },
+        {
+          "date": "2026-11-30",
+          "value": -2.456
+        },
+        {
+          "date": "2026-12-01",
+          "value": -1.522
+        },
+        {
+          "date": "2026-12-02",
+          "value": -2.285
+        },
+        {
+          "date": "2026-12-03",
+          "value": -7.921
+        },
+        {
+          "date": "2026-12-04",
+          "value": -4.812
+        },
+        {
+          "date": "2026-12-07",
+          "value": -3.115
+        },
+        {
+          "date": "2026-12-08",
+          "value": -0.165
+        },
+        {
+          "date": "2026-12-09",
+          "value": -0.104
+        },
+        {
+          "date": "2026-12-10",
+          "value": 0.699
+        },
+        {
+          "date": "2026-12-11",
+          "value": 0.82
+        },
+        {
+          "date": "2026-12-14",
+          "value": 2.609
+        },
+        {
+          "date": "2026-12-15",
+          "value": 1.925
+        },
+        {
+          "date": "2026-12-16",
+          "value": 1.327
+        },
+        {
+          "date": "2026-12-17",
+          "value": 0.956
+        },
+        {
+          "date": "2026-12-18",
+          "value": 4.87
+        },
+        {
+          "date": "2026-12-21",
+          "value": 3.005
+        },
+        {
+          "date": "2026-12-22",
+          "value": 6.826
+        },
+        {
+          "date": "2026-12-23",
+          "value": 7.616
+        },
+        {
+          "date": "2026-12-24",
+          "value": 8.064
+        }
+      ],
+      "status": "ok",
+      "history": [
+        {
+          "date": "2026-11-13",
+          "score": 22.8,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-16",
+          "score": 27.8,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-17",
+          "score": 46.6,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-18",
+          "score": 46.4,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-19",
+          "score": 56.6,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-20",
+          "score": 56.0,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-11-23",
+          "score": 42.8,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-24",
+          "score": 29.2,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-25",
+          "score": 27.8,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-26",
+          "score": 19.3,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-27",
+          "score": 26.9,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-11-30",
+          "score": 31.5,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-12-01",
+          "score": 38.0,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-02",
+          "score": 25.7,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-12-03",
+          "score": 15.4,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-12-04",
+          "score": 18.3,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-12-07",
+          "score": 29.2,
+          "stage": "weakening"
+        },
+        {
+          "date": "2026-12-08",
+          "score": 41.3,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-09",
+          "score": 48.5,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-10",
+          "score": 48.8,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-11",
+          "score": 42.8,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-14",
+          "score": 40.1,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-15",
+          "score": 29.0,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-16",
+          "score": 26.6,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-17",
+          "score": 18.7,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-18",
+          "score": 53.6,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-21",
+          "score": 46.6,
+          "stage": "watch"
+        },
+        {
+          "date": "2026-12-22",
+          "score": 65.3,
+          "stage": "improving"
+        },
+        {
+          "date": "2026-12-23",
+          "score": 63.8,
+          "stage": "improving"
+        },
+        {
+          "date": "2026-12-24",
+          "score": 68.8,
+          "stage": "improving"
+        }
+      ],
+      "smart_money": {
+        "method": "institutional",
+        "status": "ok",
+        "bias": "selling",
+        "as_of": "2026-12-24",
+        "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
+        "source_name": "臺灣證券交易所",
+        "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
+        "history": [
+          {
+            "date": "2026-12-18",
+            "foreign": 162259,
+            "trust": -108714,
+            "dealer": 14737,
+            "total": 68282
+          },
+          {
+            "date": "2026-12-21",
+            "foreign": -277453,
+            "trust": 60636,
+            "dealer": 8299,
+            "total": -208518
+          },
+          {
+            "date": "2026-12-22",
+            "foreign": -172742,
+            "trust": -37000,
+            "dealer": 16004,
+            "total": -193738
+          },
+          {
+            "date": "2026-12-23",
+            "foreign": -56644,
+            "trust": 0,
+            "dealer": -1739,
+            "total": -58383
+          },
+          {
+            "date": "2026-12-24",
+            "foreign": -149172,
+            "trust": 0,
+            "dealer": -3781,
+            "total": -152953
+          }
+        ],
+        "coverage": 5,
+        "net_5d": {
+          "foreign": -493752,
+          "trust": -85078,
+          "dealer": 33520,
+          "total": -545310
+        },
+        "core_net_5d": -578830,
+        "buy_days": 1,
+        "sell_days": 4,
+        "buy_streak": 0,
+        "joint_buying": false,
+        "price_confirmed": true
+      },
+      "market_cap_rank": 79,
+      "market_cap": 205999997940,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -43133,714 +44367,8 @@
         "price_confirmed": false
       },
       "market_cap_rank": 77,
-      "market_cap": 207924451000,
-      "market_cap_as_of": "2026-12-23",
-      "shares_as_of": "2026-12-23"
-    },
-    {
-      "symbol": "1519.TW",
-      "name": "華城",
-      "market": "TW",
-      "group": "industry-電機機械",
-      "group_name": "電機機械",
-      "currency": "TWD",
-      "laggard": false,
-      "laggard_watch": false,
-      "as_of": "2026-12-24",
-      "close": 611.0,
-      "change_1d": 3.5593,
-      "return_5d": 4.6233,
-      "return_20d": 28.3613,
-      "rs_5d": 5.2482,
-      "rs_20d": 32.1129,
-      "rs_acceleration": -14.7424,
-      "volume_ratio": 1.0666,
-      "ma20_distance": 12.9129,
-      "ma20": 541.125,
-      "ma60": 561.4583,
-      "ma200": 679.5087,
-      "ma60_slope20": -9.7019,
-      "above_ma20": true,
-      "breakout_20d": false,
-      "previous_high20": 633.0,
-      "volume_mean20": 1927920.9,
-      "volume": 2056397.0,
-      "next_session_high20": 633.0,
-      "next_session_volume_mean20": 1965640.75,
-      "prior_session": {
-        "as_of": "2026-12-23",
-        "close": 590.0,
-        "ma20": 534.375,
-        "high20": 633.0,
-        "volume_mean20": 1927920.9
-      },
-      "score": 57.2,
-      "stage": "extended",
-      "reasons": [
-        "5 日相對大盤 +5.25%",
-        "成交量為前 20 日均量 1.07 倍"
-      ],
-      "components": {
-        "relative_strength": 35,
-        "acceleration": 0,
-        "trend": 10,
-        "volume": 5.67,
-        "breakout": 6.52
-      },
-      "series": [
-        {
-          "date": "2026-11-26",
-          "value": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "value": 1.276
-        },
-        {
-          "date": "2026-11-30",
-          "value": 6.416
-        },
-        {
-          "date": "2026-12-01",
-          "value": 10.289
-        },
-        {
-          "date": "2026-12-02",
-          "value": 4.679
-        },
-        {
-          "date": "2026-12-03",
-          "value": 9.557
-        },
-        {
-          "date": "2026-12-04",
-          "value": 10.436
-        },
-        {
-          "date": "2026-12-07",
-          "value": 8.297
-        },
-        {
-          "date": "2026-12-08",
-          "value": 7.413
-        },
-        {
-          "date": "2026-12-09",
-          "value": 4.855
-        },
-        {
-          "date": "2026-12-10",
-          "value": 4.612
-        },
-        {
-          "date": "2026-12-11",
-          "value": 7.913
-        },
-        {
-          "date": "2026-12-14",
-          "value": 7.845
-        },
-        {
-          "date": "2026-12-15",
-          "value": 10.042
-        },
-        {
-          "date": "2026-12-16",
-          "value": 18.47
-        },
-        {
-          "date": "2026-12-17",
-          "value": 25.525
-        },
-        {
-          "date": "2026-12-18",
-          "value": 32.031
-        },
-        {
-          "date": "2026-12-21",
-          "value": 28.828
-        },
-        {
-          "date": "2026-12-22",
-          "value": 28.267
-        },
-        {
-          "date": "2026-12-23",
-          "value": 30.204
-        },
-        {
-          "date": "2026-12-24",
-          "value": 32.113
-        }
-      ],
-      "status": "ok",
-      "history": [
-        {
-          "date": "2026-11-13",
-          "score": 28.2,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-16",
-          "score": 18.6,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-17",
-          "score": 26.1,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-18",
-          "score": 19.3,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-19",
-          "score": 32.1,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-20",
-          "score": 10.6,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-23",
-          "score": 13.4,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-24",
-          "score": 10.8,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-25",
-          "score": 1.9,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-26",
-          "score": 19.7,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-27",
-          "score": 52.7,
-          "stage": "improving"
-        },
-        {
-          "date": "2026-11-30",
-          "score": 65.9,
-          "stage": "improving"
-        },
-        {
-          "date": "2026-12-01",
-          "score": 83.7,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-02",
-          "score": 70.4,
-          "stage": "improving"
-        },
-        {
-          "date": "2026-12-03",
-          "score": 75.5,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-04",
-          "score": 70.6,
-          "stage": "improving"
-        },
-        {
-          "date": "2026-12-07",
-          "score": 45.2,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-08",
-          "score": 45.3,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-09",
-          "score": 43.8,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-10",
-          "score": 45,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-11",
-          "score": 37.9,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-12-14",
-          "score": 42.1,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-12-15",
-          "score": 61.1,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-16",
-          "score": 76.4,
-          "stage": "improving"
-        },
-        {
-          "date": "2026-12-17",
-          "score": 87.1,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-18",
-          "score": 90,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-21",
-          "score": 84.0,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-22",
-          "score": 77.6,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-23",
-          "score": 57.3,
-          "stage": "extended"
-        },
-        {
-          "date": "2026-12-24",
-          "score": 57.2,
-          "stage": "extended"
-        }
-      ],
-      "smart_money": {
-        "method": "institutional",
-        "status": "ok",
-        "bias": "buying",
-        "as_of": "2026-12-24",
-        "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
-        "source_name": "臺灣證券交易所",
-        "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
-        "history": [
-          {
-            "date": "2026-12-18",
-            "foreign": 283130,
-            "trust": 226141,
-            "dealer": -60705,
-            "total": 448566
-          },
-          {
-            "date": "2026-12-21",
-            "foreign": -671702,
-            "trust": 795000,
-            "dealer": 37056,
-            "total": 160354
-          },
-          {
-            "date": "2026-12-22",
-            "foreign": -19191,
-            "trust": 68000,
-            "dealer": 15608,
-            "total": 64417
-          },
-          {
-            "date": "2026-12-23",
-            "foreign": 157566,
-            "trust": -1000,
-            "dealer": -17555,
-            "total": 139011
-          },
-          {
-            "date": "2026-12-24",
-            "foreign": -108164,
-            "trust": 303000,
-            "dealer": 17470,
-            "total": 212306
-          }
-        ],
-        "coverage": 5,
-        "net_5d": {
-          "foreign": -358361,
-          "trust": 1391141,
-          "dealer": -8126,
-          "total": 1024654
-        },
-        "core_net_5d": 1032780,
-        "buy_days": 5,
-        "sell_days": 0,
-        "buy_streak": 5,
-        "joint_buying": false,
-        "price_confirmed": true
-      },
-      "market_cap_rank": 78,
-      "market_cap": 205006668110,
-      "market_cap_as_of": "2026-12-23",
-      "shares_as_of": "2026-12-23"
-    },
-    {
-      "symbol": "1590.TW",
-      "name": "亞德客-KY",
-      "market": "TW",
-      "group": "industry-電機機械",
-      "group_name": "電機機械",
-      "currency": "TWD",
-      "laggard": true,
-      "laggard_watch": true,
-      "as_of": "2026-12-24",
-      "close": 1030.0,
-      "change_1d": 2.4876,
-      "return_5d": 6.405,
-      "return_20d": 4.9949,
-      "rs_5d": 7.0405,
-      "rs_20d": 8.0636,
-      "rs_acceleration": 6.7853,
-      "volume_ratio": 0.5033,
-      "ma20_distance": 4.8506,
-      "ma20": 982.35,
-      "ma60": 1061.4833,
-      "ma200": 1225.8883,
-      "ma60_slope20": -9.4194,
-      "above_ma20": true,
-      "breakout_20d": false,
-      "previous_high20": 1060.0,
-      "volume_mean20": 763411.5,
-      "volume": 384190.0,
-      "next_session_high20": 1060.0,
-      "next_session_volume_mean20": 770170.2,
-      "prior_session": {
-        "as_of": "2026-12-23",
-        "close": 1005.0,
-        "ma20": 979.9,
-        "high20": 1060.0,
-        "volume_mean20": 763411.5
-      },
-      "score": 68.8,
-      "stage": "improving",
-      "reasons": [
-        "5 日相對大盤 +7.04%",
-        "成交量為前 20 日均量 0.50 倍"
-      ],
-      "components": {
-        "relative_strength": 31.61,
-        "acceleration": 20,
-        "trend": 10,
-        "volume": 0.03,
-        "breakout": 7.17
-      },
-      "series": [
-        {
-          "date": "2026-11-26",
-          "value": 0.0
-        },
-        {
-          "date": "2026-11-27",
-          "value": 0.009
-        },
-        {
-          "date": "2026-11-30",
-          "value": -2.456
-        },
-        {
-          "date": "2026-12-01",
-          "value": -1.522
-        },
-        {
-          "date": "2026-12-02",
-          "value": -2.285
-        },
-        {
-          "date": "2026-12-03",
-          "value": -7.921
-        },
-        {
-          "date": "2026-12-04",
-          "value": -4.812
-        },
-        {
-          "date": "2026-12-07",
-          "value": -3.115
-        },
-        {
-          "date": "2026-12-08",
-          "value": -0.165
-        },
-        {
-          "date": "2026-12-09",
-          "value": -0.104
-        },
-        {
-          "date": "2026-12-10",
-          "value": 0.699
-        },
-        {
-          "date": "2026-12-11",
-          "value": 0.82
-        },
-        {
-          "date": "2026-12-14",
-          "value": 2.609
-        },
-        {
-          "date": "2026-12-15",
-          "value": 1.925
-        },
-        {
-          "date": "2026-12-16",
-          "value": 1.327
-        },
-        {
-          "date": "2026-12-17",
-          "value": 0.956
-        },
-        {
-          "date": "2026-12-18",
-          "value": 4.87
-        },
-        {
-          "date": "2026-12-21",
-          "value": 3.005
-        },
-        {
-          "date": "2026-12-22",
-          "value": 6.826
-        },
-        {
-          "date": "2026-12-23",
-          "value": 7.616
-        },
-        {
-          "date": "2026-12-24",
-          "value": 8.064
-        }
-      ],
-      "status": "ok",
-      "history": [
-        {
-          "date": "2026-11-13",
-          "score": 22.8,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-16",
-          "score": 27.8,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-17",
-          "score": 46.6,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-18",
-          "score": 46.4,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-19",
-          "score": 56.6,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-20",
-          "score": 56.0,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-11-23",
-          "score": 42.8,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-24",
-          "score": 29.2,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-25",
-          "score": 27.8,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-26",
-          "score": 19.3,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-27",
-          "score": 26.9,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-11-30",
-          "score": 31.5,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-12-01",
-          "score": 38.0,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-02",
-          "score": 25.7,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-12-03",
-          "score": 15.4,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-12-04",
-          "score": 18.3,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-12-07",
-          "score": 29.2,
-          "stage": "weakening"
-        },
-        {
-          "date": "2026-12-08",
-          "score": 41.3,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-09",
-          "score": 48.5,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-10",
-          "score": 48.8,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-11",
-          "score": 42.8,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-14",
-          "score": 40.1,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-15",
-          "score": 29.0,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-16",
-          "score": 26.6,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-17",
-          "score": 18.7,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-18",
-          "score": 53.6,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-21",
-          "score": 46.6,
-          "stage": "watch"
-        },
-        {
-          "date": "2026-12-22",
-          "score": 65.3,
-          "stage": "improving"
-        },
-        {
-          "date": "2026-12-23",
-          "score": 63.8,
-          "stage": "improving"
-        },
-        {
-          "date": "2026-12-24",
-          "score": 68.8,
-          "stage": "improving"
-        }
-      ],
-      "smart_money": {
-        "method": "institutional",
-        "status": "ok",
-        "bias": "selling",
-        "as_of": "2026-12-24",
-        "source": "https://www.twse.com.tw/zh/trading/foreign/t86.html",
-        "source_name": "臺灣證券交易所",
-        "note": "偏向依外資（不含外資自營商）＋投信判斷；自營商含避險，另列參考。",
-        "history": [
-          {
-            "date": "2026-12-18",
-            "foreign": 162259,
-            "trust": -108714,
-            "dealer": 14737,
-            "total": 68282
-          },
-          {
-            "date": "2026-12-21",
-            "foreign": -277453,
-            "trust": 60636,
-            "dealer": 8299,
-            "total": -208518
-          },
-          {
-            "date": "2026-12-22",
-            "foreign": -172742,
-            "trust": -37000,
-            "dealer": 16004,
-            "total": -193738
-          },
-          {
-            "date": "2026-12-23",
-            "foreign": -56644,
-            "trust": 0,
-            "dealer": -1739,
-            "total": -58383
-          },
-          {
-            "date": "2026-12-24",
-            "foreign": -149172,
-            "trust": 0,
-            "dealer": -3781,
-            "total": -152953
-          }
-        ],
-        "coverage": 5,
-        "net_5d": {
-          "foreign": -493752,
-          "trust": -85078,
-          "dealer": 33520,
-          "total": -545310
-        },
-        "core_net_5d": -578830,
-        "buy_days": 1,
-        "sell_days": 4,
-        "buy_streak": 0,
-        "joint_buying": false,
-        "price_confirmed": true
-      },
-      "market_cap_rank": 79,
-      "market_cap": 200999997990,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 209483884382,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -44192,8 +44720,8 @@
         "price_confirmed": true
       },
       "market_cap_rank": 82,
-      "market_cap": 176418611850,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap": 182437157244,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -44545,9 +45073,9 @@
         "joint_buying": false,
         "price_confirmed": false
       },
-      "market_cap_rank": 86,
-      "market_cap": 163043671146,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 87,
+      "market_cap": 164265625854,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -44899,9 +45427,9 @@
         "joint_buying": false,
         "price_confirmed": false
       },
-      "market_cap_rank": 92,
+      "market_cap_rank": 93,
       "market_cap": 145403040000,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     },
     {
@@ -45172,9 +45700,9 @@
         "joint_buying": false,
         "price_confirmed": true
       },
-      "market_cap_rank": 95,
-      "market_cap": 142118837277,
-      "market_cap_as_of": "2026-12-23",
+      "market_cap_rank": 96,
+      "market_cap": 142654124800,
+      "market_cap_as_of": "2026-12-24",
       "shares_as_of": "2026-12-23"
     }
   ],
@@ -45430,14 +45958,14 @@
       "id": "industry-其他電子業",
       "name": "其他電子業",
       "market": "TW",
-      "count": 3,
-      "usable": 3,
+      "count": 4,
+      "usable": 4,
       "coverage": 100,
       "status": "ok",
-      "score": 35.2,
-      "breadth": 33,
-      "rs_5d": -1.96,
-      "return_20d": -4.99
+      "score": 40.2,
+      "breadth": 50,
+      "rs_5d": -0.4,
+      "return_20d": -4.0
     },
     {
       "id": "industry-金融保險業",
@@ -45596,19 +46124,6 @@
       "return_20d": 6.03
     },
     {
-      "id": "industry-鋼鐵工業",
-      "name": "鋼鐵工業",
-      "market": "TW",
-      "count": 1,
-      "usable": 1,
-      "coverage": 100,
-      "status": "ok",
-      "score": 44.5,
-      "breadth": 0,
-      "rs_5d": 2.07,
-      "return_20d": 0.0
-    },
-    {
       "id": "industry-電子通路業",
       "name": "電子通路業",
       "market": "TW",
@@ -45620,6 +46135,19 @@
       "breadth": 100,
       "rs_5d": 14.24,
       "return_20d": 24.12
+    },
+    {
+      "id": "industry-鋼鐵工業",
+      "name": "鋼鐵工業",
+      "market": "TW",
+      "count": 1,
+      "usable": 1,
+      "coverage": 100,
+      "status": "ok",
+      "score": 44.5,
+      "breadth": 0,
+      "rs_5d": 2.07,
+      "return_20d": 0.0
     },
     {
       "id": "industry-文化創意業",
@@ -45635,19 +46163,6 @@
       "return_20d": 2.42
     },
     {
-      "id": "industry-貿易百貨業",
-      "name": "貿易百貨業",
-      "market": "TW",
-      "count": 1,
-      "usable": 1,
-      "coverage": 100,
-      "status": "ok",
-      "score": 39.0,
-      "breadth": 0,
-      "rs_5d": 0.85,
-      "return_20d": -2.89
-    },
-    {
       "id": "industry-電機機械",
       "name": "電機機械",
       "market": "TW",
@@ -45659,6 +46174,19 @@
       "breadth": 100,
       "rs_5d": 6.14,
       "return_20d": 16.68
+    },
+    {
+      "id": "industry-貿易百貨業",
+      "name": "貿易百貨業",
+      "market": "TW",
+      "count": 1,
+      "usable": 1,
+      "coverage": 100,
+      "status": "ok",
+      "score": 39.0,
+      "breadth": 0,
+      "rs_5d": 0.85,
+      "return_20d": -2.89
     },
     {
       "id": "industry-水泥工業",
@@ -46279,8 +46807,8 @@
       "market": "TW",
       "as_of": "2026-12-24",
       "status": "quiet",
-      "total": 3,
-      "available": 3,
+      "total": 4,
+      "available": 4,
       "up_count": 0,
       "down_count": 0,
       "up_symbols": [],
@@ -46484,22 +47012,6 @@
       "baseline_pct": null
     },
     {
-      "id": "industry-鋼鐵工業",
-      "name": "鋼鐵工業",
-      "market": "TW",
-      "as_of": "2026-12-24",
-      "status": "insufficient",
-      "total": 1,
-      "available": 1,
-      "up_count": 0,
-      "down_count": 0,
-      "up_symbols": [],
-      "down_symbols": [],
-      "money_confirmed": [],
-      "money_divergence": [],
-      "baseline_pct": null
-    },
-    {
       "id": "industry-電子通路業",
       "name": "電子通路業",
       "market": "TW",
@@ -46522,8 +47034,8 @@
       "baseline_pct": null
     },
     {
-      "id": "industry-文化創意業",
-      "name": "文化創意業",
+      "id": "industry-鋼鐵工業",
+      "name": "鋼鐵工業",
       "market": "TW",
       "as_of": "2026-12-24",
       "status": "insufficient",
@@ -46538,8 +47050,8 @@
       "baseline_pct": null
     },
     {
-      "id": "industry-貿易百貨業",
-      "name": "貿易百貨業",
+      "id": "industry-文化創意業",
+      "name": "文化創意業",
       "market": "TW",
       "as_of": "2026-12-24",
       "status": "insufficient",
@@ -46561,6 +47073,22 @@
       "status": "insufficient",
       "total": 2,
       "available": 2,
+      "up_count": 0,
+      "down_count": 0,
+      "up_symbols": [],
+      "down_symbols": [],
+      "money_confirmed": [],
+      "money_divergence": [],
+      "baseline_pct": null
+    },
+    {
+      "id": "industry-貿易百貨業",
+      "name": "貿易百貨業",
+      "market": "TW",
+      "as_of": "2026-12-24",
+      "status": "insufficient",
+      "total": 1,
+      "available": 1,
       "up_count": 0,
       "down_count": 0,
       "up_symbols": [],
@@ -46634,22 +47162,18 @@
       "baseline_pct": null
     }
   ],
-  "institutional_refresh_errors": [
-    "TPEX 2026-12-24 法人資料未更新"
-  ],
+  "institutional_refresh_errors": [],
   "top100": {
     "schema_version": 1,
-    "status": "stale",
-    "as_of": "2026-12-23",
-    "generated_at": "2026-12-24T02:55:05.349583+00:00",
-    "market_size": 1980,
+    "status": "ok",
+    "as_of": "2026-12-24",
+    "generated_at": "2026-12-24T15:06:48.093320+00:00",
+    "market_size": 1983,
     "method": "上市＋上櫃普通股；最近公告普通股股數 × 同日官方收盤價估算市值，依市值排序取前100，不含ETF與TDR。",
     "sources": [
       "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
       "https://www.tpex.org.tw/openapi/v1/tpex_daily_market_value",
       "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html"
-    ],
-    "last_attempt_at": "2026-12-24T13:44:00.289307+00:00",
-    "error": "The read operation timed out"
+    ]
   }
 }
