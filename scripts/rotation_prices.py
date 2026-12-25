@@ -6,6 +6,7 @@ import time
 from pathlib import Path
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
+from rotation_calendar import previous_tw_session, tw_closed
 
 TWSE_SOURCE = "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html"
 TPEX_SOURCE = "https://www.tpex.org.tw/zh-tw/mainboard/trading/info/pricing.html"
@@ -118,18 +119,19 @@ def fetch_official_closes(now, cache_path=None, symbols=None, persist_cache=True
         try:
             index = official_index(monthly, cutoff.isoformat())
         except ValueError:
-            # A month starting on a weekend has no report yet. Only accept this
-            # explicit empty response when no weekday has occurred in the month;
-            # network errors, malformed rows and missing weekday data still fail.
-            weekend_only = all(cutoff.replace(day=d).weekday() >= 5 for d in range(1, cutoff.day + 1))
-            if (not weekend_only or monthly.get('data')
+            # Only a month with no possible trading session may use the last
+            # session of the previous month. Never fall back on a network error.
+            closed_only = all(tw_closed(cutoff.replace(day=d)) for d in range(1, cutoff.day + 1))
+            if (not closed_only or monthly.get('data')
                     or monthly.get('stat') not in ('OK', '很抱歉，沒有符合條件的資料!')):
                 raise
             prior_month = cutoff.replace(day=1) - timedelta(days=1)
             index = official_index(read_json(f"https://www.twse.com.tw/indicesReport/MI_5MINS_HIST?date={prior_month:%Y%m%d}&response=json"), prior_month.isoformat())
-            if not index['date'].startswith(prior_month.strftime('%Y-%m')):
+            if index['date'] != previous_tw_session(cutoff.replace(day=1)).isoformat():
                 raise ValueError('官方月份不符')
-            diagnostics['index_calendar_fallback'] = 'previous_month_before_first_weekday'
+            diagnostics['index_calendar_fallback'] = 'previous_month_before_first_session'
+        if tw_closed(datetime.fromisoformat(index['date']).date()):
+            raise ValueError('官方指數日期為已確認休市日')
         if index['previous_date'] is None:
             prior_month = datetime.fromisoformat(index['date']).date().replace(day=1) - timedelta(days=1)
             prior = official_index(read_json(f"https://www.twse.com.tw/indicesReport/MI_5MINS_HIST?date={prior_month:%Y%m%d}&response=json"), prior_month.isoformat())

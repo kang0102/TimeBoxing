@@ -5,25 +5,37 @@
   const num=(n,d=2)=>Number.isFinite(n)?n.toLocaleString('zh-TW',{maximumFractionDigits:d}):'—';
   const pct=n=>Number.isFinite(n)?`${n>0?'+':''}${num(n)}%`:'—';
   const localParts=()=>Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).map(p=>[p.type,p.value]));
-  const clock=()=>{const p=localParts(),day=`${p.year}-${p.month}-${p.day}`,minutes=Number(p.hour)*60+Number(p.minute);return {day,minutes,weekend:[0,6].includes(new Date(day+'T12:00:00Z').getUTCDay())};};
+  const clock=()=>{const p=localParts(),day=`${p.year}-${p.month}-${p.day}`,minutes=Number(p.hour)*60+Number(p.minute);return {day,minutes,closed:RotationDecisions.closedDay('TW',day)};};
   const time=t=>t?new Date(t).toLocaleTimeString('zh-TW',{timeZone:'Asia/Taipei',hour12:false}):'未取得';
   const changed=e=>(e?.new_funds?.length||0)+(e?.increased_funds?.length||0)+(e?.reduced_funds?.length||0)>0;
   let filter='focus';
-  function fresh(report){const c=clock(),age=Date.now()-Date.parse(report?.generated_at);return report?.status==='ok'&&report.session_date===c.day&&!c.weekend&&c.minutes>=540&&age>=0&&(c.minutes>815||age<=20*60000);}
+  function validQuote(q,c,now){
+    const stamp=Date.parse(q?.quote_at);
+    if(!Number.isFinite(stamp)||stamp>now||q.quote_date!==c.day)return false;
+    const taipei=new Date(stamp+8*3600000).toISOString();
+    const time=taipei.slice(11,19);
+    if(taipei.slice(0,10)!==c.day||time<'09:00:00'||time>'13:35:00')return false;
+    return c.minutes>815?time>='13:25:00':now-stamp<=20*60000;
+  }
+  function fresh(report){
+    const c=clock(),now=Date.now(),age=now-Date.parse(report?.generated_at);
+    return report?.status==='ok'&&report.session_date===c.day&&!c.closed&&c.minutes>=540&&
+      age>=0&&(c.minutes>815||age<=20*60000)&&validQuote(report.index,c,now);
+  }
   function quote(report,symbol){
     if(!fresh(report))return null;
     const q=report.stocks?.find(r=>r.symbol===symbol),c=clock();
-    if(q?.status!=='ok'||q.quote_date!==c.day)return null;
-    if(c.minutes<=815&&Date.now()-Date.parse(q.quote_at)>20*60000)return null;
+    if(q?.status!=='ok'||!validQuote(q,c,Date.now())||
+       q.baseline_as_of!==RotationDecisions.previousTWSession(c.day))return null;
     return q;
   }
   const signalLabels={breakout:'暫時突破 · 等收盤',fade:'衝高回落 · 不追',defend:'跌破防守參考',hot:'偏熱 · 不追',wait:'等待確認',unknown:'資料未齊'};
   function renderSession(data,etf,report,market){
     const view=document.getElementById('session-panel');view.replaceChildren();view.hidden=market!=='TW';if(view.hidden||!data)return;
     const c=clock(),daily=data.markets.TW?.as_of,isFresh=fresh(report),live=isFresh?(report.stocks||[]).filter(r=>quote(report,r.symbol)):[];
-    view.append(el('p','盤前準備 → 盤中預警 → 收盤確認','eyebrow'),el('h2',c.weekend?'休市期間：準備下一個交易日':c.minutes<540?'盤前：先訂價位，再等開盤':c.minutes<=815?'今天盤中：誰突破，誰轉弱？':'今日報價已收盤，接著核對完整日線'));
+    view.append(el('p','盤前準備 → 盤中預警 → 收盤確認','eyebrow'),el('h2',c.closed?'休市期間：準備下一個交易日':c.minutes<540?'盤前：先訂價位，再等開盤':c.minutes<=815?'今天盤中：誰突破，誰轉弱？':'今日報價已收盤，接著核對完整日線'));
     const steps=el('div',null,'session-steps');
-    for(const [title,text]of [['① 盤前準備',`完整日線 ${daily}；先看前高、月線與已公布 ETF 動向。`],['② 盤中預警',isFresh?`${report.session_date} · 本次可判斷 ${live.length}/${report.coverage.total} 檔。報價不等於收盤訊號。`:c.weekend||c.minutes<540?'開盤後才會產生今天的報價。':'目前沒有新鮮的當日快照；等待雲端更新，不用舊價判斷。'],['③ 收盤確認',daily===c.day?'當日日線已計算；法人與 ETF 持股仍須看各自日期。':'預定 14:13、15:43 與晚間補抓完整資料，排程可能延遲。']]){const box=el('div');box.append(el('strong',title),el('p',text));steps.append(box);}view.append(steps);
+    for(const [title,text]of [['① 盤前準備',`完整日線 ${daily}；先看前高、月線與已公布 ETF 動向。`],['② 盤中預警',isFresh?`${report.session_date} · 本次可判斷 ${live.length}/${report.coverage.total} 檔。報價不等於收盤訊號。`:c.closed?'休市期間暫停盤中判讀，等下個交易日開盤。':c.minutes<540?'開盤後才會產生今天的報價。':'目前沒有新鮮的當日快照；等待雲端更新，不用舊價判斷。'],['③ 收盤確認',c.closed?'下個交易日收盤後，重新確認量價與法人資料。':daily===c.day?'當日日線已計算；法人與 ETF 持股仍須看各自日期。':'預定 14:13、15:43 與晚間補抓完整資料，排程可能延遲。']]){const box=el('div');box.append(el('strong',title),el('p',text));steps.append(box);}view.append(steps);
     view.append(el('p',`交易時段目標每 15 分鐘計算 · 雲端抓取 ${report?.generated_at?new Date(report.generated_at).toLocaleString('zh-TW',{timeZone:'Asia/Taipei',hour12:false}):'尚未取得'}。行情另看個股成交時間，超過 20 分鐘暫停盤中判定。`,'detail-note'));
     const focus=new Set([...(etf?.overlap||[]).filter(changed).map(e=>e.code),...(data.briefings||[]).filter(b=>b.market==='TW').flatMap(b=>b.items.map(i=>i.symbol.split('.')[0]))]);
     const controls=el('div',null,'map-filters');for(const [id,title]of [['focus','主線＋ETF 動向'],['alert','突破／回落提醒'],['all','全部台股']]){const b=el('button',title);b.type='button';b.setAttribute('aria-pressed',String(filter===id));b.onclick=()=>{filter=id;renderSession(data,etf,report,market);};controls.append(b);}view.append(controls);

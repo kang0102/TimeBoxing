@@ -83,6 +83,26 @@ class ClosingPriceTests(unittest.TestCase):
             self.assertEqual(quotes['^TWII']['previous_date'], '2026-10-29')
             self.assertEqual(quotes['^TWII']['reference_close'], 101)
 
+    def test_new_year_fallback_requires_the_last_actual_session(self):
+        def payload(url):
+            if 'MI_5MINS_HIST' not in url: return {}
+            if 'date=20261231' in url:
+                return {'stat':'OK','fields':['日期','最高指數','最低指數','收盤指數'],
+                        'data':[['115/12/30','102','99','101'],['115/12/31','105','101','104']]}
+            return {'stat':'很抱歉，沒有符合條件的資料!'}
+        for day in (1,2,3,4):
+            now=datetime(2027,1,day,1 if day==4 else 9,tzinfo=timezone.utc)
+            with patch('rotation_prices.read_json',side_effect=payload):
+                quotes,check=fetch_official_closes(now)
+            self.assertEqual(check['expected_tw_date'],'2026-12-31')
+            self.assertEqual(quotes['^TWII']['previous_date'],'2026-12-30')
+        with patch('rotation_prices.read_json',side_effect=payload):
+            self.assertIsNone(fetch_official_closes(datetime(2027,1,4,9,tzinfo=timezone.utc))[1]['expected_tw_date'])
+        stale=payload("MI_5MINS_HIST?date=20261231")
+        stale['data'].pop()
+        with patch('rotation_prices.read_json',side_effect=[{'stat':'很抱歉，沒有符合條件的資料!'},stale]):
+            self.assertFalse(fetch_official_closes(datetime(2027,1,2,9,tzinfo=timezone.utc))[0])
+
     def test_month_start_fallback_never_masks_missing_weekday_data_or_network_error(self):
         with patch('rotation_prices.read_json', return_value={'stat':'很抱歉，沒有符合條件的資料!'}) as read:
             quotes, check = fetch_official_closes(datetime(2026,11,2,9,tzinfo=timezone.utc))

@@ -1,5 +1,5 @@
 """TW exchange quote observations, separate from completed-session strategy results."""
-from datetime import datetime, time, timedelta, timezone
+from datetime import datetime, time, timezone
 from zoneinfo import ZoneInfo
 from pathlib import Path
 from urllib.request import Request, urlopen
@@ -7,7 +7,7 @@ from urllib.parse import urlencode
 import json
 import math
 from rotation_money import save_archive
-from rotation_calendar import TW_VERIFIED_CLOSURES
+from rotation_calendar import TW_VERIFIED_CLOSURES, tw_closed, previous_tw_session
 
 ROOT = Path(__file__).resolve().parents[1]
 ZONE = ZoneInfo('Asia/Taipei')
@@ -18,6 +18,7 @@ MAX_AGE_MINUTES = 20
 def session(now):
     local = now.astimezone(ZONE)
     if local.weekday() >= 5: return 'weekend'
+    if local.date() in TW_VERIFIED_CLOSURES: return 'holiday'
     if local.time() < time(9): return 'premarket'
     if local.time() <= time(13,35): return 'intraday'
     return 'after_close'
@@ -47,12 +48,7 @@ def baseline(row, quote):
         base = {'as_of':row.get('as_of'), 'close':row.get('close'), 'ma20':row.get('ma20'),
                 'high20':row.get('next_session_high20'), 'volume_mean20':row.get('next_session_volume_mean20')}
     old = datetime.fromisoformat(base['as_of']).date(); day=datetime.fromisoformat(quote['quote_date']).date()
-    if old in TW_VERIFIED_CLOSURES or day in TW_VERIFIED_CLOSURES:
-        raise ValueError('daily baseline or quote is on a verified closure')
-    expected = day - timedelta(days=1)
-    while expected.weekday() >= 5 or expected in TW_VERIFIED_CLOSURES:
-        expected -= timedelta(days=1)
-    if old.weekday() >= 5 or day.weekday() >= 5 or old != expected:
+    if tw_closed(day) or old != previous_tw_session(day):
         raise ValueError('daily baseline is not the previous verified session')
     for key in ['close','ma20','high20','volume_mean20']: positive(base.get(key))
     # Do not mix an ex-dividend / split reference price with old adjusted levels.
@@ -61,7 +57,8 @@ def baseline(row, quote):
 
 def quote_usable(q, now):
     local=now.astimezone(ZONE); stamp=datetime.fromisoformat(q['quote_at'])
-    if q['quote_date'] != local.date().isoformat(): return False
+    if stamp.tzinfo is None or stamp.astimezone(ZONE).date() != local.date(): return False
+    if q['quote_date'] != local.date().isoformat() or stamp > local: return False
     if session(now)=='intraday': return 0 <= (local-stamp).total_seconds() <= MAX_AGE_MINUTES*60
     return session(now)=='after_close' and stamp.time() >= time(13,25)
 
@@ -99,6 +96,9 @@ def fetch_quotes(channels):
 
 def main():
     now=datetime.now(timezone.utc);local=now.astimezone(ZONE)
+    if tw_closed(local.date()):
+        print(json.dumps({'phase':session(now), 'session_date':local.date().isoformat(), 'skipped':True}))
+        return
     data=json.loads((ROOT/'rotation/data.json').read_text(encoding='utf-8'))
     etf=json.loads((ROOT/'rotation/active_etf.json').read_text(encoding='utf-8'))
     rows={r['symbol']:r for r in data['stocks']+etf.get('extra_stocks',[]) if r['market']=='TW'}

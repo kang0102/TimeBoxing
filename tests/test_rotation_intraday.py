@@ -66,6 +66,22 @@ class IntradayTests(unittest.TestCase):
         with self.assertRaises(ValueError): baseline(same_day,quote)
         self.assertEqual(baseline({**row,'as_of':'2026-12-15'},quote)['as_of'],'2026-12-15')
 
+    def test_year_end_holidays_and_previous_trading_session(self):
+        for holiday,prior,reopen in [('2026-12-25','2026-12-24','2026-12-28'),
+                                     ('2027-01-01','2026-12-31','2027-01-04')]:
+            now=datetime.fromisoformat(holiday+'T10:00:00+08:00')
+            self.assertEqual(session(now),'holiday')
+            q={**self.quote,'quote_date':holiday,'quote_at':holiday+'T09:59:00+08:00'}
+            row={**self.row,'as_of':prior}
+            self.assertEqual(assess(row,q,q,now)['status'],'unavailable')
+            q={**q,'quote_date':reopen,'quote_at':reopen+'T09:59:00+08:00'}
+            now=datetime.fromisoformat(reopen+'T10:00:00+08:00')
+            self.assertEqual(assess(row,q,q,now)['status'],'ok')
+            for date in [holiday, '2026-12-23']:
+                with self.assertRaises(ValueError): baseline({**row,'as_of':date},q)
+            bad_index={**q,'quote_at':prior+'T13:30:00+08:00'}
+            self.assertEqual(assess(row,q,bad_index,now)['status'],'unavailable')
+
     def test_same_day_baseline_after_closure_still_uses_prior_session(self):
         row={**self.row,'as_of':'2026-10-27',
              'prior_session':{'as_of':'2026-10-22','close':100,'ma20':98,'high20':104,'volume_mean20':2000000}}

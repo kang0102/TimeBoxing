@@ -89,3 +89,35 @@ test('failed refresh cannot revive a same-date retained snapshot',()=>{
   for(const status of ['stale','failed'])assert.equal(dailyFresh({...data,status},'TW',now),false);
   assert.equal(dailyFresh({...data,status:'partial'},'TW',now),true);
 });
+
+test('TW holiday and weekend retain Thursday only until the next trading close',()=>{
+  const {expectedDaily,dailyFresh,previousTWSession}=require('../scripts/rotation_decisions.js');
+  for(const [holiday,prior,reopen] of [['2026-12-25','2026-12-24','2026-12-28'],['2027-01-01','2026-12-31','2027-01-04']]){
+    const report={status:'ok',generated_at:prior+'T18:00:00+08:00',markets:{TW:{as_of:prior,status:'ok'}}};
+    assert.equal(previousTWSession(reopen),prior);
+    const closed=Date.parse(holiday+'T18:00:00+08:00');
+    assert.equal(expectedDaily('TW',closed),prior);
+    assert.equal(expectedDaily('US',Date.parse(holiday+'T18:00:00-05:00')),prior);
+    assert.equal(dailyFresh(report,'TW',closed),true);
+    assert.equal(dailyFresh(report,'TW',Date.parse(reopen+'T09:05:00+08:00')),true);
+    assert.equal(dailyFresh({...report,markets:{TW:{as_of:holiday}}},'TW',closed),false);
+    assert.equal(dailyFresh(report,'TW',Date.parse(reopen+'T17:00:00+08:00')),false);
+  }
+});
+test('live session needs a timely index, market clock and previous session baseline',()=>{
+  const vm=require('node:vm'),fs=require('node:fs');
+  let now=Date.parse('2026-12-28T10:00:00+08:00');
+  class Clock extends Date {constructor(...args){super(...(args.length?args:[now]));}static now(){return now;}}
+  const context={window:{},Date:Clock,RotationDecisions:require('../scripts/rotation_decisions.js')};
+  vm.runInNewContext(fs.readFileSync(require.resolve('../scripts/rotation_live.js'),'utf8'),context);
+  const {quote,fresh}=context.window.RotationLive;
+  const q={status:'ok',symbol:'A',quote_date:'2026-12-28',quote_at:'2026-12-28T09:55:00+08:00',baseline_as_of:'2026-12-24'};
+  const report={status:'ok',session_date:q.quote_date,generated_at:q.quote_at,index:q,stocks:[q]};
+  assert.equal(quote(report,'A'),q);
+  for(const stamp of ['2026-12-28T09:39:59+08:00','2026-12-28T10:00:01+08:00','bad','2026-12-24T13:30:00+08:00'])
+    assert.equal(quote({...report,index:{...q,quote_at:stamp}},'A'),null);
+  assert.equal(quote({...report,stocks:[{...q,baseline_as_of:'2026-12-25'}]},'A'),null);
+  now=Date.parse('2026-12-25T10:00:00+08:00');
+  const holiday={...q,quote_date:'2026-12-25',quote_at:'2026-12-25T09:59:00+08:00'};
+  assert.equal(fresh({...report,index:holiday,session_date:holiday.quote_date,generated_at:holiday.quote_at}),false);
+});
