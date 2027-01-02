@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T20:29:29.302660+00:00",
-  "last_success_at": "2027-01-01T20:29:29.302660+00:00",
+  "generated_at": "2027-01-02T02:55:15.395642+00:00",
+  "last_success_at": "2027-01-02T02:55:15.395642+00:00",
   "status": "ok",
   "source": "Yahoo Finance 還原日線；台股最新缺失收盤價以官方同日資料核對補齊，成交量沿用 Yahoo",
   "methodology_version": "event-rotation-v7-identity",
@@ -21,7 +21,7 @@
     }
   },
   "price_check": {
-    "checked_at": "2027-01-01T20:29:29.302660+00:00",
+    "checked_at": "2027-01-02T02:55:15.395642+00:00",
     "expected_tw_date": "2026-12-31",
     "errors": [],
     "index_calendar_fallback": "previous_month_before_first_session",
@@ -46824,7 +46824,7 @@
   "institutional_refresh_errors": [],
   "top100": {
     "schema_version": 1,
-    "status": "ok",
+    "status": "stale",
     "as_of": "2026-12-31",
     "generated_at": "2027-01-01T20:28:57.244521+00:00",
     "market_size": 1980,
@@ -46833,6 +46833,8 @@
       "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
       "https://www.tpex.org.tw/openapi/v1/tpex_daily_market_value",
       "https://www.twse.com.tw/zh/trading/exchange/MI_INDEX.html"
-    ]
+    ],
+    "last_attempt_at": "2027-01-02T02:54:23.369625+00:00",
+    "error": "全市場市值資料不足或代號重複，保留原百大名單"
   }
 }
